@@ -129,7 +129,8 @@ async def main():
     for fid in lot:
         r = json.load(open(f"textes/{fid:03d}.json"))
         old = idx.get(str(fid), {})
-        if old.get("hash") == r["hash"] and old.get("v", "") == VTAG:
+        tag = r.get("v", VTAG)   # étiquette propre à la fiche (style conté) ou étiquette de voix par défaut
+        if old.get("hash") == r["hash"] and old.get("v", "") == tag:
             print("déjà fait", fid, flush=True); continue
         d = f"audio/{fid:03d}"
         os.makedirs(d, exist_ok=True)
@@ -137,7 +138,7 @@ async def main():
         info = []
         for i, c in enumerate(r["chapters"]):
             info.append(await chapter(d, i, c))
-        idx[str(fid)] = {"name": r["name"], "hash": r["hash"], "h2": json.load(open("tools/h2.json"))[str(fid)]["h2"], **({"v": VTAG} if VTAG else {}), "chapters": info,
+        idx[str(fid)] = {"name": r["name"], "hash": r["hash"], "h2": json.load(open("tools/h2.json"))[str(fid)]["h2"], **({"v": tag} if tag else {}), "chapters": info,
                          "sec": round(sum(x["sec"] for x in info), 1), "bytes": sum(x["bytes"] for x in info)}
         json.dump(idx, open(idx_path, "w"), ensure_ascii=False, indent=0)
         publier(fid)
