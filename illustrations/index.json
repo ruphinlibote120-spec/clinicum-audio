@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "maj": "2026-11-29",
+ "format": "JPEG qualité 96, résolution d’origine BioRender (1024 px)",
+ "items": [
+  {
+   "id": "il01",
+   "t": "Paludisme grave : cycle du parasite",
+   "sj": "Paludisme grave",
+   "f": "il01.jpg",
+   "b": 87877,
+   "w": 390,
+   "h": 570
+  },
+  {
+   "id": "il02",
+   "t": "Paludisme : cycle asexué de P. falciparum",
+   "sj": "Paludisme simple",
+   "f": "il02.jpg",
+   "b": 118855,
+   "w": 760,
+   "h": 562
+  },
+  {
+   "id": "il03",
+   "t": "Paludisme : cycle de transmission",
+   "sj": "Paludisme simple",
+   "f": "il03.jpg",
+   "b": 95233,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il04",
+   "t": "Paludisme : développement des gamétocytes",
+   "sj": "Paludisme simple",
+   "f": "il04.jpg",
+   "b": 114328,
+   "w": 970,
+   "h": 503
+  }
+ ]
+}
