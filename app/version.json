@@ -1,9 +1,9 @@
 {
- "versionCode": 449,
- "versionName": "1.449",
+ "versionCode": 450,
+ "versionName": "1.450",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 13931354,
- "sha256": "bb6e33d53250b705ecc5f58ea962cb7c713e0f5798a4e322346f6fa878b36161",
- "notes": "Mise à jour directe dans l’application (rubrique Mise à jour)",
+ "size": 13931484,
+ "sha256": "304a4a3ccb25cac62d17e8a3629062e0ef85e7102f336b693a9c4431f65bf790",
+ "notes": "Petite version de test de la mise à jour directe",
  "date": "2026-11-30"
 }
