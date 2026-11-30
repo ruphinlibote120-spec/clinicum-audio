@@ -1,9 +1,9 @@
 {
- "versionCode": 454,
- "versionName": "1.454",
+ "versionCode": 455,
+ "versionName": "1.455",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 13933858,
- "sha256": "dd6f22772dd6c412191ab9ae9971907c7afc9dec840d8c8b93c22b2d1916b63a",
- "notes": "En-têtes des fenêtres : croix rouge pour fermer et icône jaune pour surligner.",
+ "size": 13934525,
+ "sha256": "1b7cfcc117712efc861a5b45a09e22c12c556166e362b1902f2c4c3719293f48",
+ "notes": "Contour de focus visible, titres mieux structurés, bouton Surligner en double supprimé.",
  "date": "2026-11-30"
 }
