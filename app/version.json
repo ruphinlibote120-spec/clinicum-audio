@@ -1,9 +1,9 @@
 {
- "versionCode": 476,
- "versionName": "1.476",
+ "versionCode": 477,
+ "versionName": "1.477",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14111203,
- "sha256": "5c9a33535f86a0052746c30419159c75cf336ace1aa1bff467d0ddd91fe64001",
- "notes": "Calendrier vaccinal (PEV) et drépanocytose (protocole national PNLCD) refaits en détail.",
+ "size": 14124789,
+ "sha256": "f2076ef197ba545d8d87878941b75de332b0c9e2739abcceabe8005f6471398a",
+ "notes": "Diabète : normes nationales PNLD refaites en détail.",
  "date": "2026-12-02"
 }
