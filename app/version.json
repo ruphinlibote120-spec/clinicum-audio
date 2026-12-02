@@ -1,9 +1,9 @@
 {
- "versionCode": 483,
- "versionName": "1.483",
+ "versionCode": 484,
+ "versionName": "1.484",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14253674,
- "sha256": "7d193aa3d6461080d10ac8eb9d7dc8af0d7d4d0e0f6b197f1253f0128a7c65af",
- "notes": "Cinq fiches au choix : Standard (Médecine interne), Chirurgie, Pédiatrie, Gynécologie-obstétrique et Neuropsychiatrie, avec bandeau de fiche, pastilles dans la liste et reprise dans les comptes rendus.",
+ "size": 14253877,
+ "sha256": "72156e4036f31442625bc6e05cff37955adae41b76221e635b8c6d51af31d893",
+ "notes": "Espace entre le champ de recherche et les filtres ; bloc « Aller à une rubrique » retiré du menu (le bouton flottant reste).",
  "date": "2026-12-02"
 }
