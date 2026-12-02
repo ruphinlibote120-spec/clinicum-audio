@@ -1,5 +1,5 @@
 {
- "v": 8,
+ "v": 9,
  "maj": "2026-12-02",
  "format": "il01–il36 : JPEG qualité 95 (1024 px) ; il37 et suivantes : WebP qualité 90 (figures BioRender corrigées et traduites en français, crédit « By Dr Ruphin LIBOTE MAETA ») ; il80 et suivantes : PNG 1080 px (schémas dessinés pour Clinicum, en français)",
  "items": [
@@ -1199,6 +1199,132 @@
    "b": 234105,
    "w": 1080,
    "h": 1516
+  },
+  {
+   "id": "il134",
+   "t": "Onchocercose : cycle du parasite (1/2)",
+   "sj": "Onchocercose",
+   "f": "il134.png",
+   "b": 203932,
+   "w": 1080,
+   "h": 1418
+  },
+  {
+   "id": "il135",
+   "t": "Onchocercose : lésions et traitement (2/2)",
+   "sj": "Onchocercose",
+   "f": "il135.png",
+   "b": 122659,
+   "w": 1080,
+   "h": 757
+  },
+  {
+   "id": "il136",
+   "t": "Filariose lymphatique : cycle (1/2)",
+   "sj": "Filarioses lymphatiques et loase",
+   "f": "il136.png",
+   "b": 182417,
+   "w": 1080,
+   "h": 1379
+  },
+  {
+   "id": "il137",
+   "t": "Filariose lymphatique : lésions (2/2)",
+   "sj": "Filarioses lymphatiques et loase",
+   "f": "il137.png",
+   "b": 126264,
+   "w": 1080,
+   "h": 863
+  },
+  {
+   "id": "il138",
+   "t": "Loase : cycle (1/2)",
+   "sj": "Filarioses lymphatiques et loase",
+   "f": "il138.png",
+   "b": 167049,
+   "w": 1080,
+   "h": 1313
+  },
+  {
+   "id": "il139",
+   "t": "Loase : signes et précaution (2/2)",
+   "sj": "Filarioses lymphatiques et loase",
+   "f": "il139.png",
+   "b": 123450,
+   "w": 1080,
+   "h": 757
+  },
+  {
+   "id": "il140",
+   "t": "Vers intestinaux : deux voies d’entrée (1/2)",
+   "sj": "Parasitoses intestinales (amibiase et helminthiases)",
+   "f": "il140.png",
+   "b": 230561,
+   "w": 1080,
+   "h": 1524
+  },
+  {
+   "id": "il141",
+   "t": "Vers intestinaux : conséquences (2/2)",
+   "sj": "Parasitoses intestinales (amibiase et helminthiases)",
+   "f": "il141.png",
+   "b": 144773,
+   "w": 1080,
+   "h": 902
+  },
+  {
+   "id": "il142",
+   "t": "Amibiase : cycle et formes invasives",
+   "sj": "Parasitoses intestinales (amibiase et helminthiases)",
+   "f": "il142.png",
+   "b": 221908,
+   "w": 1080,
+   "h": 1496
+  },
+  {
+   "id": "il143",
+   "t": "Pré-éclampsie : magnésium et antihypertenseurs (1/2)",
+   "sj": "Pré-éclampsie et éclampsie",
+   "f": "il143.png",
+   "b": 216252,
+   "w": 1080,
+   "h": 1458
+  },
+  {
+   "id": "il144",
+   "t": "Pré-éclampsie : accouchement et prévention (2/2)",
+   "sj": "Pré-éclampsie et éclampsie",
+   "f": "il144.png",
+   "b": 203282,
+   "w": 1080,
+   "h": 1293
+  },
+  {
+   "id": "il145",
+   "t": "Hémorragie du post-partum : prévenir et traiter (1/2)",
+   "sj": "Hémorragie du post-partum",
+   "f": "il145.png",
+   "b": 208877,
+   "w": 1080,
+   "h": 1422
+  },
+  {
+   "id": "il146",
+   "t": "Hémorragie du post-partum : échec du premier traitement (2/2)",
+   "sj": "Hémorragie du post-partum",
+   "f": "il146.png",
+   "b": 224416,
+   "w": 1080,
+   "h": 1402
+  },
+  {
+   "id": "il147",
+   "t": "Paludisme simple : algorithme",
+   "sj": "Paludisme simple",
+   "f": "il147.png",
+   "b": 225259,
+   "w": 1080,
+   "h": 1574
   }
  ]
 }
