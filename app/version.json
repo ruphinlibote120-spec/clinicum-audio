@@ -1,9 +1,9 @@
 {
- "versionCode": 464,
- "versionName": "1.464",
+ "versionCode": 465,
+ "versionName": "1.465",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 13951216,
- "sha256": "bc784c2f268d7569ad035210bcdc97942c2f6aa21e2f09f73b9654a4abff9e82",
- "notes": "Mise à jour v462 : dans « À propos », le texte continue sous la photo sur toute la largeur.",
+ "size": 13951358,
+ "sha256": "25bc6fd0079da72a9ad7cc458abaca654faa26b6650c7ae9ccfe3166c0044703",
+ "notes": "Mise à jour v463 : le texte de « À propos » est justifié, comme dans Word.",
  "date": "2026-12-02"
 }
