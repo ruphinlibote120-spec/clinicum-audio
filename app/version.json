@@ -1,9 +1,9 @@
 {
- "versionCode": 478,
- "versionName": "1.478",
+ "versionCode": 479,
+ "versionName": "1.479",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14143291,
- "sha256": "0a734d24e1b4a7f0c53f83b4fa5385a5a83281a7a87dff244586e3d6b341e772",
- "notes": "v475 : fiche Violences sexuelles refaite en détail (protocole psychosocial 2012).",
+ "size": 14180879,
+ "sha256": "f3a57938fe8a7ea7d08063a26103056ab6c938ffe21202793585f5bc3792116a",
+ "notes": "Fiche LNME refaite en détail : médicaments adultes, enfants et dispositifs médicaux avec leur niveau (CS ou HGR), classement AWaRe et points à vérifier.",
  "date": "2026-12-02"
 }
