@@ -1,9 +1,9 @@
 {
- "versionCode": 473,
- "versionName": "1.473",
+ "versionCode": 474,
+ "versionName": "1.474",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14015334,
- "sha256": "a38c8e5c5a7416381f4ddf0b5c69e61194a4d7935b0e0ed09bc1d8f7961cb508",
- "notes": "Mise à jour v470 : fiche du protocole national VIH et PTME reprise en détail (prévention, PrEP, PEP, diagnostic, schémas, suivi, co-infections, soins différenciés).",
+ "size": 14044805,
+ "sha256": "a132034f41cb61e4a2ea5d6585e1a036b1934796706983ec15ee551fa6a58016",
+ "notes": "Choléra, rougeole et mpox (avec nutrition) repris en détail dans les protocoles RDC.",
  "date": "2026-12-02"
 }
