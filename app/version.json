@@ -1,9 +1,9 @@
 {
- "versionCode": 474,
- "versionName": "1.474",
+ "versionCode": 475,
+ "versionName": "1.475",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14044805,
- "sha256": "a132034f41cb61e4a2ea5d6585e1a036b1934796706983ec15ee551fa6a58016",
- "notes": "Choléra, rougeole et mpox (avec nutrition) repris en détail dans les protocoles RDC.",
+ "size": 14089296,
+ "sha256": "05062c3bb92fed40d209b0dee58c6460452f8d8d0deaedb8258a4476d4f09caf",
+ "notes": "Protocoles RDC : la PCIMA (malnutrition aiguë) est reprise en détail, lue en entier, avec les tableaux de doses et de volumes vérifiés.",
  "date": "2026-12-02"
 }
