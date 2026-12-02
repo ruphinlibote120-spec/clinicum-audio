@@ -1,9 +1,9 @@
 {
- "versionCode": 477,
- "versionName": "1.477",
+ "versionCode": 478,
+ "versionName": "1.478",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14124789,
- "sha256": "f2076ef197ba545d8d87878941b75de332b0c9e2739abcceabe8005f6471398a",
- "notes": "Diabète : normes nationales PNLD refaites en détail.",
+ "size": 14143291,
+ "sha256": "0a734d24e1b4a7f0c53f83b4fa5385a5a83281a7a87dff244586e3d6b341e772",
+ "notes": "v475 : fiche Violences sexuelles refaite en détail (protocole psychosocial 2012).",
  "date": "2026-12-02"
 }
