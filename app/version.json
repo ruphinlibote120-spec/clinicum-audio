@@ -1,9 +1,9 @@
 {
- "versionCode": 463,
- "versionName": "1.463",
+ "versionCode": 464,
+ "versionName": "1.464",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 13951092,
- "sha256": "3d32b9be762de63c5b6f7a4d6d3958f750099dc834587acbf610561b6196e733",
- "notes": "v461 : dossier du malade (photos et interprétation d’imagerie réunies en pleine largeur, ordonnance virtuelle directe, statut de fiche retiré) et nouveau texte À propos",
+ "size": 13951216,
+ "sha256": "bc784c2f268d7569ad035210bcdc97942c2f6aa21e2f09f73b9654a4abff9e82",
+ "notes": "Mise à jour v462 : dans « À propos », le texte continue sous la photo sur toute la largeur.",
  "date": "2026-12-02"
 }
