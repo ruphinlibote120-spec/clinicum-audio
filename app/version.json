@@ -1,9 +1,9 @@
 {
- "versionCode": 467,
- "versionName": "1.467",
+ "versionCode": 468,
+ "versionName": "1.468",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 13957105,
- "sha256": "fbf6a1934e097bfa922a45afa9c9b1dec530c7d11e0c0e3b87fa89f7a08618a1",
- "notes": "Mise à jour v465 : 21 nouvelles figures pour les algorithmes de décision (fièvre, coma, convulsions, choc, douleur thoracique…), en français.",
+ "size": 13958625,
+ "sha256": "1f27b2abc9e2c24bfc151234cb7fad23a703ec5a290144d6311c99414edbdaeb",
+ "notes": "Mise à jour v466 : 13 nouvelles figures en français (méningites, acidocétose, tuberculose multirésistante, fibrillation atriale, hémorragie digestive, malnutrition, insuffisance rénale).",
  "date": "2026-12-02"
 }
