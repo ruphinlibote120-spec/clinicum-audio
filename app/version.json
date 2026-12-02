@@ -1,9 +1,9 @@
 {
- "versionCode": 479,
- "versionName": "1.479",
+ "versionCode": 480,
+ "versionName": "1.480",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14180879,
- "sha256": "f3a57938fe8a7ea7d08063a26103056ab6c938ffe21202793585f5bc3792116a",
- "notes": "Fiche LNME refaite en détail : médicaments adultes, enfants et dispositifs médicaux avec leur niveau (CS ou HGR), classement AWaRe et points à vérifier.",
+ "size": 14192634,
+ "sha256": "b3a0dcb35103e660a61767f88626b75bdbd1cd86cbfe762b52da6dd765ca763e",
+ "notes": "Fiche SDMPR refaite en détail : définitions, notification, revue, causes, riposte, 24 indicateurs et points à vérifier.",
  "date": "2026-12-02"
 }
