@@ -1,9 +1,9 @@
 {
- "versionCode": 481,
- "versionName": "1.481",
+ "versionCode": 482,
+ "versionName": "1.482",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14202191,
- "sha256": "fc0467038744d3be619cf95b91471a1ff94f85cadab6daee46469ff138a22535",
- "notes": "Fiche MNE8 refaite en détail : normes, relais communautaire, médicaments du site, directives et points à vérifier.",
+ "size": 14209595,
+ "sha256": "fafb3619fc5526d76a0ebb05f536c40c565202638d2511a1d602cdd8206ee693",
+ "notes": "Bouton « Tout normal » par appareil dans l’examen physique, et champ Allergies avec bandeau d’alerte, repris dans les lettres et le compte rendu.",
  "date": "2026-12-02"
 }
