@@ -1,1 +1,898 @@
-{"v": 5, "maj": "2026-12-02", "format": "il01–il36 : JPEG qualité 95 (1024 px) ; il37 et suivantes : WebP qualité 90 (figures BioRender corrigées et traduites en français, crédit « By Dr Ruphin LIBOTE MAETA »)", "items": [{"id": "il01", "t": "Paludisme grave : cycle du parasite", "sj": "Paludisme grave", "f": "il01.jpg", "b": 87877, "w": 390, "h": 570}, {"id": "il02", "t": "Paludisme : cycle asexué de P. falciparum", "sj": "Paludisme simple", "f": "il02.jpg", "b": 118855, "w": 760, "h": 562}, {"id": "il03", "t": "Paludisme : cycle de transmission", "sj": "Paludisme simple", "f": "il03.jpg", "b": 95233, "w": 1024, "h": 572}, {"id": "il04", "t": "Paludisme : développement des gamétocytes", "sj": "Paludisme simple", "f": "il04.jpg", "b": 114328, "w": 970, "h": 503}, {"id": "il05", "t": "Brûlures : profondeur (1er, 2e et 3e degré)", "sj": "Brûlures", "f": "il05.jpg", "b": 68887, "w": 1024, "h": 572}, {"id": "il06", "t": "Partogramme classique (OMS 1994)", "sj": "Accouchement normal et partogramme", "f": "il06.jpg", "b": 234950, "w": 2048, "h": 1144}, {"id": "il07", "t": "Tamponnade cardiaque : cœur normal et cœur comprimé", "sj": "Péricardite et tamponnade", "f": "il07.jpg", "b": 73582, "w": 1024, "h": 572}, {"id": "il08", "t": "Hémorragie du post-partum : les 4 T", "sj": "Hémorragie du post-partum", "f": "il08.jpg", "b": 70768, "w": 1024, "h": 572}, {"id": "il09", "t": "Insuffisance rénale aiguë : 3 mécanismes", "sj": "Insuffisance rénale aiguë", "f": "il09.jpg", "b": 63246, "w": 1024, "h": 572}, {"id": "il10", "t": "Anémies : classification selon le VGM", "sj": "Anémies", "f": "il10.jpg", "b": 69449, "w": 1024, "h": 572}, {"id": "il11", "t": "Injections : voies intradermique, sous-cutanée et intramusculaire", "sj": "Injections intramusculaires, sous-cutanées et intradermiques", "f": "il11.jpg", "b": 61447, "w": 1024, "h": 572}, {"id": "il12", "t": "Position latérale de sécurité en 4 étapes", "sj": "Position latérale de sécurité", "f": "il12.jpg", "b": 68670, "w": 1024, "h": 572}, {"id": "il13", "t": "Tuberculose : de la contamination à la maladie", "sj": "Tuberculose", "f": "il13.jpg", "b": 75080, "w": 1024, "h": 572}, {"id": "il14", "t": "VIH : cycle du virus et cibles des antirétroviraux", "sj": "VIH", "f": "il14.jpg", "b": 81455, "w": 1024, "h": 572}, {"id": "il15", "t": "Accident vasculaire cérébral : deux mécanismes", "sj": "Accident vasculaire cérébral", "f": "il15.jpg", "b": 80503, "w": 1024, "h": 572}, {"id": "il16", "t": "Drépanocytose : du globule falciforme à la crise", "sj": "Drépanocytose", "f": "il16.jpg", "b": 66580, "w": 1024, "h": 572}, {"id": "il17", "t": "Insuffisance cardiaque : signes gauches et droits", "sj": "Insuffisance cardiaque", "f": "il17.jpg", "b": 86296, "w": 1024, "h": 572}, {"id": "il18", "t": "Thyroïde normale et goitres", "sj": "Goitre et pathologies thyroïdiennes nodulaires", "f": "il18.jpg", "b": 70935, "w": 1024, "h": 572}, {"id": "il19", "t": "Les 4 types de choc", "sj": "Sepsis et choc septique", "f": "il19.jpg", "b": 78498, "w": 1024, "h": 572}, {"id": "il20", "t": "PTME : prévenir la transmission du VIH de la mère à l’enfant", "sj": "Prévention de la transmission mère-enfant du VIH (PTME)", "f": "il20.jpg", "b": 83989, "w": 1024, "h": 572}, {"id": "il21", "t": "Déshydratation de l’enfant : plans A, B et C", "sj": "Algorithme : déshydratation et plans de réhydratation", "f": "il21.jpg", "b": 261621, "w": 2048, "h": 1144}, {"id": "il22", "t": "Schistosomiase : cycle du parasite", "sj": "Schistosomiase (bilharziose)", "f": "il22.jpg", "b": 103111, "w": 1024, "h": 572}, {"id": "il23", "t": "Syndrome coronarien aigu : de la plaque à l’infarctus", "sj": "Syndrome coronarien aigu", "f": "il23.jpg", "b": 36645, "w": 1024, "h": 572}, {"id": "il24", "t": "Thrombose veineuse profonde et embolie pulmonaire", "sj": "Thrombose veineuse profonde et embolie pulmonaire", "f": "il24.jpg", "b": 36411, "w": 1024, "h": 572}, {"id": "il25", "t": "Épilepsie : crises focales et généralisées", "sj": "Épilepsie et état de mal épileptique", "f": "il25.jpg", "b": 35544, "w": 1024, "h": 572}, {"id": "il26", "t": "Ulcère gastroduodénal et Helicobacter pylori", "sj": "Ulcère gastroduodénal et Helicobacter pylori", "f": "il26.jpg", "b": 38696, "w": 1024, "h": 572}, {"id": "il27", "t": "Infection urinaire : de l’urètre au rein", "sj": "Infection urinaire et pyélonéphrite", "f": "il27.jpg", "b": 27848, "w": 1024, "h": 572}, {"id": "il28", "t": "Hépatite B : de la contamination aux complications", "sj": "Hépatites virales", "f": "il28.jpg", "b": 35812, "w": 1024, "h": 572}, {"id": "il29", "t": "Diabète : type 1 et type 2", "sj": "Diabète de type 2 et ses complications", "f": "il29.jpg", "b": 107145, "w": 1024, "h": 572}, {"id": "il30", "t": "Asthme : ce qui rétrécit la bronche", "sj": "Asthme", "f": "il30.jpg", "b": 33772, "w": 1024, "h": 572}, {"id": "il31", "t": "Pré-éclampsie : du placenta aux signes", "sj": "Pré-éclampsie et éclampsie", "f": "il31.jpg", "b": 101207, "w": 1024, "h": 572}, {"id": "il32", "t": "Grossesse extra-utérine : la trompe et la rupture", "sj": "Grossesse extra-utérine", "f": "il32.jpg", "b": 72610, "w": 1024, "h": 572}, {"id": "il33", "t": "Trypanosomiase humaine africaine : deux stades", "sj": "Trypanosomiase humaine africaine", "f": "il33.jpg", "b": 103860, "w": 1024, "h": 572}, {"id": "il34", "t": "Choléra : de l’eau contaminée à la déshydratation", "sj": "Choléra", "f": "il34.jpg", "b": 36531, "w": 1024, "h": 572}, {"id": "il35", "t": "Fièvre typhoïde : de la contamination aux complications", "sj": "Fièvre typhoïde", "f": "il35.jpg", "b": 35038, "w": 1024, "h": 572}, {"id": "il36", "t": "Maladie à virus Ebola : transmission et prévention", "sj": "Maladie à virus Ebola", "f": "il36.jpg", "b": 37724, "w": 1024, "h": 572}, {"id": "il37", "t": "Asthme allergique : physiopathologie moléculaire", "sj": "Asthme", "f": "il37.webp", "b": 340678, "w": 2048, "h": 1454}, {"id": "il38", "t": "Asthme : rôle des cellules ILC2", "sj": "Asthme", "f": "il38.webp", "b": 82774, "w": 1080, "h": 756}, {"id": "il39", "t": "Asthme allergique : rôle de Blimp-1", "sj": "Asthme", "f": "il39.webp", "b": 66622, "w": 2048, "h": 1434}, {"id": "il40", "t": "Asthme : sensibilisation allergique des voies aériennes", "sj": "Asthme", "f": "il40.webp", "b": 92490, "w": 1080, "h": 756}, {"id": "il41", "t": "Asthme : voies inflammatoires de type 2 et biothérapies", "sj": "Asthme", "f": "il41.webp", "b": 117386, "w": 2048, "h": 1434}, {"id": "il42", "t": "Vitamine D et asthme de l’enfant", "sj": "Asthme", "f": "il42.webp", "b": 34474, "w": 1080, "h": 756}, {"id": "il43", "t": "COVID-19 : protéine Spike, réponse immunitaire et vaccin", "sj": "COVID-19", "f": "il43.webp", "b": 94328, "w": 1080, "h": 756}, {"id": "il44", "t": "Protéine Spike du SARS-CoV-2 : conformations fermée et ouverte", "sj": "COVID-19", "f": "il44.webp", "b": 94294, "w": 1080, "h": 756}, {"id": "il45", "t": "COVID-19 : l’orage cytokinique", "sj": "COVID-19", "f": "il45.webp", "b": 88540, "w": 1029, "h": 720}, {"id": "il46", "t": "Comparaison de la grippe, du COVID-19, du SRAS et du MERS", "sj": "Grippe", "f": "il46.webp", "b": 85126, "w": 1440, "h": 1008}, {"id": "il47", "t": "COVID-19 : symptômes, transmission, prévention et traitement", "sj": "COVID-19", "f": "il47.webp", "b": 155420, "w": 2048, "h": 1434}, {"id": "il48", "t": "COVID-19 : tests PCR et sérologique", "sj": "COVID-19", "f": "il48.webp", "b": 95826, "w": 1440, "h": 1068}, {"id": "il49", "t": "Tuberculose : de l’infection au granulome et aux formes cliniques", "sj": "Tuberculose", "f": "il49.webp", "b": 322470, "w": 2048, "h": 1471}, {"id": "il50", "t": "Tuberculose : pathogenèse", "sj": "Tuberculose", "f": "il50.webp", "b": 57344, "w": 1080, "h": 801}, {"id": "il51", "t": "BPCO : développement de la maladie", "sj": "Bronchopneumopathie chronique obstructive (BPCO)", "f": "il51.webp", "b": 59380, "w": 1080, "h": 756}, {"id": "il52", "t": "Pneumocoque : biosynthèse du peptidoglycane", "sj": "Pneumonie communautaire", "f": "il52.webp", "b": 75420, "w": 1080, "h": 756}, {"id": "il53", "t": "Paludisme grave : formes cliniques et mécanismes", "sj": "Paludisme grave", "f": "il53.webp", "b": 234970, "w": 2048, "h": 1434}, {"id": "il54", "t": "Babesia : le mérozoïte", "sj": "Paludisme simple", "f": "il54.webp", "b": 27828, "w": 1080, "h": 756}, {"id": "il55", "t": "Maladies du système nerveux central : macrophages M1 et M2", "sj": "Méningo-encéphalites", "f": "il55.webp", "b": 39198, "w": 1080, "h": 756}, {"id": "il56", "t": "Paroi des bactéries à Gram positif", "sj": "Coloration de Gram : technique et lecture", "f": "il56.webp", "b": 100808, "w": 1080, "h": 756}, {"id": "il57", "t": "Paroi des bactéries à Gram négatif", "sj": "Coloration de Gram : technique et lecture", "f": "il57.webp", "b": 83482, "w": 1080, "h": 756}, {"id": "il58", "t": "Bactéries à Gram négatif : vésicules de la membrane externe", "sj": "Sepsis et choc septique", "f": "il58.webp", "b": 87918, "w": 1080, "h": 756}, {"id": "il59", "t": "Cibles des traitements antimicrobiens", "sj": "Sepsis et choc septique", "f": "il59.webp", "b": 68226, "w": 1080, "h": 756}, {"id": "il60", "t": "Mécanismes d’action des antihypertenseurs", "sj": "Hypertension artérielle", "f": "il60.webp", "b": 281578, "w": 2048, "h": 1429}, {"id": "il61", "t": "Hypertension artérielle : physiopathologie et atteintes des organes cibles", "sj": "Hypertension artérielle", "f": "il61.webp", "b": 247716, "w": 2048, "h": 1472}, {"id": "il62", "t": "Hypertension : comorbidités associées", "sj": "Hypertension artérielle", "f": "il62.webp", "b": 43140, "w": 1080, "h": 756}, {"id": "il63", "t": "Insuffisance cardiaque : comorbidités associées", "sj": "Insuffisance cardiaque", "f": "il63.webp", "b": 56660, "w": 1080, "h": 756}, {"id": "il64", "t": "Mesure de la pression artérielle : méthode auscultatoire", "sj": "Mesure de la tension artérielle et de la saturation en oxygène", "f": "il64.webp", "b": 57902, "w": 1080, "h": 756}, {"id": "il65", "t": "Inflammation : voie de l’acide arachidonique", "sj": "Prise en charge de la douleur", "f": "il65.webp", "b": 39242, "w": 1080, "h": 756}, {"id": "il66", "t": "Insuline : sites d’injection", "sj": "Injection d’insuline : technique, sites et conservation", "f": "il66.webp", "b": 18138, "w": 720, "h": 504}, {"id": "il67", "t": "Rétinopathie diabétique : signes au fond d’œil", "sj": "Rétinopathie diabétique et hypertensive", "f": "il67.webp", "b": 68504, "w": 1080, "h": 756}, {"id": "il68", "t": "Œdème maculaire diabétique : nouveaux traitements", "sj": "Rétinopathie diabétique et hypertensive", "f": "il68.webp", "b": 94040, "w": 1080, "h": 801}, {"id": "il69", "t": "Neuropathie diabétique : pathogenèse", "sj": "Neuropathies périphériques", "f": "il69.webp", "b": 104258, "w": 2048, "h": 1434}, {"id": "il70", "t": "Arthrose, articulation saine et arthrite inflammatoire", "sj": "Arthrose", "f": "il70.webp", "b": 231400, "w": 2048, "h": 1272}, {"id": "il71", "t": "VIH : mécanisme d’infection", "sj": "Infection par le VIH et infections opportunistes", "f": "il71.webp", "b": 59804, "w": 1440, "h": 1008}, {"id": "il72", "t": "VIH : cycle du virus et cibles des médicaments", "sj": "Infection par le VIH et infections opportunistes", "f": "il72.webp", "b": 93804, "w": 1440, "h": 1008}, {"id": "il73", "t": "Intestin : plaque de Peyer", "sj": "Fièvre typhoïde", "f": "il73.webp", "b": 60606, "w": 1440, "h": 1008}, {"id": "il74", "t": "Réponse inflammatoire et cicatrisation d’une plaie", "sj": "Plaies, cicatrisation et prophylaxie antitétanique", "f": "il74.webp", "b": 79082, "w": 1080, "h": 756}, {"id": "il75", "t": "Thyroïde normale et maladie de Basedow", "sj": "Hyperthyroïdie", "f": "il75.webp", "b": 80578, "w": 1080, "h": 801}, {"id": "il76", "t": "Antigènes thymo-indépendants (TI-2) : activation des lymphocytes B", "sj": "Vaccination (calendrier et chaîne du froid)", "f": "il76.webp", "b": 63878, "w": 1080, "h": 756}, {"id": "il77", "t": "Mucoviscidose : couples de co-infection Pseudomonas aeruginosa et Staphylococcus aureus", "sj": "Bronchectasies", "f": "il77.webp", "b": 65344, "w": 1080, "h": 756}, {"id": "il78", "t": "Maladie de Lyme : symptômes par phase", "sj": "Fièvre récurrente (borréliose)", "f": "il78.webp", "b": 77182, "w": 1080, "h": 756}, {"id": "il79", "t": "Cytokines et cellules immunitaires autour d’une masse cellulaire", "sj": "", "f": "il79.webp", "b": 35628, "w": 1080, "h": 756}]}
+{
+ "v": 6,
+ "maj": "2026-12-02",
+ "format": "il01–il36 : JPEG qualité 95 (1024 px) ; il37 et suivantes : WebP qualité 90 (figures BioRender corrigées et traduites en français, crédit « By Dr Ruphin LIBOTE MAETA ») ; il80 et suivantes : PNG 1080 px (schémas dessinés pour Clinicum, en français)",
+ "items": [
+  {
+   "id": "il01",
+   "t": "Paludisme grave : cycle du parasite",
+   "sj": "Paludisme grave",
+   "f": "il01.jpg",
+   "b": 87877,
+   "w": 390,
+   "h": 570
+  },
+  {
+   "id": "il02",
+   "t": "Paludisme : cycle asexué de P. falciparum",
+   "sj": "Paludisme simple",
+   "f": "il02.jpg",
+   "b": 118855,
+   "w": 760,
+   "h": 562
+  },
+  {
+   "id": "il03",
+   "t": "Paludisme : cycle de transmission",
+   "sj": "Paludisme simple",
+   "f": "il03.jpg",
+   "b": 95233,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il04",
+   "t": "Paludisme : développement des gamétocytes",
+   "sj": "Paludisme simple",
+   "f": "il04.jpg",
+   "b": 114328,
+   "w": 970,
+   "h": 503
+  },
+  {
+   "id": "il05",
+   "t": "Brûlures : profondeur (1er, 2e et 3e degré)",
+   "sj": "Brûlures",
+   "f": "il05.jpg",
+   "b": 68887,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il06",
+   "t": "Partogramme classique (OMS 1994)",
+   "sj": "Accouchement normal et partogramme",
+   "f": "il06.jpg",
+   "b": 234950,
+   "w": 2048,
+   "h": 1144
+  },
+  {
+   "id": "il07",
+   "t": "Tamponnade cardiaque : cœur normal et cœur comprimé",
+   "sj": "Péricardite et tamponnade",
+   "f": "il07.jpg",
+   "b": 73582,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il08",
+   "t": "Hémorragie du post-partum : les 4 T",
+   "sj": "Hémorragie du post-partum",
+   "f": "il08.jpg",
+   "b": 70768,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il09",
+   "t": "Insuffisance rénale aiguë : 3 mécanismes",
+   "sj": "Insuffisance rénale aiguë",
+   "f": "il09.jpg",
+   "b": 63246,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il10",
+   "t": "Anémies : classification selon le VGM",
+   "sj": "Anémies",
+   "f": "il10.jpg",
+   "b": 69449,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il11",
+   "t": "Injections : voies intradermique, sous-cutanée et intramusculaire",
+   "sj": "Injections intramusculaires, sous-cutanées et intradermiques",
+   "f": "il11.jpg",
+   "b": 61447,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il12",
+   "t": "Position latérale de sécurité en 4 étapes",
+   "sj": "Position latérale de sécurité",
+   "f": "il12.jpg",
+   "b": 68670,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il13",
+   "t": "Tuberculose : de la contamination à la maladie",
+   "sj": "Tuberculose",
+   "f": "il13.jpg",
+   "b": 75080,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il14",
+   "t": "VIH : cycle du virus et cibles des antirétroviraux",
+   "sj": "VIH",
+   "f": "il14.jpg",
+   "b": 81455,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il15",
+   "t": "Accident vasculaire cérébral : deux mécanismes",
+   "sj": "Accident vasculaire cérébral",
+   "f": "il15.jpg",
+   "b": 80503,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il16",
+   "t": "Drépanocytose : du globule falciforme à la crise",
+   "sj": "Drépanocytose",
+   "f": "il16.jpg",
+   "b": 66580,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il17",
+   "t": "Insuffisance cardiaque : signes gauches et droits",
+   "sj": "Insuffisance cardiaque",
+   "f": "il17.jpg",
+   "b": 86296,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il18",
+   "t": "Thyroïde normale et goitres",
+   "sj": "Goitre et pathologies thyroïdiennes nodulaires",
+   "f": "il18.jpg",
+   "b": 70935,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il19",
+   "t": "Les 4 types de choc",
+   "sj": "Sepsis et choc septique",
+   "f": "il19.jpg",
+   "b": 78498,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il20",
+   "t": "PTME : prévenir la transmission du VIH de la mère à l’enfant",
+   "sj": "Prévention de la transmission mère-enfant du VIH (PTME)",
+   "f": "il20.jpg",
+   "b": 83989,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il21",
+   "t": "Déshydratation de l’enfant : plans A, B et C",
+   "sj": "Algorithme : déshydratation et plans de réhydratation",
+   "f": "il21.jpg",
+   "b": 261621,
+   "w": 2048,
+   "h": 1144
+  },
+  {
+   "id": "il22",
+   "t": "Schistosomiase : cycle du parasite",
+   "sj": "Schistosomiase (bilharziose)",
+   "f": "il22.jpg",
+   "b": 103111,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il23",
+   "t": "Syndrome coronarien aigu : de la plaque à l’infarctus",
+   "sj": "Syndrome coronarien aigu",
+   "f": "il23.jpg",
+   "b": 36645,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il24",
+   "t": "Thrombose veineuse profonde et embolie pulmonaire",
+   "sj": "Thrombose veineuse profonde et embolie pulmonaire",
+   "f": "il24.jpg",
+   "b": 36411,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il25",
+   "t": "Épilepsie : crises focales et généralisées",
+   "sj": "Épilepsie et état de mal épileptique",
+   "f": "il25.jpg",
+   "b": 35544,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il26",
+   "t": "Ulcère gastroduodénal et Helicobacter pylori",
+   "sj": "Ulcère gastroduodénal et Helicobacter pylori",
+   "f": "il26.jpg",
+   "b": 38696,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il27",
+   "t": "Infection urinaire : de l’urètre au rein",
+   "sj": "Infection urinaire et pyélonéphrite",
+   "f": "il27.jpg",
+   "b": 27848,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il28",
+   "t": "Hépatite B : de la contamination aux complications",
+   "sj": "Hépatites virales",
+   "f": "il28.jpg",
+   "b": 35812,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il29",
+   "t": "Diabète : type 1 et type 2",
+   "sj": "Diabète de type 2 et ses complications",
+   "f": "il29.jpg",
+   "b": 107145,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il30",
+   "t": "Asthme : ce qui rétrécit la bronche",
+   "sj": "Asthme",
+   "f": "il30.jpg",
+   "b": 33772,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il31",
+   "t": "Pré-éclampsie : du placenta aux signes",
+   "sj": "Pré-éclampsie et éclampsie",
+   "f": "il31.jpg",
+   "b": 101207,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il32",
+   "t": "Grossesse extra-utérine : la trompe et la rupture",
+   "sj": "Grossesse extra-utérine",
+   "f": "il32.jpg",
+   "b": 72610,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il33",
+   "t": "Trypanosomiase humaine africaine : deux stades",
+   "sj": "Trypanosomiase humaine africaine",
+   "f": "il33.jpg",
+   "b": 103860,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il34",
+   "t": "Choléra : de l’eau contaminée à la déshydratation",
+   "sj": "Choléra",
+   "f": "il34.jpg",
+   "b": 36531,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il35",
+   "t": "Fièvre typhoïde : de la contamination aux complications",
+   "sj": "Fièvre typhoïde",
+   "f": "il35.jpg",
+   "b": 35038,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il36",
+   "t": "Maladie à virus Ebola : transmission et prévention",
+   "sj": "Maladie à virus Ebola",
+   "f": "il36.jpg",
+   "b": 37724,
+   "w": 1024,
+   "h": 572
+  },
+  {
+   "id": "il37",
+   "t": "Asthme allergique : physiopathologie moléculaire",
+   "sj": "Asthme",
+   "f": "il37.webp",
+   "b": 340678,
+   "w": 2048,
+   "h": 1454
+  },
+  {
+   "id": "il38",
+   "t": "Asthme : rôle des cellules ILC2",
+   "sj": "Asthme",
+   "f": "il38.webp",
+   "b": 82774,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il39",
+   "t": "Asthme allergique : rôle de Blimp-1",
+   "sj": "Asthme",
+   "f": "il39.webp",
+   "b": 66622,
+   "w": 2048,
+   "h": 1434
+  },
+  {
+   "id": "il40",
+   "t": "Asthme : sensibilisation allergique des voies aériennes",
+   "sj": "Asthme",
+   "f": "il40.webp",
+   "b": 92490,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il41",
+   "t": "Asthme : voies inflammatoires de type 2 et biothérapies",
+   "sj": "Asthme",
+   "f": "il41.webp",
+   "b": 117386,
+   "w": 2048,
+   "h": 1434
+  },
+  {
+   "id": "il42",
+   "t": "Vitamine D et asthme de l’enfant",
+   "sj": "Asthme",
+   "f": "il42.webp",
+   "b": 34474,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il43",
+   "t": "COVID-19 : protéine Spike, réponse immunitaire et vaccin",
+   "sj": "COVID-19",
+   "f": "il43.webp",
+   "b": 94328,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il44",
+   "t": "Protéine Spike du SARS-CoV-2 : conformations fermée et ouverte",
+   "sj": "COVID-19",
+   "f": "il44.webp",
+   "b": 94294,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il45",
+   "t": "COVID-19 : l’orage cytokinique",
+   "sj": "COVID-19",
+   "f": "il45.webp",
+   "b": 88540,
+   "w": 1029,
+   "h": 720
+  },
+  {
+   "id": "il46",
+   "t": "Comparaison de la grippe, du COVID-19, du SRAS et du MERS",
+   "sj": "Grippe",
+   "f": "il46.webp",
+   "b": 85126,
+   "w": 1440,
+   "h": 1008
+  },
+  {
+   "id": "il47",
+   "t": "COVID-19 : symptômes, transmission, prévention et traitement",
+   "sj": "COVID-19",
+   "f": "il47.webp",
+   "b": 155420,
+   "w": 2048,
+   "h": 1434
+  },
+  {
+   "id": "il48",
+   "t": "COVID-19 : tests PCR et sérologique",
+   "sj": "COVID-19",
+   "f": "il48.webp",
+   "b": 95826,
+   "w": 1440,
+   "h": 1068
+  },
+  {
+   "id": "il49",
+   "t": "Tuberculose : de l’infection au granulome et aux formes cliniques",
+   "sj": "Tuberculose",
+   "f": "il49.webp",
+   "b": 322470,
+   "w": 2048,
+   "h": 1471
+  },
+  {
+   "id": "il50",
+   "t": "Tuberculose : pathogenèse",
+   "sj": "Tuberculose",
+   "f": "il50.webp",
+   "b": 57344,
+   "w": 1080,
+   "h": 801
+  },
+  {
+   "id": "il51",
+   "t": "BPCO : développement de la maladie",
+   "sj": "Bronchopneumopathie chronique obstructive (BPCO)",
+   "f": "il51.webp",
+   "b": 59380,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il52",
+   "t": "Pneumocoque : biosynthèse du peptidoglycane",
+   "sj": "Pneumonie communautaire",
+   "f": "il52.webp",
+   "b": 75420,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il53",
+   "t": "Paludisme grave : formes cliniques et mécanismes",
+   "sj": "Paludisme grave",
+   "f": "il53.webp",
+   "b": 234970,
+   "w": 2048,
+   "h": 1434
+  },
+  {
+   "id": "il54",
+   "t": "Babesia : le mérozoïte",
+   "sj": "Paludisme simple",
+   "f": "il54.webp",
+   "b": 27828,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il55",
+   "t": "Maladies du système nerveux central : macrophages M1 et M2",
+   "sj": "Méningo-encéphalites",
+   "f": "il55.webp",
+   "b": 39198,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il56",
+   "t": "Paroi des bactéries à Gram positif",
+   "sj": "Coloration de Gram : technique et lecture",
+   "f": "il56.webp",
+   "b": 100808,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il57",
+   "t": "Paroi des bactéries à Gram négatif",
+   "sj": "Coloration de Gram : technique et lecture",
+   "f": "il57.webp",
+   "b": 83482,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il58",
+   "t": "Bactéries à Gram négatif : vésicules de la membrane externe",
+   "sj": "Sepsis et choc septique",
+   "f": "il58.webp",
+   "b": 87918,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il59",
+   "t": "Cibles des traitements antimicrobiens",
+   "sj": "Sepsis et choc septique",
+   "f": "il59.webp",
+   "b": 68226,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il60",
+   "t": "Mécanismes d’action des antihypertenseurs",
+   "sj": "Hypertension artérielle",
+   "f": "il60.webp",
+   "b": 281578,
+   "w": 2048,
+   "h": 1429
+  },
+  {
+   "id": "il61",
+   "t": "Hypertension artérielle : physiopathologie et atteintes des organes cibles",
+   "sj": "Hypertension artérielle",
+   "f": "il61.webp",
+   "b": 247716,
+   "w": 2048,
+   "h": 1472
+  },
+  {
+   "id": "il62",
+   "t": "Hypertension : comorbidités associées",
+   "sj": "Hypertension artérielle",
+   "f": "il62.webp",
+   "b": 43140,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il63",
+   "t": "Insuffisance cardiaque : comorbidités associées",
+   "sj": "Insuffisance cardiaque",
+   "f": "il63.webp",
+   "b": 56660,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il64",
+   "t": "Mesure de la pression artérielle : méthode auscultatoire",
+   "sj": "Mesure de la tension artérielle et de la saturation en oxygène",
+   "f": "il64.webp",
+   "b": 57902,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il65",
+   "t": "Inflammation : voie de l’acide arachidonique",
+   "sj": "Prise en charge de la douleur",
+   "f": "il65.webp",
+   "b": 39242,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il66",
+   "t": "Insuline : sites d’injection",
+   "sj": "Injection d’insuline : technique, sites et conservation",
+   "f": "il66.webp",
+   "b": 18138,
+   "w": 720,
+   "h": 504
+  },
+  {
+   "id": "il67",
+   "t": "Rétinopathie diabétique : signes au fond d’œil",
+   "sj": "Rétinopathie diabétique et hypertensive",
+   "f": "il67.webp",
+   "b": 68504,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il68",
+   "t": "Œdème maculaire diabétique : nouveaux traitements",
+   "sj": "Rétinopathie diabétique et hypertensive",
+   "f": "il68.webp",
+   "b": 94040,
+   "w": 1080,
+   "h": 801
+  },
+  {
+   "id": "il69",
+   "t": "Neuropathie diabétique : pathogenèse",
+   "sj": "Neuropathies périphériques",
+   "f": "il69.webp",
+   "b": 104258,
+   "w": 2048,
+   "h": 1434
+  },
+  {
+   "id": "il70",
+   "t": "Arthrose, articulation saine et arthrite inflammatoire",
+   "sj": "Arthrose",
+   "f": "il70.webp",
+   "b": 231400,
+   "w": 2048,
+   "h": 1272
+  },
+  {
+   "id": "il71",
+   "t": "VIH : mécanisme d’infection",
+   "sj": "Infection par le VIH et infections opportunistes",
+   "f": "il71.webp",
+   "b": 59804,
+   "w": 1440,
+   "h": 1008
+  },
+  {
+   "id": "il72",
+   "t": "VIH : cycle du virus et cibles des médicaments",
+   "sj": "Infection par le VIH et infections opportunistes",
+   "f": "il72.webp",
+   "b": 93804,
+   "w": 1440,
+   "h": 1008
+  },
+  {
+   "id": "il73",
+   "t": "Intestin : plaque de Peyer",
+   "sj": "Fièvre typhoïde",
+   "f": "il73.webp",
+   "b": 60606,
+   "w": 1440,
+   "h": 1008
+  },
+  {
+   "id": "il74",
+   "t": "Réponse inflammatoire et cicatrisation d’une plaie",
+   "sj": "Plaies, cicatrisation et prophylaxie antitétanique",
+   "f": "il74.webp",
+   "b": 79082,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il75",
+   "t": "Thyroïde normale et maladie de Basedow",
+   "sj": "Hyperthyroïdie",
+   "f": "il75.webp",
+   "b": 80578,
+   "w": 1080,
+   "h": 801
+  },
+  {
+   "id": "il76",
+   "t": "Antigènes thymo-indépendants (TI-2) : activation des lymphocytes B",
+   "sj": "Vaccination (calendrier et chaîne du froid)",
+   "f": "il76.webp",
+   "b": 63878,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il77",
+   "t": "Mucoviscidose : couples de co-infection Pseudomonas aeruginosa et Staphylococcus aureus",
+   "sj": "Bronchectasies",
+   "f": "il77.webp",
+   "b": 65344,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il78",
+   "t": "Maladie de Lyme : symptômes par phase",
+   "sj": "Fièvre récurrente (borréliose)",
+   "f": "il78.webp",
+   "b": 77182,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il79",
+   "t": "Cytokines et cellules immunitaires autour d’une masse cellulaire",
+   "sj": "",
+   "f": "il79.webp",
+   "b": 35628,
+   "w": 1080,
+   "h": 756
+  },
+  {
+   "id": "il80",
+   "t": "Drépanocytose, physiopathologie (1/6) : de la mutation à l’HbS polymérisable",
+   "sj": "Drépanocytose",
+   "f": "il80.png",
+   "b": 205638,
+   "w": 1080,
+   "h": 1144
+  },
+  {
+   "id": "il81",
+   "t": "Drépanocytose, physiopathologie (2/6) : facteurs qui déclenchent la polymérisation",
+   "sj": "Drépanocytose",
+   "f": "il81.png",
+   "b": 179984,
+   "w": 1080,
+   "h": 941
+  },
+  {
+   "id": "il82",
+   "t": "Drépanocytose, physiopathologie (3/6) : polymérisation et lésion du globule",
+   "sj": "Drépanocytose",
+   "f": "il82.png",
+   "b": 238363,
+   "w": 1080,
+   "h": 1535
+  },
+  {
+   "id": "il83",
+   "t": "Drépanocytose, physiopathologie (4/6) : vaso-occlusion et inflammation",
+   "sj": "Drépanocytose",
+   "f": "il83.png",
+   "b": 203186,
+   "w": 1080,
+   "h": 1116
+  },
+  {
+   "id": "il84",
+   "t": "Drépanocytose, physiopathologie (5/6) : hémolyse et monoxyde d’azote",
+   "sj": "Drépanocytose",
+   "f": "il84.png",
+   "b": 210749,
+   "w": 1080,
+   "h": 1201
+  },
+  {
+   "id": "il85",
+   "t": "Drépanocytose, physiopathologie (6/6) : rate et manifestations",
+   "sj": "Drépanocytose",
+   "f": "il85.png",
+   "b": 216737,
+   "w": 1080,
+   "h": 1341
+  },
+  {
+   "id": "il86",
+   "t": "Drépanocytose : transmission génétique (AS × AS et AS × AA)",
+   "sj": "Drépanocytose",
+   "f": "il86.png",
+   "b": 233267,
+   "w": 1080,
+   "h": 1544
+  },
+  {
+   "id": "il87",
+   "t": "Arrêt cardiaque de l’adulte : algorithme de réanimation (1/2)",
+   "sj": "Arrêt cardiaque et réanimation cardiopulmonaire",
+   "f": "il87.png",
+   "b": 258475,
+   "w": 1080,
+   "h": 1622
+  },
+  {
+   "id": "il88",
+   "t": "Arrêt cardiaque de l’adulte : RCP de qualité et causes réversibles (2/2)",
+   "sj": "Arrêt cardiaque et réanimation cardiopulmonaire",
+   "f": "il88.png",
+   "b": 231151,
+   "w": 1080,
+   "h": 1463
+  },
+  {
+   "id": "il89",
+   "t": "Hypoglycémie : conduite à tenir",
+   "sj": "Hypoglycémie",
+   "f": "il89.png",
+   "b": 273440,
+   "w": 1080,
+   "h": 1661
+  },
+  {
+   "id": "il90",
+   "t": "Polytraumatisé : prise en charge initiale A, B, C, D, E",
+   "sj": "Polytraumatisé et choc hémorragique",
+   "f": "il90.png",
+   "b": 245229,
+   "w": 1080,
+   "h": 1720
+  },
+  {
+   "id": "il91",
+   "t": "Dengue : les trois phases de la maladie (1/2)",
+   "sj": "Dengue",
+   "f": "il91.png",
+   "b": 245275,
+   "w": 1080,
+   "h": 1678
+  },
+  {
+   "id": "il92",
+   "t": "Dengue : signes d’alarme et orientation du patient (2/2)",
+   "sj": "Dengue",
+   "f": "il92.png",
+   "b": 281111,
+   "w": 1080,
+   "h": 1752
+  },
+  {
+   "id": "il93",
+   "t": "Hépatite B : marqueurs sérologiques dans le temps (1/2)",
+   "sj": "Hépatites virales",
+   "f": "il93.png",
+   "b": 235452,
+   "w": 1080,
+   "h": 1730
+  },
+  {
+   "id": "il94",
+   "t": "Hépatite B : interpréter les marqueurs (2/2)",
+   "sj": "Hépatites virales",
+   "f": "il94.png",
+   "b": 187461,
+   "w": 1080,
+   "h": 1388
+  },
+  {
+   "id": "il95",
+   "t": "Embolie pulmonaire : score de Wells, D-dimères, imagerie",
+   "sj": "Thrombose veineuse profonde et embolie pulmonaire",
+   "f": "il95.png",
+   "b": 248568,
+   "w": 1080,
+   "h": 1794
+  },
+  {
+   "id": "il96",
+   "t": "Thrombose veineuse profonde : score de Wells, D-dimères, échographie",
+   "sj": "Thrombose veineuse profonde et embolie pulmonaire",
+   "f": "il96.png",
+   "b": 245385,
+   "w": 1080,
+   "h": 1777
+  },
+  {
+   "id": "il97",
+   "t": "Plaie et tétanos : prophylaxie selon le statut vaccinal",
+   "sj": "Tétanos",
+   "f": "il97.png",
+   "b": 200543,
+   "w": 1080,
+   "h": 1274
+  },
+  {
+   "id": "il98",
+   "t": "AVC aigu : décision et délais",
+   "sj": "Accident vasculaire cérébral",
+   "f": "il98.png",
+   "b": 277247,
+   "w": 1080,
+   "h": 1766
+  },
+  {
+   "id": "il99",
+   "t": "Anémies : orientation selon le VGM et les réticulocytes",
+   "sj": "Anémies",
+   "f": "il99.png",
+   "b": 247306,
+   "w": 1080,
+   "h": 1593
+  }
+ ]
+}
