@@ -1,9 +1,9 @@
 {
- "versionCode": 466,
- "versionName": "1.466",
+ "versionCode": 467,
+ "versionName": "1.467",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 13954532,
- "sha256": "7f476ebdd3f9bba5b5545b465d0ec14fa236308741e817d6d796ea9c2bcf0bf5",
- "notes": "Mise à jour v464 : 20 nouvelles figures médicales en français et zoom des figures amélioré.",
+ "size": 13957105,
+ "sha256": "fbf6a1934e097bfa922a45afa9c9b1dec530c7d11e0c0e3b87fa89f7a08618a1",
+ "notes": "Mise à jour v465 : 21 nouvelles figures pour les algorithmes de décision (fièvre, coma, convulsions, choc, douleur thoracique…), en français.",
  "date": "2026-12-02"
 }
