@@ -1,5 +1,5 @@
 {
- "v": 6,
+ "v": 7,
  "maj": "2026-12-02",
  "format": "il01–il36 : JPEG qualité 95 (1024 px) ; il37 et suivantes : WebP qualité 90 (figures BioRender corrigées et traduites en français, crédit « By Dr Ruphin LIBOTE MAETA ») ; il80 et suivantes : PNG 1080 px (schémas dessinés pour Clinicum, en français)",
  "items": [
@@ -893,6 +893,195 @@
    "b": 247306,
    "w": 1080,
    "h": 1593
+  },
+  {
+   "id": "il100",
+   "t": "Algorithme : fièvre de l’adulte (1/2)",
+   "sj": "Algorithme : fièvre de l’adulte en zone tropicale",
+   "f": "il100.png",
+   "b": 202442,
+   "w": 1080,
+   "h": 1409
+  },
+  {
+   "id": "il101",
+   "t": "Algorithme : fièvre de l’adulte (2/2)",
+   "sj": "Algorithme : fièvre de l’adulte en zone tropicale",
+   "f": "il101.png",
+   "b": 157111,
+   "w": 1080,
+   "h": 1074
+  },
+  {
+   "id": "il102",
+   "t": "Algorithme : fièvre de l’enfant (1/2)",
+   "sj": "Algorithme : fièvre de l’enfant de moins de 5 ans",
+   "f": "il102.png",
+   "b": 206278,
+   "w": 1080,
+   "h": 1339
+  },
+  {
+   "id": "il103",
+   "t": "Algorithme : fièvre de l’enfant (2/2)",
+   "sj": "Algorithme : fièvre de l’enfant de moins de 5 ans",
+   "f": "il103.png",
+   "b": 126708,
+   "w": 1080,
+   "h": 839
+  },
+  {
+   "id": "il104",
+   "t": "Douleur thoracique : ECG et infarctus (1/2)",
+   "sj": "Algorithme : douleur thoracique aiguë",
+   "f": "il104.png",
+   "b": 236509,
+   "w": 1080,
+   "h": 1709
+  },
+  {
+   "id": "il105",
+   "t": "Douleur thoracique : reconnaître la cause (2/2)",
+   "sj": "Algorithme : douleur thoracique aiguë",
+   "f": "il105.png",
+   "b": 215356,
+   "w": 1080,
+   "h": 1446
+  },
+  {
+   "id": "il106",
+   "t": "Coma : premiers gestes (1/3)",
+   "sj": "Algorithme : altération de la conscience et coma",
+   "f": "il106.png",
+   "b": 191729,
+   "w": 1080,
+   "h": 1322
+  },
+  {
+   "id": "il107",
+   "t": "Coma : surveillance et transfert (2/3)",
+   "sj": "Algorithme : altération de la conscience et coma",
+   "f": "il107.png",
+   "b": 131193,
+   "w": 1080,
+   "h": 890
+  },
+  {
+   "id": "il108",
+   "t": "Coma : orientation selon les signes (3/3)",
+   "sj": "Algorithme : altération de la conscience et coma",
+   "f": "il108.png",
+   "b": 176630,
+   "w": 1080,
+   "h": 1172
+  },
+  {
+   "id": "il109",
+   "t": "Convulsions : chronologie (1/2)",
+   "sj": "Algorithme : convulsions",
+   "f": "il109.png",
+   "b": 213118,
+   "w": 1080,
+   "h": 1494
+  },
+  {
+   "id": "il110",
+   "t": "Convulsions : traiter la cause (2/2)",
+   "sj": "Algorithme : convulsions",
+   "f": "il110.png",
+   "b": 199979,
+   "w": 1080,
+   "h": 1384
+  },
+  {
+   "id": "il111",
+   "t": "État de choc : reconnaître et classer (1/2)",
+   "sj": "Algorithme : état de choc",
+   "f": "il111.png",
+   "b": 211499,
+   "w": 1080,
+   "h": 1364
+  },
+  {
+   "id": "il112",
+   "t": "État de choc : traiter selon le type (2/2)",
+   "sj": "Algorithme : état de choc",
+   "f": "il112.png",
+   "b": 237379,
+   "w": 1080,
+   "h": 1450
+  },
+  {
+   "id": "il113",
+   "t": "Douleur abdominale : gravité d’abord (1/2)",
+   "sj": "Algorithme : douleur abdominale aiguë",
+   "f": "il113.png",
+   "b": 193378,
+   "w": 1080,
+   "h": 1339
+  },
+  {
+   "id": "il114",
+   "t": "Douleur abdominale : siège et conduite (2/2)",
+   "sj": "Algorithme : douleur abdominale aiguë",
+   "f": "il114.png",
+   "b": 235397,
+   "w": 1080,
+   "h": 1607
+  },
+  {
+   "id": "il115",
+   "t": "Déshydratation : classer (1/2)",
+   "sj": "Algorithme : déshydratation et plans de réhydratation",
+   "f": "il115.png",
+   "b": 193975,
+   "w": 1080,
+   "h": 1285
+  },
+  {
+   "id": "il116",
+   "t": "Déshydratation : plans A, B, C (2/2)",
+   "sj": "Algorithme : déshydratation et plans de réhydratation",
+   "f": "il116.png",
+   "b": 239583,
+   "w": 1080,
+   "h": 1567
+  },
+  {
+   "id": "il117",
+   "t": "Céphalée : signes d’alerte (1/3)",
+   "sj": "Algorithme : céphalée aiguë et signes d’alerte",
+   "f": "il117.png",
+   "b": 134399,
+   "w": 1080,
+   "h": 937
+  },
+  {
+   "id": "il118",
+   "t": "Céphalée : démarche et conduite (2/3)",
+   "sj": "Algorithme : céphalée aiguë et signes d’alerte",
+   "f": "il118.png",
+   "b": 186483,
+   "w": 1080,
+   "h": 1300
+  },
+  {
+   "id": "il119",
+   "t": "Céphalée : orientation selon les signes (3/3)",
+   "sj": "Algorithme : céphalée aiguë et signes d’alerte",
+   "f": "il119.png",
+   "b": 223636,
+   "w": 1080,
+   "h": 1485
+  },
+  {
+   "id": "il120",
+   "t": "Anémie : décision de transfusion",
+   "sj": "Algorithme : anémie et décision de transfusion",
+   "f": "il120.png",
+   "b": 242628,
+   "w": 1080,
+   "h": 1673
   }
  ]
 }
