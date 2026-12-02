@@ -1,9 +1,9 @@
 {
- "versionCode": 485,
- "versionName": "1.485",
+ "versionCode": 486,
+ "versionName": "1.486",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14258858,
- "sha256": "9ef90e2bb020dddab46f81928a564b78fa82bbca9e58c59ffc9d85c2815dc066",
- "notes": "Calculateurs : bouton Ajouter au dossier, calculs proposés selon la fiche, plus de champs préremplis, recherche directe, alertes sur les valeurs inhabituelles.",
+ "size": 14263681,
+ "sha256": "2cbf771f3a80e5cf5a13a7b231e71209fbddfaad9e14fe1f7df55507fa7750f1",
+ "notes": "Abréviations : 177 sigles ajoutés (fiches par département, protocoles de la RDC, scores des calculateurs), 1 654 au total.",
  "date": "2026-12-02"
 }
