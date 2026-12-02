@@ -1,9 +1,9 @@
 {
- "versionCode": 470,
- "versionName": "1.470",
+ "versionCode": 472,
+ "versionName": "1.472",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 13971199,
- "sha256": "5584be76b3dfd4bc9ccb1b94f1418f7eebbb807358e7977a83b4ad36130e8270",
- "notes": "Mise à jour v468 : fiche du protocole national du paludisme reprise en détail (doses par poids, gravité, grossesse, épidémie, prévention).",
+ "size": 13993816,
+ "sha256": "0515cf674f06ca1f862879047fc16b45852b86720ce6c6d012ce4ca35b529dd2",
+ "notes": "Mise à jour v469 : fiche du protocole national de la tuberculose reprise en détail (diagnostic, schémas adulte et enfant, TB résistante, TPT, effets indésirables).",
  "date": "2026-12-02"
 }
