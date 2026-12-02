@@ -1,9 +1,9 @@
 {
- "versionCode": 475,
- "versionName": "1.475",
+ "versionCode": 476,
+ "versionName": "1.476",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14089296,
- "sha256": "05062c3bb92fed40d209b0dee58c6460452f8d8d0deaedb8258a4476d4f09caf",
- "notes": "Protocoles RDC : la PCIMA (malnutrition aiguë) est reprise en détail, lue en entier, avec les tableaux de doses et de volumes vérifiés.",
+ "size": 14111203,
+ "sha256": "5c9a33535f86a0052746c30419159c75cf336ace1aa1bff467d0ddd91fe64001",
+ "notes": "Calendrier vaccinal (PEV) et drépanocytose (protocole national PNLCD) refaits en détail.",
  "date": "2026-12-02"
 }
