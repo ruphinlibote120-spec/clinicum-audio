@@ -1,9 +1,9 @@
 {
- "versionCode": 487,
- "versionName": "1.487",
+ "versionCode": 488,
+ "versionName": "1.488",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14293443,
- "sha256": "599fd226809c3f153f0179321e10aa591b743038c1777966199cb24d481656cb",
- "notes": "Quiz : 5 nouveaux thèmes (signes cliniques, triades, abréviations, calculateurs, protocoles nationaux de la RDC) et mélange mis à jour.",
+ "size": 14310756,
+ "sha256": "63c7ffdc335f35d805c98859c65764b286fb477dd825b562c9efe8f34b5ec9f6",
+ "notes": "Nouveau : Rufus, votre assistant médical. Touchez le bouton rond en bas à droite, posez votre question : réponse écrite et lue à voix haute, à partir des fiches de l’application, sans Internet.",
  "date": "2026-12-02"
 }
