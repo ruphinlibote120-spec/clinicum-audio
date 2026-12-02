@@ -1,9 +1,9 @@
 {
- "versionCode": 468,
- "versionName": "1.468",
+ "versionCode": 469,
+ "versionName": "1.469",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 13958625,
- "sha256": "1f27b2abc9e2c24bfc151234cb7fad23a703ec5a290144d6311c99414edbdaeb",
- "notes": "Mise à jour v466 : 13 nouvelles figures en français (méningites, acidocétose, tuberculose multirésistante, fibrillation atriale, hémorragie digestive, malnutrition, insuffisance rénale).",
+ "size": 13960179,
+ "sha256": "2b06e074059666c81e00b0df2a239b62574c5654b1e35b9e93577390e2c1ae7a",
+ "notes": "Mise à jour v467 : 14 nouvelles figures en français (onchocercose, filarioses, loase, vers intestinaux, amibiase, pré-éclampsie, hémorragie du post-partum, paludisme simple).",
  "date": "2026-12-02"
 }
