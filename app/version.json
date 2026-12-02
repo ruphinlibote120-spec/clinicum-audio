@@ -1,9 +1,9 @@
 {
- "versionCode": 469,
- "versionName": "1.469",
+ "versionCode": 470,
+ "versionName": "1.470",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 13960179,
- "sha256": "2b06e074059666c81e00b0df2a239b62574c5654b1e35b9e93577390e2c1ae7a",
- "notes": "Mise à jour v467 : 14 nouvelles figures en français (onchocercose, filarioses, loase, vers intestinaux, amibiase, pré-éclampsie, hémorragie du post-partum, paludisme simple).",
+ "size": 13971199,
+ "sha256": "5584be76b3dfd4bc9ccb1b94f1418f7eebbb807358e7977a83b4ad36130e8270",
+ "notes": "Mise à jour v468 : fiche du protocole national du paludisme reprise en détail (doses par poids, gravité, grossesse, épidémie, prévention).",
  "date": "2026-12-02"
 }
