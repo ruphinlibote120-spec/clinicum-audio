@@ -1,9 +1,9 @@
 {
- "versionCode": 471,
- "versionName": "1.471",
+ "versionCode": 473,
+ "versionName": "1.473",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 13993823,
- "sha256": "aaf51c8a0f3f9bd5839cd107bc834eeadfb3db8b8f51d22b7a910d42c80f8939",
- "notes": "Mise à jour v469 : fiche du protocole national de la tuberculose reprise en détail (diagnostic, schémas adulte et enfant, TB résistante, TPT, effets indésirables).",
+ "size": 14015334,
+ "sha256": "a38c8e5c5a7416381f4ddf0b5c69e61194a4d7935b0e0ed09bc1d8f7961cb508",
+ "notes": "Mise à jour v470 : fiche du protocole national VIH et PTME reprise en détail (prévention, PrEP, PEP, diagnostic, schémas, suivi, co-infections, soins différenciés).",
  "date": "2026-12-02"
 }
