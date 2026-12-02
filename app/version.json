@@ -1,9 +1,9 @@
 {
- "versionCode": 462,
- "versionName": "1.462",
+ "versionCode": 463,
+ "versionName": "1.463",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 13950364,
- "sha256": "e8b5662a696084633b286494243f93330c33a189e4546d6e116dde04eaddbd53",
- "notes": "v460 : 43 nouvelles figures médicales en français (téléchargeables à la demande), crédit By Dr Ruphin LIBOTE MAETA",
+ "size": 13951092,
+ "sha256": "3d32b9be762de63c5b6f7a4d6d3958f750099dc834587acbf610561b6196e733",
+ "notes": "v461 : dossier du malade (photos et interprétation d’imagerie réunies en pleine largeur, ordonnance virtuelle directe, statut de fiche retiré) et nouveau texte À propos",
  "date": "2026-12-02"
 }
