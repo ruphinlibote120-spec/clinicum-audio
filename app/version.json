@@ -1,9 +1,9 @@
 {
- "versionCode": 465,
- "versionName": "1.465",
+ "versionCode": 466,
+ "versionName": "1.466",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 13951358,
- "sha256": "25bc6fd0079da72a9ad7cc458abaca654faa26b6650c7ae9ccfe3166c0044703",
- "notes": "Mise à jour v463 : le texte de « À propos » est justifié, comme dans Word.",
+ "size": 13954532,
+ "sha256": "7f476ebdd3f9bba5b5545b465d0ec14fa236308741e817d6d796ea9c2bcf0bf5",
+ "notes": "Mise à jour v464 : 20 nouvelles figures médicales en français et zoom des figures amélioré.",
  "date": "2026-12-02"
 }
