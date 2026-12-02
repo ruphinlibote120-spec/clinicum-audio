@@ -1,9 +1,9 @@
 {
- "versionCode": 482,
- "versionName": "1.482",
+ "versionCode": 483,
+ "versionName": "1.483",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14209595,
- "sha256": "fafb3619fc5526d76a0ebb05f536c40c565202638d2511a1d602cdd8206ee693",
- "notes": "Bouton « Tout normal » par appareil dans l’examen physique, et champ Allergies avec bandeau d’alerte, repris dans les lettres et le compte rendu.",
+ "size": 14253674,
+ "sha256": "7d193aa3d6461080d10ac8eb9d7dc8af0d7d4d0e0f6b197f1253f0128a7c65af",
+ "notes": "Cinq fiches au choix : Standard (Médecine interne), Chirurgie, Pédiatrie, Gynécologie-obstétrique et Neuropsychiatrie, avec bandeau de fiche, pastilles dans la liste et reprise dans les comptes rendus.",
  "date": "2026-12-02"
 }
