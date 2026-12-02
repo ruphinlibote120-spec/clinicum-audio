@@ -1,5 +1,5 @@
 {
- "v": 7,
+ "v": 8,
  "maj": "2026-12-02",
  "format": "il01–il36 : JPEG qualité 95 (1024 px) ; il37 et suivantes : WebP qualité 90 (figures BioRender corrigées et traduites en français, crédit « By Dr Ruphin LIBOTE MAETA ») ; il80 et suivantes : PNG 1080 px (schémas dessinés pour Clinicum, en français)",
  "items": [
@@ -1082,6 +1082,123 @@
    "b": 242628,
    "w": 1080,
    "h": 1673
+  },
+  {
+   "id": "il121",
+   "t": "Méningites : décision devant une suspicion (1/3)",
+   "sj": "Méningites",
+   "f": "il121.png",
+   "b": 240470,
+   "w": 1080,
+   "h": 1689
+  },
+  {
+   "id": "il122",
+   "t": "Méningites : le liquide cérébro-spinal (2/3)",
+   "sj": "Méningites",
+   "f": "il122.png",
+   "b": 239545,
+   "w": 1080,
+   "h": 1515
+  },
+  {
+   "id": "il123",
+   "t": "Méningites : traitement (3/3)",
+   "sj": "Méningites",
+   "f": "il123.png",
+   "b": 250843,
+   "w": 1080,
+   "h": 1790
+  },
+  {
+   "id": "il124",
+   "t": "Acidocétose : les trois temps du traitement (1/2)",
+   "sj": "Acidocétose diabétique",
+   "f": "il124.png",
+   "b": 213240,
+   "w": 1080,
+   "h": 1322
+  },
+  {
+   "id": "il125",
+   "t": "Acidocétose : potassium et surveillance (2/2)",
+   "sj": "Acidocétose diabétique",
+   "f": "il125.png",
+   "b": 179460,
+   "w": 1080,
+   "h": 1261
+  },
+  {
+   "id": "il126",
+   "t": "Tuberculose multirésistante : diagnostic et traitement",
+   "sj": "Tuberculose multirésistante (TB-MR)",
+   "f": "il126.png",
+   "b": 240786,
+   "w": 1080,
+   "h": 1586
+  },
+  {
+   "id": "il127",
+   "t": "Fibrillation atriale : rythme et fréquence (1/2)",
+   "sj": "Fibrillation atriale",
+   "f": "il127.png",
+   "b": 206200,
+   "w": 1080,
+   "h": 1531
+  },
+  {
+   "id": "il128",
+   "t": "Fibrillation atriale : prévenir l’AVC (2/2)",
+   "sj": "Fibrillation atriale",
+   "f": "il128.png",
+   "b": 190371,
+   "w": 1080,
+   "h": 1556
+  },
+  {
+   "id": "il129",
+   "t": "Hémorragie digestive haute : réanimer et choisir (1/2)",
+   "sj": "Hémorragie digestive haute",
+   "f": "il129.png",
+   "b": 227355,
+   "w": 1080,
+   "h": 1589
+  },
+  {
+   "id": "il130",
+   "t": "Hémorragie digestive haute : hémostase et prévention (2/2)",
+   "sj": "Hémorragie digestive haute",
+   "f": "il130.png",
+   "b": 176764,
+   "w": 1080,
+   "h": 1234
+  },
+  {
+   "id": "il131",
+   "t": "Malnutrition aiguë sévère : classer et orienter (1/2)",
+   "sj": "Malnutrition aiguë sévère de l’enfant",
+   "f": "il131.png",
+   "b": 218897,
+   "w": 1080,
+   "h": 1417
+  },
+  {
+   "id": "il132",
+   "t": "Malnutrition aiguë sévère : étapes à l’hôpital (2/2)",
+   "sj": "Malnutrition aiguë sévère de l’enfant",
+   "f": "il132.png",
+   "b": 206658,
+   "w": 1080,
+   "h": 1133
+  },
+  {
+   "id": "il133",
+   "t": "Insuffisance rénale aiguë : orientation",
+   "sj": "Insuffisance rénale aiguë",
+   "f": "il133.png",
+   "b": 234105,
+   "w": 1080,
+   "h": 1516
   }
  ]
 }
