@@ -1,9 +1,9 @@
 {
- "versionCode": 486,
- "versionName": "1.486",
+ "versionCode": 487,
+ "versionName": "1.487",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14263681,
- "sha256": "2cbf771f3a80e5cf5a13a7b231e71209fbddfaad9e14fe1f7df55507fa7750f1",
- "notes": "Abréviations : 177 sigles ajoutés (fiches par département, protocoles de la RDC, scores des calculateurs), 1 654 au total.",
+ "size": 14293443,
+ "sha256": "599fd226809c3f153f0179321e10aa591b743038c1777966199cb24d481656cb",
+ "notes": "Quiz : 5 nouveaux thèmes (signes cliniques, triades, abréviations, calculateurs, protocoles nationaux de la RDC) et mélange mis à jour.",
  "date": "2026-12-02"
 }
