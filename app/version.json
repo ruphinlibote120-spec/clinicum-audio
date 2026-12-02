@@ -1,9 +1,9 @@
 {
- "versionCode": 480,
- "versionName": "1.480",
+ "versionCode": 481,
+ "versionName": "1.481",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14192634,
- "sha256": "b3a0dcb35103e660a61767f88626b75bdbd1cd86cbfe762b52da6dd765ca763e",
- "notes": "Fiche SDMPR refaite en détail : définitions, notification, revue, causes, riposte, 24 indicateurs et points à vérifier.",
+ "size": 14202191,
+ "sha256": "fc0467038744d3be619cf95b91471a1ff94f85cadab6daee46469ff138a22535",
+ "notes": "Fiche MNE8 refaite en détail : normes, relais communautaire, médicaments du site, directives et points à vérifier.",
  "date": "2026-12-02"
 }
