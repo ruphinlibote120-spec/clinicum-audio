@@ -1,9 +1,9 @@
 {
- "versionCode": 484,
- "versionName": "1.484",
+ "versionCode": 485,
+ "versionName": "1.485",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14253877,
- "sha256": "72156e4036f31442625bc6e05cff37955adae41b76221e635b8c6d51af31d893",
- "notes": "Espace entre le champ de recherche et les filtres ; bloc « Aller à une rubrique » retiré du menu (le bouton flottant reste).",
+ "size": 14258858,
+ "sha256": "9ef90e2bb020dddab46f81928a564b78fa82bbca9e58c59ffc9d85c2815dc066",
+ "notes": "Calculateurs : bouton Ajouter au dossier, calculs proposés selon la fiche, plus de champs préremplis, recherche directe, alertes sur les valeurs inhabituelles.",
  "date": "2026-12-02"
 }
