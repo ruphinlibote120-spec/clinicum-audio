@@ -1,9 +1,9 @@
 {
- "versionCode": 490,
- "versionName": "1.490",
+ "versionCode": 491,
+ "versionName": "1.491",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14321179,
- "sha256": "82a9ec2d63be70bc7076521b1e29d0d71e710bd082bfe4f2c888b346b8977191",
- "notes": "Rufus : le micro et la voix sont maintenant bien reconnus sur Android.",
+ "size": 14321465,
+ "sha256": "9bc9f508756ea8ba6476619b3b48476a4e8e2f378c1d12807f1ee19da01fd962",
+ "notes": "Rufus lit maintenant toute la réponse, avec une voix un peu plus rapide et naturelle.",
  "date": "2026-12-03"
 }
