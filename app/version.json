@@ -1,9 +1,9 @@
 {
- "versionCode": 500,
- "versionName": "1.500",
+ "versionCode": 501,
+ "versionName": "1.501",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 16353271,
- "sha256": "edfbed6331f899b43a7d3fea969ce69da6ae94f3a498038f1f90c5d6c470c2d2",
- "notes": "Nouvelle rubrique « Infectiologie et médecine tropicale » en haut du Menu : fiches complètes de Staphylococcus aureus et de Streptococcus pyogenes, liste alphabétique des micro-organismes, recherche d’un germe, et 10 planches de bactériologie (Gram, structure, culture, évasion immunitaire, toxines). La recherche partout trouve aussi ces fiches.",
+ "size": 17754414,
+ "sha256": "f7fd4d1d98cdfacdc008b48c29b9b0ef1a9fc0f9e22f6ea46d8a5350c111e414",
+ "notes": "Rubrique Infectiologie : nouvelle fiche Clostridium tetani (tétanos) avec 5 planches, et nouveau « Tableau comparatif des bactéries » (Gram, culture, tests biochimiques, toxines) pour réviser les différences. La recherche partout et Rufus reconnaissent maintenant les germes, leurs maladies et les lignes du tableau.",
  "date": "2026-12-03"
 }
