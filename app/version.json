@@ -1,9 +1,9 @@
 {
- "versionCode": 506,
- "versionName": "1.506",
+ "versionCode": 507,
+ "versionName": "1.507",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18844401,
- "sha256": "810f0baa76b58f21a73c0b3dbe7711dfa15539fa4402589897865a35fb8b90cb",
- "notes": "Listes de 183 parasites, 160 champignons et 15 prions dans Infectiologie, avec recherche.",
+ "size": 18844499,
+ "sha256": "5c03a0ce7d2c659d4295fac575d9740b7b069a21edbc2fea259184cea91a0c86",
+ "notes": "Recherche : les mots exacts (maladies, noms courants) passent avant les mots contenus dans un autre mot.",
  "date": "2026-12-03"
 }
