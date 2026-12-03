@@ -1,9 +1,9 @@
 {
- "versionCode": 507,
- "versionName": "1.507",
+ "versionCode": 508,
+ "versionName": "1.508",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18844499,
- "sha256": "5c03a0ce7d2c659d4295fac575d9740b7b069a21edbc2fea259184cea91a0c86",
- "notes": "Recherche : les mots exacts (maladies, noms courants) passent avant les mots contenus dans un autre mot.",
+ "size": 18869595,
+ "sha256": "9cca46fc4c1550ded96ae5480d52089d970f29cad7ac1c4d2f2905f4a80916ca",
+ "notes": "Nouvelles listes de noms dans Infectiologie : scorpions, araignées, serpents, oiseaux venimeux, moustiques, mouches et autres insectes vecteurs, tiques, mollusques, autres animaux venimeux et réservoirs animaux.",
  "date": "2026-12-03"
 }
