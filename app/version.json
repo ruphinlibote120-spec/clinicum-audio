@@ -1,9 +1,9 @@
 {
- "versionCode": 489,
- "versionName": "1.489",
+ "versionCode": 490,
+ "versionName": "1.490",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14320509,
- "sha256": "ba619d3ce656a5e959da884dc8b8874c204935e46220d8104a849cdcaee4b404",
- "notes": "Rufus : micro natif pour poser vos questions à voix haute, voix d’Android réparée, état de connexion réel.",
+ "size": 14321179,
+ "sha256": "82a9ec2d63be70bc7076521b1e29d0d71e710bd082bfe4f2c888b346b8977191",
+ "notes": "Rufus : le micro et la voix sont maintenant bien reconnus sur Android.",
  "date": "2026-12-03"
 }
