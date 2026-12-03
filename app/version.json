@@ -1,9 +1,9 @@
 {
- "versionCode": 499,
- "versionName": "1.499",
+ "versionCode": 500,
+ "versionName": "1.500",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14333922,
- "sha256": "70a4d0bbe99f55de04f8c414c66382f1ef068de971b9eaf8ab2d455f8c9464c6",
- "notes": "Rufus : halo plus grand avec 6 ondulations qui ne sont plus coupées sur les bords, et interrupteurs des réglages de la voix corrigés (bouton centré, forme de pilule).",
+ "size": 16353271,
+ "sha256": "edfbed6331f899b43a7d3fea969ce69da6ae94f3a498038f1f90c5d6c470c2d2",
+ "notes": "Nouvelle rubrique « Infectiologie et médecine tropicale » en haut du Menu : fiches complètes de Staphylococcus aureus et de Streptococcus pyogenes, liste alphabétique des micro-organismes, recherche d’un germe, et 10 planches de bactériologie (Gram, structure, culture, évasion immunitaire, toxines). La recherche partout trouve aussi ces fiches.",
  "date": "2026-12-03"
 }
