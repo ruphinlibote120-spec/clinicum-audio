@@ -1,9 +1,9 @@
 {
- "versionCode": 504,
- "versionName": "1.504",
+ "versionCode": 505,
+ "versionName": "1.505",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18834999,
- "sha256": "81a8a5330724bd7c92eb56047c47620d93786e215e14e473267043ecd116a6a3",
- "notes": "Liste de 160 virus dans Infectiologie, recherche par nom, sigle ou maladie.",
+ "size": 18837877,
+ "sha256": "5b244c38323464de2a0f39179492bb75f418950eb1187db9fd1e1051e729b565",
+ "notes": "Liste des virus portée à 263 noms (103 virus hors livres ajoutés).",
  "date": "2026-12-03"
 }
