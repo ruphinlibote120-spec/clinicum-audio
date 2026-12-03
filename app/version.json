@@ -1,9 +1,9 @@
 {
- "versionCode": 511,
- "versionName": "1.511",
+ "versionCode": 512,
+ "versionName": "1.512",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18883727,
- "sha256": "1cae125731c15725687bec27a9e72ba1b5c58fac2142700f666664b94448d9dd",
- "notes": "Nouvel écran Administrateur en direct, code d’établissement pour un hôpital, déconnexion après 7 jours hors connexion et rappel quotidien de paiement à 10 jours de la fin.",
+ "size": 18884574,
+ "sha256": "b9436a89351c1ae3d8615594bd26ebe57b8cd2875ca6745e94f64bf2af42a2b7",
+ "notes": "Bouton WhatsApp dans le rappel d’abonnement et l’écran d’expiration, avec un message déjà écrit pour demander ou renouveler l’abonnement.",
  "date": "2026-12-03"
 }
