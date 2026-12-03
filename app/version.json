@@ -1,9 +1,9 @@
 {
- "versionCode": 494,
- "versionName": "1.494",
+ "versionCode": 495,
+ "versionName": "1.495",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14329254,
- "sha256": "3fa12ab11f6805f85f0ced17035b8358176b95cd71cffe0662ada4b2a87f0da9",
- "notes": "Un bandeau signale quand un filtre de recherche cache des dossiers, avec un bouton Tout afficher.",
+ "size": 14330074,
+ "sha256": "e1d2bfbdb1f9e387776128129005bd858831645f53f18e6b56ba3d38902785da",
+ "notes": "Rufus dit clairement qu'il ne peut pas encore lire les dossiers au lieu de proposer une fiche sans rapport.",
  "date": "2026-12-03"
 }
