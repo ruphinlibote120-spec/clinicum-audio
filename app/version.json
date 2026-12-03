@@ -1,9 +1,9 @@
 {
- "versionCode": 498,
- "versionName": "1.498",
+ "versionCode": 499,
+ "versionName": "1.499",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14333401,
- "sha256": "68e5b064bc7824daa0fe7ed663c93593bf8b0096fb6c5752365aa3a81f983706",
- "notes": "Quand vous allez dans Claude pour une synthèse, Clinicum garde votre place et vous ramène sur la publication, avec un bouton pour coller la réponse.",
+ "size": 14333922,
+ "sha256": "70a4d0bbe99f55de04f8c414c66382f1ef068de971b9eaf8ab2d455f8c9464c6",
+ "notes": "Rufus : halo plus grand avec 6 ondulations qui ne sont plus coupées sur les bords, et interrupteurs des réglages de la voix corrigés (bouton centré, forme de pilule).",
  "date": "2026-12-03"
 }
