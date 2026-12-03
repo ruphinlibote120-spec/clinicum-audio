@@ -1,9 +1,9 @@
 {
- "versionCode": 503,
- "versionName": "1.503",
+ "versionCode": 504,
+ "versionName": "1.504",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18828302,
- "sha256": "c6ef4b329b0baa384ef8a68138b544973910485c45ddc364a094b24d4398d69b",
- "notes": "Liste de 1 400 bactéries pathogènes dans Infectiologie, par ordre alphabétique, avec recherche.",
+ "size": 18834999,
+ "sha256": "81a8a5330724bd7c92eb56047c47620d93786e215e14e473267043ecd116a6a3",
+ "notes": "Liste de 160 virus dans Infectiologie, recherche par nom, sigle ou maladie.",
  "date": "2026-12-03"
 }
