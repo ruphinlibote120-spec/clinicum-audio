@@ -1,9 +1,9 @@
 {
- "versionCode": 510,
- "versionName": "1.510",
+ "versionCode": 511,
+ "versionName": "1.511",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18875556,
- "sha256": "ad79f99a7c3c9e761bc46faba8a59d377181bb38ba7cee1be65600a79e207f0e",
- "notes": "Chaque nom de la rubrique Infectiologie s’affiche en entier avec son nom courant, sa famille et son statut (dans les livres ou hors livres), avec une légende en haut.",
+ "size": 18883727,
+ "sha256": "1cae125731c15725687bec27a9e72ba1b5c58fac2142700f666664b94448d9dd",
+ "notes": "Nouvel écran Administrateur en direct, code d’établissement pour un hôpital, déconnexion après 7 jours hors connexion et rappel quotidien de paiement à 10 jours de la fin.",
  "date": "2026-12-03"
 }
