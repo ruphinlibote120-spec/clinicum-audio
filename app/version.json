@@ -1,9 +1,9 @@
 {
- "versionCode": 496,
- "versionName": "1.496",
+ "versionCode": 497,
+ "versionName": "1.497",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14330866,
- "sha256": "f8329b40817e4fdb21b20e48376a34621a14fc55b5f36918c0ebe9507610f245",
- "notes": "Les fiches du haut ont une bande de couleur et une étiquette par département : Médecine interne en bleu ciel (MI), Pédiatrie en orange. Plusieurs départements : bande partagée et étiquettes multiples.",
+ "size": 14331293,
+ "sha256": "62b30adb78c8df8c03e649deaf988877e822a6d98d61a160a3764b766c85940f",
+ "notes": "Le N° du dossier se remplit tout seul en croissant : 001, 002, 003… (modifiable).",
  "date": "2026-12-03"
 }
