@@ -1,9 +1,9 @@
 {
- "versionCode": 509,
- "versionName": "1.509",
+ "versionCode": 510,
+ "versionName": "1.510",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18875363,
- "sha256": "bad74a7750ad06b51cabd6f9ed7545f87dba0123d16708fc2795c34eed75b0ac",
- "notes": "Listes de la rubrique Infectiologie plus claires (genre en titre avec nom français, filtres, couleurs), Bulinus contortus ajouté, et la fenêtre des nouveautés s’ouvre de nouveau au lancement.",
+ "size": 18875556,
+ "sha256": "ad79f99a7c3c9e761bc46faba8a59d377181bb38ba7cee1be65600a79e207f0e",
+ "notes": "Chaque nom de la rubrique Infectiologie s’affiche en entier avec son nom courant, sa famille et son statut (dans les livres ou hors livres), avec une légende en haut.",
  "date": "2026-12-03"
 }
