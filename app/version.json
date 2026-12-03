@@ -1,9 +1,9 @@
 {
- "versionCode": 502,
- "versionName": "1.502",
+ "versionCode": 503,
+ "versionName": "1.503",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18813803,
- "sha256": "2e4e97dcfb05564796a60363ff9a97afc9270f31471bf8c94935ce2fe7c0e529",
- "notes": "Nouvelle fiche : Clostridium botulinum (botulisme), 5 planches, tableau comparatif mis à jour.",
+ "size": 18828302,
+ "sha256": "c6ef4b329b0baa384ef8a68138b544973910485c45ddc364a094b24d4398d69b",
+ "notes": "Liste de 1 400 bactéries pathogènes dans Infectiologie, par ordre alphabétique, avec recherche.",
  "date": "2026-12-03"
 }
