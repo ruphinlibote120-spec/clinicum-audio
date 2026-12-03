@@ -1,9 +1,9 @@
 {
- "versionCode": 505,
- "versionName": "1.505",
+ "versionCode": 506,
+ "versionName": "1.506",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18837877,
- "sha256": "5b244c38323464de2a0f39179492bb75f418950eb1187db9fd1e1051e729b565",
- "notes": "Liste des virus portée à 263 noms (103 virus hors livres ajoutés).",
+ "size": 18844401,
+ "sha256": "810f0baa76b58f21a73c0b3dbe7711dfa15539fa4402589897865a35fb8b90cb",
+ "notes": "Listes de 183 parasites, 160 champignons et 15 prions dans Infectiologie, avec recherche.",
  "date": "2026-12-03"
 }
