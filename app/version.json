@@ -1,9 +1,9 @@
 {
- "versionCode": 492,
- "versionName": "1.492",
+ "versionCode": 493,
+ "versionName": "1.493",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14328495,
- "sha256": "7662fa7efa410150ac85e01033ae9b4ff1aa574e098f93a52d0e30d562357d0c",
- "notes": "Rufus mains libres et plus naturel, 5 fiches visibles en haut avec étiquette de département, lieu d’exercice à la place des Cliniques universitaires.",
+ "size": 14328487,
+ "sha256": "4e070fc83e80ae3b95af22e0b0bc365b56a87b6361e2c29b40324a6cc9471abd",
+ "notes": "Rufus mains libres et plus naturel, 5 fiches visibles en haut avec étiquette de département, lieu d’exercice saisi par l’utilisateur.",
  "date": "2026-12-03"
 }
