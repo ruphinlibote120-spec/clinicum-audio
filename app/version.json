@@ -1,9 +1,9 @@
 {
- "versionCode": 488,
- "versionName": "1.488",
+ "versionCode": 489,
+ "versionName": "1.489",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14310756,
- "sha256": "63c7ffdc335f35d805c98859c65764b286fb477dd825b562c9efe8f34b5ec9f6",
- "notes": "Nouveau : Rufus, votre assistant médical. Touchez le bouton rond en bas à droite, posez votre question : réponse écrite et lue à voix haute, à partir des fiches de l’application, sans Internet.",
- "date": "2026-12-02"
+ "size": 14320509,
+ "sha256": "ba619d3ce656a5e959da884dc8b8874c204935e46220d8104a849cdcaee4b404",
+ "notes": "Rufus : micro natif pour poser vos questions à voix haute, voix d’Android réparée, état de connexion réel.",
+ "date": "2026-12-03"
 }
