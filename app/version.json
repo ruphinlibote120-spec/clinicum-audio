@@ -1,9 +1,9 @@
 {
- "versionCode": 497,
- "versionName": "1.497",
+ "versionCode": 498,
+ "versionName": "1.498",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 14331293,
- "sha256": "62b30adb78c8df8c03e649deaf988877e822a6d98d61a160a3764b766c85940f",
- "notes": "Le N° du dossier se remplit tout seul en croissant : 001, 002, 003… (modifiable).",
+ "size": 14333401,
+ "sha256": "68e5b064bc7824daa0fe7ed663c93593bf8b0096fb6c5752365aa3a81f983706",
+ "notes": "Quand vous allez dans Claude pour une synthèse, Clinicum garde votre place et vous ramène sur la publication, avec un bouton pour coller la réponse.",
  "date": "2026-12-03"
 }
