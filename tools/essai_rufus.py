@@ -19,7 +19,12 @@ async def one(nom, text):
     await edge_tts.Communicate(text, V, rate="-10%").save(raw)
     subprocess.check_call(["ffmpeg","-y","-loglevel","error","-i",raw,"-af","loudnorm=I=-14:TP=-1.0:LRA=9","-ar","24000","-ac","1","-b:a","48k",f"essai/{nom}.mp3"])
     os.remove(raw); print("ok", nom, flush=True)
+TXT = ("Non, pas de sel en excès chez un hypertendu. Voilà l'essentiel. Le sel retient l'eau dans le corps, "
+  "le volume de sang augmente, et la tension monte. On conseille donc moins de cinq grammes de sel par jour, "
+  "soit environ une petite cuillère à café, en comptant le sel caché dans les aliments préparés et les bouillons. "
+  "Alors, en pratique : saler très peu à la cuisson, ne pas resaler à table, et goûter avant de saler. "
+  "Ce sont des repères généraux : adaptez-les au patient, surtout s'il a une insuffisance rénale ou cardiaque.")
 async def main():
     os.makedirs("essai", exist_ok=True)
-    await one("rufus-avant", AVANT); await one("rufus-apres", APRES)
+    await one("rufus-henri-sel", TXT)
 asyncio.run(main())
