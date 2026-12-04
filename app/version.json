@@ -1,9 +1,9 @@
 {
- "versionCode": 521,
- "versionName": "1.521",
+ "versionCode": 522,
+ "versionName": "1.522",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18915359,
- "sha256": "addeb4164944fafe76ae30849607e3aafc85229163ad8f29285c0d5fba28a3be",
- "notes": "Nouveau : Rufus garde ses réponses d’Internet dans une mémoire partagée entre tous les utilisateurs.",
+ "size": 18915957,
+ "sha256": "e2146aca650405b2e7884e2c9438c9a52820a0383c083d690c82f29833b94639",
+ "notes": "Nouveau : l’écran « Mémoire de Rufus » dans Administrateur pour voir et supprimer les réponses gardées.",
  "date": "2026-12-04"
 }
