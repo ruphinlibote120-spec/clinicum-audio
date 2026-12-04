@@ -1,9 +1,9 @@
 {
- "versionCode": 513,
- "versionName": "1.513",
+ "versionCode": 514,
+ "versionName": "1.514",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18889728,
- "sha256": "a69074a5be9c059207a1e93310bbb43782050aacb0cdc83af2febb7c08b97994",
- "notes": "Espace Administrateur en plein écran avec trois onglets (Personnes, Activité, Réglages), numéro WhatsApp et ligne de paiement modifiables.",
- "date": "2026-12-03"
+ "size": 18898657,
+ "sha256": "f529c8cef17a17f4b29bcbfa990be991f777d07bbf030055572b47af1cadb78c",
+ "notes": "Nouvelle visionneuse d’images (zoom, Pivoter, partage), bouton Rufus partout qui connaît la fiche ouverte, audio : vitesse, minuterie, reprise après appel, casque.",
+ "date": "2026-12-04"
 }
