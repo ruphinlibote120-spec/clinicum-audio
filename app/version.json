@@ -1,9 +1,9 @@
 {
- "versionCode": 523,
- "versionName": "1.523",
+ "versionCode": 524,
+ "versionName": "1.524",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18919591,
- "sha256": "627411be782219705a87b9ba7d7cc51ffaef75b59b4a7011723962238016ad76",
- "notes": "Tous les boutons d’intelligence artificielle passent par Claude (même limite de 40 par jour que Rufus). Une carte montre la progression : étapes, temps, texte qui s’écrit, annulation possible.",
+ "size": 18919867,
+ "sha256": "a04a42d9e11fea6e1f232a40ef6b500ad3ef995d9acdab4fab7e40a2ab67d77d",
+ "notes": "Les dossiers de patients ne sont plus copiables par la sauvegarde Android ; blocage réel des essais de codes ; débogage à distance désactivé.",
  "date": "2026-12-04"
 }
