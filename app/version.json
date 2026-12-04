@@ -1,9 +1,9 @@
 {
- "versionCode": 524,
- "versionName": "1.524",
+ "versionCode": 525,
+ "versionName": "1.525",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18919867,
- "sha256": "a04a42d9e11fea6e1f232a40ef6b500ad3ef995d9acdab4fab7e40a2ab67d77d",
- "notes": "Les dossiers de patients ne sont plus copiables par la sauvegarde Android ; blocage réel des essais de codes ; débogage à distance désactivé.",
+ "size": 18921576,
+ "sha256": "f4897dafdae7275d37c8f33329bdf28fe1e34130c057fa6d410e283f3e9f9ab3",
+ "notes": "Alertes de sécurité pour l’administrateur : écran Sécurité et bannière rouge en cas d’essais répétés de codes.",
  "date": "2026-12-04"
 }
