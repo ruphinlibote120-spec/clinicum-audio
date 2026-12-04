@@ -1,9 +1,9 @@
 {
- "versionCode": 515,
- "versionName": "1.515",
+ "versionCode": 516,
+ "versionName": "1.516",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18899850,
- "sha256": "a8078fb94558d4303e86b9b571e5592e15655853ab271436b8d85bbfb3e772b6",
- "notes": "Bouton Rufus toujours en bas à droite, bande grise supprimée sous la ligne de progression, bulle Rufus non coupée, autorisation des notifications pour la carte de lecture.",
+ "size": 18906625,
+ "sha256": "5e60394b9e60010e734dc740d0e7bc4c84eaa4f6400dd5b4e56329bf14e6c458",
+ "notes": "Nouveau design des rubriques de réglages : menu avec état de chaque rubrique, Apparence, Fichiers, Téléchargements, Mise à jour et Rédaction assistée (IA).",
  "date": "2026-12-04"
 }
