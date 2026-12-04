@@ -1,9 +1,9 @@
 {
- "versionCode": 517,
- "versionName": "1.517",
+ "versionCode": 518,
+ "versionName": "1.518",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18907513,
- "sha256": "bf61f912565e4fc2e71732e7284d7f004efa7bbfade95236c164dc6dafc44599",
- "notes": "Rufus : l’animation ne recouvre plus « Rufus parle… », les sigles entre parenthèses sont dits par leur sens, plus de salutation à l’ouverture.",
+ "size": 18909501,
+ "sha256": "afe769accdd0792f05ae5d23bd1fa314577a37b21ce703783f139e258aef03e2",
+ "notes": "Rufus répond maintenant à toute question médicale avec Internet (Claude), et reste hors connexion à partir des fiches.",
  "date": "2026-12-04"
 }
