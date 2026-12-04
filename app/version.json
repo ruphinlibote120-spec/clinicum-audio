@@ -1,9 +1,9 @@
 {
- "versionCode": 522,
- "versionName": "1.522",
+ "versionCode": 523,
+ "versionName": "1.523",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18915957,
- "sha256": "e2146aca650405b2e7884e2c9438c9a52820a0383c083d690c82f29833b94639",
- "notes": "Nouveau : l’écran « Mémoire de Rufus » dans Administrateur pour voir et supprimer les réponses gardées.",
+ "size": 18919591,
+ "sha256": "627411be782219705a87b9ba7d7cc51ffaef75b59b4a7011723962238016ad76",
+ "notes": "Tous les boutons d’intelligence artificielle passent par Claude (même limite de 40 par jour que Rufus). Une carte montre la progression : étapes, temps, texte qui s’écrit, annulation possible.",
  "date": "2026-12-04"
 }
