@@ -1,9 +1,9 @@
 {
- "versionCode": 514,
- "versionName": "1.514",
+ "versionCode": 515,
+ "versionName": "1.515",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18898657,
- "sha256": "f529c8cef17a17f4b29bcbfa990be991f777d07bbf030055572b47af1cadb78c",
- "notes": "Nouvelle visionneuse d’images (zoom, Pivoter, partage), bouton Rufus partout qui connaît la fiche ouverte, audio : vitesse, minuterie, reprise après appel, casque.",
+ "size": 18899850,
+ "sha256": "a8078fb94558d4303e86b9b571e5592e15655853ab271436b8d85bbfb3e772b6",
+ "notes": "Bouton Rufus toujours en bas à droite, bande grise supprimée sous la ligne de progression, bulle Rufus non coupée, autorisation des notifications pour la carte de lecture.",
  "date": "2026-12-04"
 }
