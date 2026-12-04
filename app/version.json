@@ -1,9 +1,9 @@
 {
- "versionCode": 520,
- "versionName": "1.520",
+ "versionCode": 521,
+ "versionName": "1.521",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18914894,
- "sha256": "167e2b30e4a6ca4c4d90323a3980da9de40f752b90ae665ec23076c3f757ff2d",
- "notes": "Correctif : Rufus en ligne marche aussi en mode administrateur (code demandé une fois).",
+ "size": 18915359,
+ "sha256": "addeb4164944fafe76ae30849607e3aafc85229163ad8f29285c0d5fba28a3be",
+ "notes": "Nouveau : Rufus garde ses réponses d’Internet dans une mémoire partagée entre tous les utilisateurs.",
  "date": "2026-12-04"
 }
