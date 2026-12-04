@@ -1,9 +1,9 @@
 {
- "versionCode": 516,
- "versionName": "1.516",
+ "versionCode": 517,
+ "versionName": "1.517",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18906625,
- "sha256": "5e60394b9e60010e734dc740d0e7bc4c84eaa4f6400dd5b4e56329bf14e6c458",
- "notes": "Nouveau design des rubriques de réglages : menu avec état de chaque rubrique, Apparence, Fichiers, Téléchargements, Mise à jour et Rédaction assistée (IA).",
+ "size": 18907513,
+ "sha256": "bf61f912565e4fc2e71732e7284d7f004efa7bbfade95236c164dc6dafc44599",
+ "notes": "Rufus : l’animation ne recouvre plus « Rufus parle… », les sigles entre parenthèses sont dits par leur sens, plus de salutation à l’ouverture.",
  "date": "2026-12-04"
 }
