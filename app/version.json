@@ -1,9 +1,9 @@
 {
- "versionCode": 518,
- "versionName": "1.518",
+ "versionCode": 519,
+ "versionName": "1.519",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18909501,
- "sha256": "afe769accdd0792f05ae5d23bd1fa314577a37b21ce703783f139e258aef03e2",
- "notes": "Rufus répond maintenant à toute question médicale avec Internet (Claude), et reste hors connexion à partir des fiches.",
+ "size": 18914667,
+ "sha256": "3c315703729cf2f8be8a85e3eb3351039fde1fa4ba7cc843e8288c6aae82dab6",
+ "notes": "Nouveau : le bouton « Synthèse Rufus » dans un dossier (hypothèses, examens, conduite à tenir), avec écran de vérification avant l’envoi.",
  "date": "2026-12-04"
 }
