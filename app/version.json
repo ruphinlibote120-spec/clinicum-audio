@@ -1,9 +1,9 @@
 {
- "versionCode": 528,
- "versionName": "1.528",
+ "versionCode": 529,
+ "versionName": "1.529",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 19076274,
- "sha256": "f6c0231c2364c9e80eba520ed2d8e8f8e1f55a189b5f876c58d5baa324d586e2",
- "notes": "Nouveaux sujets : Maladie de Lyme, Babésiose, Mucoviscidose, Antibiotiques ; figures rattachées au bon sujet.",
+ "size": 19215186,
+ "sha256": "f0efce22e5d3d9fbeb69c86f2e8557284248745a1bc9fded74925fd9cf63f04b",
+ "notes": "Ouvrez l’administration avec l’empreinte ou la phrase secrète.",
  "date": "2026-12-05"
 }
