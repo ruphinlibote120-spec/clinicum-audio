@@ -1,9 +1,9 @@
 {
- "versionCode": 527,
- "versionName": "1.527",
+ "versionCode": 528,
+ "versionName": "1.528",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 19059802,
- "sha256": "656b0b73d3c4d546228fc4a8d67505ba0728e5f7c35156267a2704eb501ebf82",
- "notes": "Signature invisible dans les textes pour prouver leur origine en cas de copie.",
- "date": "2026-12-04"
+ "size": 19076274,
+ "sha256": "f6c0231c2364c9e80eba520ed2d8e8f8e1f55a189b5f876c58d5baa324d586e2",
+ "notes": "Nouveaux sujets : Maladie de Lyme, Babésiose, Mucoviscidose, Antibiotiques ; figures rattachées au bon sujet.",
+ "date": "2026-12-05"
 }
