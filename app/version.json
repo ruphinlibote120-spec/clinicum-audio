@@ -1,9 +1,9 @@
 {
- "versionCode": 529,
- "versionName": "1.529",
+ "versionCode": 530,
+ "versionName": "1.530",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 19215186,
- "sha256": "f0efce22e5d3d9fbeb69c86f2e8557284248745a1bc9fded74925fd9cf63f04b",
- "notes": "Ouvrez l’administration avec l’empreinte ou la phrase secrète.",
+ "size": 19215383,
+ "sha256": "3db868d8bb2479cae20d897da533e06d903eea0efe38a04282c1789caa4d7d05",
+ "notes": "La ligne Empreinte est toujours visible dans les Réglages.",
  "date": "2026-12-05"
 }
