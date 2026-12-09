@@ -5934,5 +5934,113 @@
 ],
 "sec": 737.9,
 "bytes": 3698104
+},
+"56": {
+"name": "Fièvre jaune",
+"hash": "d788e9d841f6",
+"h2": "cc82e1cc",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 28.6,
+"bytes": 143756
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 66.1,
+"bytes": 331076
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 25.3,
+"bytes": 127076
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 48.8,
+"bytes": 244316
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 28.9,
+"bytes": 145076
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 34.1,
+"bytes": 170996
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 19.9,
+"bytes": 100196
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 66.7,
+"bytes": 333836
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 52.5,
+"bytes": 262916
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 27.7,
+"bytes": 139076
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 79.5,
+"bytes": 397796
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 36.3,
+"bytes": 182156
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 49.1,
+"bytes": 245876
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 22.8,
+"bytes": 114716
+}
+],
+"sec": 586.3,
+"bytes": 2938864
 }
 }
