@@ -1,9 +1,9 @@
 {
- "versionCode": 542,
- "versionName": "1.542",
+ "versionCode": 543,
+ "versionName": "1.543",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17114831,
- "sha256": "e117f345f11592f7746cccb1b261d6aa7e5e84ad298b48a605f865d6bf0df44b",
- "notes": "Nouveaux sujets : ventilation de l’asthme aigu grave et nutrition en phase critique.",
+ "size": 17144481,
+ "sha256": "00d6ac04c4395424fcb1e7ee58c25f0cc0db370945df58bd5544c81437ed8e6d",
+ "notes": "Syndrome de détresse respiratoire de l’enfant, bronchiolite refaite, PCIME, réanimation du nouveau-né, déshydratation, méningite, hypoglycémie, convulsions, infection urinaire, néphrologie et cardiopathies de l’enfant.",
  "date": "2026-12-09"
 }
