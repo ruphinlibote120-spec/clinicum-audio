@@ -9498,5 +9498,113 @@
 ],
 "sec": 578.8,
 "bytes": 2901664
+},
+"89": {
+"name": "Onchocercose",
+"hash": "e0705b8ea895",
+"h2": "53f3874e",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 34.3,
+"bytes": 171956
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 92.6,
+"bytes": 463676
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 24.7,
+"bytes": 124076
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 54.8,
+"bytes": 274676
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 30.7,
+"bytes": 154196
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 44.0,
+"bytes": 220556
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 29.4,
+"bytes": 147476
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 90.2,
+"bytes": 451676
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 51.4,
+"bytes": 257636
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 29.9,
+"bytes": 149996
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 140.8,
+"bytes": 704396
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 39.0,
+"bytes": 195236
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 37.7,
+"bytes": 188756
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 23.4,
+"bytes": 117356
+}
+],
+"sec": 722.9,
+"bytes": 3621664
 }
 }
