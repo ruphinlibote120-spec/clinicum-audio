@@ -6474,5 +6474,113 @@
 ],
 "sec": 552.0,
 "bytes": 2766664
+},
+"61": {
+"name": "Détresse respiratoire du nouveau-né",
+"hash": "75232249ad00",
+"h2": "c09f324e",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 37.4,
+"bytes": 187676
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 115.1,
+"bytes": 576236
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 16.7,
+"bytes": 84236
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 41.6,
+"bytes": 208556
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 27.0,
+"bytes": 135716
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 21.6,
+"bytes": 108476
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 11.1,
+"bytes": 55796
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 46.7,
+"bytes": 234116
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 30.7,
+"bytes": 154076
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 11.6,
+"bytes": 58676
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 118.3,
+"bytes": 591956
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 36.1,
+"bytes": 180836
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 21.8,
+"bytes": 109676
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 27.6,
+"bytes": 138356
+}
+],
+"sec": 563.3,
+"bytes": 2824384
 }
 }
