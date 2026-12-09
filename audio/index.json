@@ -5826,5 +5826,113 @@
 ],
 "sec": 563.9,
 "bytes": 2826904
+},
+"55": {
+"name": "Dengue",
+"hash": "f1dc9e199b0b",
+"h2": "d6285114",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 36.2,
+"bytes": 181796
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 82.0,
+"bytes": 410756
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 25.8,
+"bytes": 129596
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 55.8,
+"bytes": 279596
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 33.0,
+"bytes": 165596
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 46.5,
+"bytes": 233276
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 17.8,
+"bytes": 89396
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 105.6,
+"bytes": 528356
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 51.8,
+"bytes": 259436
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 33.4,
+"bytes": 167516
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 134.7,
+"bytes": 674156
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 39.9,
+"bytes": 200156
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 42.9,
+"bytes": 215276
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 32.5,
+"bytes": 163196
+}
+],
+"sec": 737.9,
+"bytes": 3698104
 }
 }
