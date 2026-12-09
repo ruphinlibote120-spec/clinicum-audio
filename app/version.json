@@ -1,9 +1,9 @@
 {
- "versionCode": 538,
- "versionName": "1.538",
+ "versionCode": 539,
+ "versionName": "1.539",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17110250,
- "sha256": "3fdf904be157684cf3621e49b8905b92ca9e568a73bec21ec761b84f4c85f91d",
- "notes": "Application plus sûre (version de production) ; protection renforcée contre les faux codes.",
+ "size": 17110555,
+ "sha256": "18354999274431cec7606ec72360e1b25d4f5b09c72ad76fd5e4be0123f792df",
+ "notes": "Codes d’accès chiffrés côté serveur (affichés une seule fois à la création).",
  "date": "2026-12-09"
 }
