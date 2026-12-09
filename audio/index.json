@@ -9822,5 +9822,113 @@
 ],
 "sec": 485.4,
 "bytes": 2434144
+},
+"92": {
+"name": "Arthrite septique",
+"hash": "0ed77c5421bf",
+"h2": "f53d95d4",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 32.1,
+"bytes": 161276
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 84.4,
+"bytes": 422516
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 18.5,
+"bytes": 93116
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 37.2,
+"bytes": 186716
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 20.6,
+"bytes": 103796
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 19.3,
+"bytes": 97316
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 9.1,
+"bytes": 46196
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 46.0,
+"bytes": 230636
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 29.1,
+"bytes": 145916
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 9.1,
+"bytes": 46076
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 71.1,
+"bytes": 356156
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 26.2,
+"bytes": 131396
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 19.8,
+"bytes": 99836
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 20.5,
+"bytes": 102956
+}
+],
+"sec": 443.0,
+"bytes": 2223904
 }
 }
