@@ -1833,7 +1833,7 @@
 },
 "18": {
 "name": "Pneumonie communautaire",
-"hash": "84a3c7546fff",
+"hash": "ed8e114ed51c",
 "h2": "67bc9f9d",
 "v": "ariane3",
 "chapters": [
@@ -1883,8 +1883,8 @@
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 15.4,
-"bytes": 77636
+"sec": 15.3,
+"bytes": 77276
 },
 {
 "key": "cli",
@@ -1936,8 +1936,8 @@
 "bytes": 141836
 }
 ],
-"sec": 655.4,
-"bytes": 3284824
+"sec": 655.3,
+"bytes": 3284464
 },
 "19": {
 "name": "Sepsis et choc septique",
