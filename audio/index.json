@@ -3887,112 +3887,220 @@
 "sec": 825.6,
 "bytes": 4136464
 },
-"40": {
-"name": "Hyperthyroïdie",
-"hash": "928302fb0dbf",
-"h2": "82882000",
+"41": {
+"name": "Lèpre",
+"hash": "e8755a6ff6b9",
+"h2": "b6866997",
 "v": "henri1",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 35.3,
-"bytes": 177236
+"sec": 34.8,
+"bytes": 174596
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 110.1,
-"bytes": 550916
+"sec": 103.2,
+"bytes": 516356
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 16.4,
-"bytes": 82436
+"sec": 21.5,
+"bytes": 108116
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 33.1,
-"bytes": 166076
+"sec": 58.9,
+"bytes": 294956
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 23.5,
-"bytes": 117956
+"sec": 26.3,
+"bytes": 131996
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 28.1,
-"bytes": 140876
+"sec": 50.7,
+"bytes": 254276
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 18.4,
-"bytes": 92276
+"sec": 26.9,
+"bytes": 134996
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 67.7,
-"bytes": 338996
+"sec": 102.1,
+"bytes": 511196
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 34.3,
-"bytes": 172076
+"sec": 55.2,
+"bytes": 276596
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 15.9,
-"bytes": 79916
+"sec": 29.6,
+"bytes": 148676
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 112.3,
-"bytes": 561956
+"sec": 152.7,
+"bytes": 763796
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 29.2,
-"bytes": 146516
+"sec": 43.4,
+"bytes": 217676
 },
 {
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 16.3,
-"bytes": 82076
+"sec": 33.4,
+"bytes": 167756
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 23.5,
-"bytes": 118196
+"sec": 28.4,
+"bytes": 142676
 }
 ],
-"sec": 564.1,
-"bytes": 2827504
+"sec": 767.1,
+"bytes": 3843664
+},
+"42": {
+"name": "Rhumatisme articulaire aigu et cardiopathie rhumatismale",
+"hash": "c83ad88adee2",
+"h2": "b63686a6",
+"v": "henri1",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 36.5,
+"bytes": 182756
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 123.9,
+"bytes": 620036
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 24.9,
+"bytes": 125036
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 45.7,
+"bytes": 229196
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 25.7,
+"bytes": 128996
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 27.9,
+"bytes": 140036
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 17.4,
+"bytes": 87716
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 66.1,
+"bytes": 331196
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 44.4,
+"bytes": 222476
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 14.2,
+"bytes": 71396
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 127.3,
+"bytes": 637076
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 36.0,
+"bytes": 180596
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 26.9,
+"bytes": 135116
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 30.4,
+"bytes": 152396
+}
+],
+"sec": 647.3,
+"bytes": 3244024
 }
 }
