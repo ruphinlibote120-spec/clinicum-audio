@@ -1,9 +1,9 @@
 {
- "versionCode": 541,
- "versionName": "1.541",
+ "versionCode": 542,
+ "versionName": "1.542",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17111445,
- "sha256": "1dfd838ac6c56b152fd14edfd51048205fc96f11813ca0b2ea575196530a73e1",
- "notes": "Nouveau sujet « Immunité et microenvironnement tumoral » avec sa figure.",
+ "size": 17114831,
+ "sha256": "e117f345f11592f7746cccb1b261d6aa7e5e84ad298b48a605f865d6bf0df44b",
+ "notes": "Nouveaux sujets : ventilation de l’asthme aigu grave et nutrition en phase critique.",
  "date": "2026-12-09"
 }
