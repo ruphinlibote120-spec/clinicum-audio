@@ -142,7 +142,7 @@ def unit_rep(m):
     out=n+' '+(plur if num_is_plural(n) else sing)
     pers=[p.strip() for p in rest.split('/') if p.strip()]
     for i,p in enumerate(pers):
-        out+=(' par ' if i==0 else ' et par ')+PER[p]
+        out+=' par '+PER[p]
     return out
 
 
@@ -180,7 +180,27 @@ def num_is_plural(n):
     except Exception:
         return True
 
+# --- Correctifs de lecture des doses et unités (10 déc. 2026) ---
+ZW_RX = re.compile('[\u200b\u200c\u200d\u200e\u200f\u2060\ufeff]+')   # caractères invisibles : ils empêchent la conversion « mg/kg »
+_NW = {'1':'un','2':'deux','3':'trois','4':'quatre','6':'six','8':'huit','12':'douze','24':'vingt-quatre'}
+_RAW = {'mg':'milligrammes','mL':'millilitres','kg':'kilos','mmol':'millimoles','L':'litres','dL':'décilitres','j':'jours'}
+_SING = {'mL':'millilitre','kg':'kilo','mmol':'millimole','L':'litre','dL':'décilitre','j':'jour'}
+_QW = r'(?:gramme|grammes|milligrammes?|microgrammes?|litres?|millilitres?|décilitres?|copies|microfilaires|unités|d’unités|kilos?|mg|mL|dL|mmol|UI)'
+def post_fix(t):
+    """Dose lue « par kilo par jour » ; jamais « ou » à la place de « par », ni barre oblique, ni « par H »."""
+    t = ZW_RX.sub('', t)
+    t = re.sub(r'\b(' + _QW + r') ou (kilo|litre|millilitre|jour|heure|minute|mois|semaine|dose|kg|mL|dL|L|mmol|j)\b',
+               lambda m: _RAW.get(m.group(1), m.group(1)) + ' par ' + _SING.get(m.group(2), m.group(2)), t)
+    t = re.sub(r'(?:fois\s+)?(\d)\s?/\s?j\b', lambda m: _NW.get(m.group(1), m.group(1)) + ' fois par jour', t)
+    t = re.sub(r'([A-Za-zÀ-ÿ²]+)\s?/\s?(24|8|6|12|4) heures', lambda m: m.group(1) + ' par ' + _NW[m.group(2)] + ' heures', t)
+    t = re.sub(r'minute\s?/\s?1,73 mètre²', 'minute par 1,73 mètre carré', t)
+    t = re.sub(r'mètre²\s?/\s?h\b', 'mètre carré par heure', t)
+    t = t.replace('/mm³', ' par millimètre cube').replace('/µL', ' par microlitre'); t = re.sub(r'/an\b', ' par an', t)
+    t = re.sub(r'(\bpar (?:kilo|litre|millilitre|décilitre|mètre carré|dose|prise|gramme|milligramme|comprimé|minute|jour|heure|semaine|mois|vingt-quatre heures)) et par\b', r'\1 par', t)
+    return t
+
 def clean_text(t):
+    t = ZW_RX.sub('', t)
     t = t.replace('’', "'").replace('Kisangani','Kissangani')
     t = re.sub(r'^\s*•\s*', '', t)
     t = re.sub(r'^(\d+)\)\s*', lambda m: 'Numéro ' + DIG.get(m.group(1), m.group(1)) + ' : ', t)
@@ -264,6 +284,7 @@ def clean_text(t):
     t = re.sub(r"\b[A-Z][A-Za-z]*[A-Z0-9][A-Za-z0-9]*\b", acr, t)
     t = re.sub(r'\(\s*\)', '', t); t = re.sub(r'\(\s*[:;]\s*', '(', t); t = re.sub(r'\s+([,;.:)])', r'\1', t)
     t = rfix(t)
+    t = post_fix(t)
     t = re.sub(r'\s+', ' ', t).strip()
     return t
 
