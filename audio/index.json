@@ -8202,5 +8202,113 @@
 ],
 "sec": 528.5,
 "bytes": 2650624
+},
+"77": {
+"name": "Troubles anxieux",
+"hash": "8ddd41da772d",
+"h2": "32ae07ed",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 31.2,
+"bytes": 156596
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 116.6,
+"bytes": 583556
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 16.3,
+"bytes": 81956
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 30.3,
+"bytes": 152156
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 21.3,
+"bytes": 107036
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 16.0,
+"bytes": 80396
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 6.4,
+"bytes": 32756
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 60.1,
+"bytes": 301196
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 24.0,
+"bytes": 120596
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 11.1,
+"bytes": 56036
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 84.4,
+"bytes": 422756
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 30.7,
+"bytes": 153836
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 19.0,
+"bytes": 95756
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 22.3,
+"bytes": 111956
+}
+],
+"sec": 489.7,
+"bytes": 2456584
 }
 }
