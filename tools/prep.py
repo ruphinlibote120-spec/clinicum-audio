@@ -5,6 +5,7 @@ Sortie : out/<id>.json (chapitres), out/manifest.json, out/unmapped.txt
 import json, re, hashlib, os, sys, collections, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import lexique as LX
+import corrections as CX
 
 SJL = [('pts','Points clés'),('def','Définition'),('epi','Épidémiologie'),('cau','Causes et facteurs de risque'),
        ('phy','Physiopathologie'),('ana','Anatomopathologie'),('cli','Symptomatologie'),('dia','Diagnostic'),
@@ -197,10 +198,14 @@ def post_fix(t):
     t = re.sub(r'mètre²\s?/\s?h\b', 'mètre carré par heure', t)
     t = t.replace('/mm³', ' par millimètre cube').replace('/µL', ' par microlitre'); t = re.sub(r'/an\b', ' par an', t)
     t = re.sub(r'(\bpar (?:kilo|litre|millilitre|décilitre|mètre carré|dose|prise|gramme|milligramme|comprimé|minute|jour|heure|semaine|mois|vingt-quatre heures)) et par\b', r'\1 par', t)
+    t = CX.post(t)
     return t
+
+for _w in CX.SPELLED: LEX[_w] = spell(_w)
 
 def clean_text(t):
     t = ZW_RX.sub('', t)
+    t = CX.pre(t)
     t = t.replace('’', "'").replace('Kisangani','Kissangani')
     t = re.sub(r'^\s*•\s*', '', t)
     t = re.sub(r'^(\d+)\)\s*', lambda m: 'Numéro ' + DIG.get(m.group(1), m.group(1)) + ' : ', t)
@@ -239,7 +244,7 @@ def clean_text(t):
     t = re.sub(r'(\d)\s?/\s?min\b', r'\1 par minute', t)
     for rx, r in SYM_FIX:
         t = re.sub(rx, r, t)
-    t = t.replace('+', ' plus ').replace('=', ' égale ').replace('*', '')
+    t = CX.eq(t).replace('+', ' ' + CX.PLUS + ' ').replace('*', '')
     t = re.sub(r'\b(\d+)\s?(?:er|re|e|ème)\b', lambda m: m.group(1) + ' ' , t) if False else t
     t = re.sub(r'\b1er\b', 'premier', t); t = re.sub(r'\b1re\b', 'première', t)
     t = re.sub(r'\b(\d+)e\b', lambda m: LX.ORDINAL.get(int(m.group(1)), m.group(1) + ' ième'), t)
