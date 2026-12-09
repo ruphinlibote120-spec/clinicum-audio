@@ -3670,5 +3670,113 @@
 ],
 "sec": 595.9,
 "bytes": 2986624
+},
+"43": {
+"name": "Tétanos",
+"hash": "e585676daea7",
+"h2": "0429c0c2",
+"v": "henri1",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 34.1,
+"bytes": 171236
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 86.4,
+"bytes": 432356
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 24.4,
+"bytes": 122756
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 55.3,
+"bytes": 277076
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 33.1,
+"bytes": 166076
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 49.6,
+"bytes": 248396
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 17.8,
+"bytes": 89756
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 104.3,
+"bytes": 521996
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 54.5,
+"bytes": 272756
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 25.6,
+"bytes": 128516
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 157.2,
+"bytes": 786476
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 41.3,
+"bytes": 206996
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 59.9,
+"bytes": 299996
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 24.2,
+"bytes": 121316
+}
+],
+"sec": 767.7,
+"bytes": 3845704
 }
 }
