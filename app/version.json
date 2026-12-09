@@ -1,9 +1,9 @@
 {
- "versionCode": 545,
- "versionName": "1.545",
+ "versionCode": 546,
+ "versionName": "1.546",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17171636,
- "sha256": "27b06214b6e5a4512922f96048997d9ee115fe9948c7b5412372453e45c30b49",
- "notes": "Correction : les audios et les pastilles « audio » réapparaissent dans les sujets médicaux (affichage cassé corrigé).",
+ "size": 17182459,
+ "sha256": "38e1c250556c9307c6b9043d6da630afe123db5409ac7a5aac66f09a24a4d2f4",
+ "notes": "Nouvelle fiche Infectiologie : virus Ebola (Zaïre), avec le virus Bundibugyo de l’épidémie 2026 en RDC.",
  "date": "2026-12-09"
 }
