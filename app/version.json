@@ -1,9 +1,9 @@
 {
- "versionCode": 530,
- "versionName": "1.530",
+ "versionCode": 534,
+ "versionName": "1.534",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 19215383,
- "sha256": "3db868d8bb2479cae20d897da533e06d903eea0efe38a04282c1789caa4d7d05",
- "notes": "La ligne Empreinte est toujours visible dans les Réglages.",
- "date": "2026-12-05"
+ "size": 19232557,
+ "sha256": "639a4c4bbbebed57346ab56c11b5bec60e582a68820f905d691bc54352840c47",
+ "notes": "16 nouveaux sujets de chirurgie issus de vos séances de stage.",
+ "date": "2026-12-09"
 }
