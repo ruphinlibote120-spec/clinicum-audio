@@ -3887,109 +3887,109 @@
 "name": "Rhumatisme articulaire aigu et cardiopathie rhumatismale",
 "hash": "c83ad88adee2",
 "h2": "b63686a6",
-"v": "henri1",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 36.5,
-"bytes": 182756
+"sec": 35.1,
+"bytes": 176156
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 123.9,
-"bytes": 620036
+"sec": 119.5,
+"bytes": 598076
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 24.9,
-"bytes": 125036
+"sec": 24.8,
+"bytes": 124676
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 45.7,
-"bytes": 229196
+"sec": 42.5,
+"bytes": 212996
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 25.7,
-"bytes": 128996
+"sec": 24.0,
+"bytes": 120836
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 27.9,
-"bytes": 140036
+"sec": 25.6,
+"bytes": 128516
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 17.4,
-"bytes": 87716
+"sec": 16.5,
+"bytes": 82916
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 66.1,
-"bytes": 331196
+"sec": 63.7,
+"bytes": 318956
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 44.4,
-"bytes": 222476
+"sec": 43.6,
+"bytes": 218756
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 14.2,
-"bytes": 71396
+"sec": 14.3,
+"bytes": 71756
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 127.3,
-"bytes": 637076
+"sec": 121.3,
+"bytes": 606956
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 36.0,
-"bytes": 180596
+"sec": 34.7,
+"bytes": 173876
 },
 {
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 26.9,
-"bytes": 135116
+"sec": 26.0,
+"bytes": 130436
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 30.4,
-"bytes": 152396
+"sec": 29.2,
+"bytes": 146756
 }
 ],
-"sec": 647.3,
-"bytes": 3244024
+"sec": 620.8,
+"bytes": 3111664
 },
 "38": {
 "name": "Paludisme et grossesse",
