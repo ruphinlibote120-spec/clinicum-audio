@@ -3779,109 +3779,109 @@
 "name": "Lèpre",
 "hash": "e8755a6ff6b9",
 "h2": "b6866997",
-"v": "henri1",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 34.8,
-"bytes": 174596
+"sec": 34.4,
+"bytes": 172316
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 103.2,
-"bytes": 516356
+"sec": 98.1,
+"bytes": 490916
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 21.5,
-"bytes": 108116
+"sec": 20.4,
+"bytes": 102356
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 58.9,
-"bytes": 294956
+"sec": 55.5,
+"bytes": 278156
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 26.3,
-"bytes": 131996
+"sec": 25.6,
+"bytes": 128636
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 50.7,
-"bytes": 254276
+"sec": 47.4,
+"bytes": 237596
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 26.9,
-"bytes": 134996
+"sec": 25.6,
+"bytes": 128636
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 102.1,
-"bytes": 511196
+"sec": 101.2,
+"bytes": 506516
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 55.2,
-"bytes": 276596
+"sec": 53.2,
+"bytes": 266636
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 29.6,
-"bytes": 148676
+"sec": 28.9,
+"bytes": 145196
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 152.7,
-"bytes": 763796
+"sec": 143.0,
+"bytes": 715556
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 43.4,
-"bytes": 217676
+"sec": 41.5,
+"bytes": 207836
 },
 {
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 33.4,
-"bytes": 167756
+"sec": 32.8,
+"bytes": 164276
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 28.4,
-"bytes": 142676
+"sec": 27.1,
+"bytes": 136196
 }
 ],
-"sec": 767.1,
-"bytes": 3843664
+"sec": 734.7,
+"bytes": 3680824
 },
 "42": {
 "name": "Rhumatisme articulaire aigu et cardiopathie rhumatismale",
