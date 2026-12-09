@@ -189,7 +189,7 @@
 },
 "2": {
 "name": "Drépanocytose",
-"hash": "cc6adac5c094",
+"hash": "19b65a1fb48f",
 "h2": "d5001a70",
 "v": "ariane3",
 "chapters": [
@@ -197,8 +197,8 @@
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 31.6,
-"bytes": 158756
+"sec": 32.2,
+"bytes": 161636
 },
 {
 "key": "pts",
@@ -215,85 +215,57 @@
 "bytes": 110636
 },
 {
-"key": "epi",
-"title": "Épidémiologie",
-"file": "03-epi.mp3",
-"sec": 38.9,
-"bytes": 194756
-},
-{
-"key": "cau",
-"title": "Causes et facteurs de risque",
-"file": "04-cau.mp3",
-"sec": 28.4,
-"bytes": 142676
-},
-{
-"key": "phy",
-"title": "Physiopathologie",
-"file": "05-phy.mp3",
-"sec": 39.8,
-"bytes": 199556
-},
-{
 "key": "ana",
 "title": "Anatomopathologie",
-"file": "06-ana.mp3",
+"file": "03-ana.mp3",
 "sec": 19.7,
 "bytes": 98756
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
-"file": "07-cli.mp3",
+"file": "04-cli.mp3",
 "sec": 83.5,
 "bytes": 418076
 },
 {
 "key": "dia",
 "title": "Diagnostic",
-"file": "08-dia.mp3",
+"file": "05-dia.mp3",
 "sec": 49.1,
 "bytes": 245876
 },
 {
 "key": "exp",
 "title": "Explorations",
-"file": "09-exp.mp3",
+"file": "06-exp.mp3",
 "sec": 26.2,
 "bytes": 131396
 },
 {
 "key": "tt",
 "title": "Traitement",
-"file": "10-tt.mp3",
-"sec": 173.7,
-"bytes": 868796
+"file": "07-tt.mp3",
+"sec": 173.3,
+"bytes": 867116
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
-"file": "11-sui.mp3",
+"file": "08-sui.mp3",
 "sec": 41.4,
 "bytes": 207356
 },
 {
-"key": "pre",
-"title": "Prévention",
-"file": "12-pre.mp3",
-"sec": 36.4,
-"bytes": 182516
-},
-{
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
-"file": "13-ref.mp3",
+"file": "09-ref.mp3",
 "sec": 27.7,
 "bytes": 138836
 }
 ],
-"sec": 723.6,
-"bytes": 3624424
+"sec": 580.3,
+"bytes": 2906120
 },
 "3": {
 "name": "Infection par le VIH et infections opportunistes",
