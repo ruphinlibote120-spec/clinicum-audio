@@ -1,9 +1,9 @@
 {
- "versionCode": 534,
- "versionName": "1.534",
+ "versionCode": 535,
+ "versionName": "1.535",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 19232557,
- "sha256": "639a4c4bbbebed57346ab56c11b5bec60e582a68820f905d691bc54352840c47",
- "notes": "16 nouveaux sujets de chirurgie issus de vos séances de stage.",
+ "size": 19234023,
+ "sha256": "7338775745b8c0974a730c218a0950cf32b50440c5f7cf412f681749f486bbb9",
+ "notes": "30 nouvelles figures de chirurgie en français.",
  "date": "2026-12-09"
 }
