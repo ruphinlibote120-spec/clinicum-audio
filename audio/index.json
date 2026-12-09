@@ -5182,5 +5182,113 @@
 ],
 "sec": 513.3,
 "bytes": 2574304
+},
+"49": {
+"name": "Lupus érythémateux systémique",
+"hash": "d5ad649c8024",
+"h2": "d325c600",
+"v": "henri1",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 37.0,
+"bytes": 185276
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 127.4,
+"bytes": 637556
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 19.7,
+"bytes": 99116
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 38.7,
+"bytes": 194156
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 18.2,
+"bytes": 91436
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 19.3,
+"bytes": 96956
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 17.8,
+"bytes": 89636
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 59.4,
+"bytes": 297596
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 41.5,
+"bytes": 207956
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 11.6,
+"bytes": 58556
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 90.0,
+"bytes": 450716
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 34.1,
+"bytes": 171236
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 17.9,
+"bytes": 90236
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 23.6,
+"bytes": 118676
+}
+],
+"sec": 556.2,
+"bytes": 2789104
 }
 }
