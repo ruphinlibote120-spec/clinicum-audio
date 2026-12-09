@@ -1,9 +1,9 @@
 {
- "versionCode": 539,
- "versionName": "1.539",
+ "versionCode": 540,
+ "versionName": "1.540",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17110555,
- "sha256": "18354999274431cec7606ec72360e1b25d4f5b09c72ad76fd5e4be0123f792df",
- "notes": "Codes d’accès chiffrés côté serveur (affichés une seule fois à la création).",
+ "size": 17111090,
+ "sha256": "9fc7b2f5f5d1aea61e235b242c54df9027b86fb2b4b80d3f72c8616c28f4c645",
+ "notes": "Bouton « Ajouter à mes notes » sous les réponses de Rufus en ligne.",
  "date": "2026-12-09"
 }
