@@ -109,7 +109,7 @@
 },
 "1": {
 "name": "Paludisme simple",
-"hash": "a03d41077222",
+"hash": "f0809bc2685c",
 "h2": "d6fb2925",
 "v": "ariane3",
 "chapters": [
@@ -124,8 +124,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 83.9,
-"bytes": 420236
+"sec": 84.0,
+"bytes": 420356
 },
 {
 "key": "def",
@@ -135,85 +135,57 @@
 "bytes": 254276
 },
 {
-"key": "epi",
-"title": "Épidémiologie",
-"file": "03-epi.mp3",
-"sec": 80.3,
-"bytes": 401876
-},
-{
-"key": "cau",
-"title": "Causes et facteurs de risque",
-"file": "04-cau.mp3",
-"sec": 62.3,
-"bytes": 311876
-},
-{
-"key": "phy",
-"title": "Physiopathologie",
-"file": "05-phy.mp3",
-"sec": 94.5,
-"bytes": 472916
-},
-{
 "key": "ana",
 "title": "Anatomopathologie",
-"file": "06-ana.mp3",
-"sec": 38.6,
-"bytes": 193676
+"file": "03-ana.mp3",
+"sec": 39.2,
+"bytes": 196316
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
-"file": "07-cli.mp3",
-"sec": 136.2,
-"bytes": 681596
+"file": "04-cli.mp3",
+"sec": 137.5,
+"bytes": 687956
 },
 {
 "key": "dia",
 "title": "Diagnostic",
-"file": "08-dia.mp3",
-"sec": 108.7,
-"bytes": 543836
+"file": "05-dia.mp3",
+"sec": 109.2,
+"bytes": 546356
 },
 {
 "key": "exp",
 "title": "Explorations",
-"file": "09-exp.mp3",
-"sec": 69.7,
-"bytes": 348956
+"file": "06-exp.mp3",
+"sec": 69.6,
+"bytes": 348476
 },
 {
 "key": "tt",
 "title": "Traitement",
-"file": "10-tt.mp3",
-"sec": 252.8,
-"bytes": 1264556
+"file": "07-tt.mp3",
+"sec": 253.0,
+"bytes": 1265396
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
-"file": "11-sui.mp3",
+"file": "08-sui.mp3",
 "sec": 56.4,
 "bytes": 282716
 },
 {
-"key": "pre",
-"title": "Prévention",
-"file": "12-pre.mp3",
-"sec": 93.5,
-"bytes": 467876
-},
-{
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
-"file": "13-ref.mp3",
+"file": "09-ref.mp3",
 "sec": 33.0,
 "bytes": 165476
 }
 ],
-"sec": 1192.7,
-"bytes": 5970304
+"sec": 864.7,
+"bytes": 4327760
 },
 "2": {
 "name": "Drépanocytose",
@@ -3675,541 +3647,541 @@
 "name": "Tétanos",
 "hash": "e585676daea7",
 "h2": "0429c0c2",
-"v": "ariane3",
+"v": "henri1",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 33.1,
-"bytes": 165956
+"sec": 34.1,
+"bytes": 171236
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 81.5,
-"bytes": 407876
+"sec": 86.4,
+"bytes": 432356
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 23.1,
-"bytes": 115796
+"sec": 24.4,
+"bytes": 122756
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 52.3,
-"bytes": 262196
+"sec": 55.3,
+"bytes": 277076
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 31.5,
-"bytes": 157916
+"sec": 33.1,
+"bytes": 166076
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 47.6,
-"bytes": 238676
+"sec": 49.6,
+"bytes": 248396
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 16.8,
-"bytes": 84356
+"sec": 17.8,
+"bytes": 89756
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 102.3,
-"bytes": 512276
+"sec": 104.3,
+"bytes": 521996
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 50.8,
-"bytes": 254516
+"sec": 54.5,
+"bytes": 272756
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 23.8,
-"bytes": 119276
+"sec": 25.6,
+"bytes": 128516
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 151.1,
-"bytes": 756236
+"sec": 157.2,
+"bytes": 786476
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 38.8,
-"bytes": 194756
+"sec": 41.3,
+"bytes": 206996
 },
 {
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 55.4,
-"bytes": 277436
+"sec": 59.9,
+"bytes": 299996
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 23.2,
-"bytes": 116396
+"sec": 24.2,
+"bytes": 121316
 }
 ],
-"sec": 731.3,
-"bytes": 3663664
+"sec": 767.7,
+"bytes": 3845704
 },
 "39": {
 "name": "Schistosomiase (bilharziose)",
 "hash": "1c526a96fcc1",
 "h2": "278597d0",
-"v": "ariane3",
+"v": "henri1",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 32.2,
-"bytes": 161756
+"sec": 33.7,
+"bytes": 169076
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 92.4,
-"bytes": 462596
+"sec": 98.8,
+"bytes": 494636
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 31.0,
-"bytes": 155636
+"sec": 31.7,
+"bytes": 158876
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 54.2,
-"bytes": 271676
+"sec": 56.8,
+"bytes": 284756
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 34.3,
-"bytes": 172196
+"sec": 35.8,
+"bytes": 179396
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 62.3,
-"bytes": 311996
+"sec": 64.2,
+"bytes": 321476
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 27.9,
-"bytes": 140156
+"sec": 30.8,
+"bytes": 154676
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 93.1,
-"bytes": 466076
+"sec": 96.0,
+"bytes": 480476
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 75.5,
-"bytes": 378116
+"sec": 80.2,
+"bytes": 401756
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 36.7,
-"bytes": 184076
+"sec": 39.4,
+"bytes": 197636
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 136.6,
-"bytes": 683636
+"sec": 144.7,
+"bytes": 724196
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 42.0,
-"bytes": 210596
+"sec": 45.2,
+"bytes": 226676
 },
 {
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 36.4,
-"bytes": 182636
+"sec": 38.2,
+"bytes": 191636
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 29.3,
-"bytes": 146996
+"sec": 30.1,
+"bytes": 151196
 }
 ],
-"sec": 783.9,
-"bytes": 3928144
+"sec": 825.6,
+"bytes": 4136464
 },
 "41": {
 "name": "Lèpre",
 "hash": "e8755a6ff6b9",
 "h2": "b6866997",
-"v": "ariane3",
+"v": "henri1",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 34.4,
-"bytes": 172316
+"sec": 34.8,
+"bytes": 174596
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 98.1,
-"bytes": 490916
+"sec": 103.2,
+"bytes": 516356
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 20.4,
-"bytes": 102356
+"sec": 21.5,
+"bytes": 108116
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 55.5,
-"bytes": 278156
+"sec": 58.9,
+"bytes": 294956
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 26.3,
+"bytes": 131996
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 50.7,
+"bytes": 254276
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 26.9,
+"bytes": 134996
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 102.1,
+"bytes": 511196
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 55.2,
+"bytes": 276596
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 29.6,
+"bytes": 148676
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 152.7,
+"bytes": 763796
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 43.4,
+"bytes": 217676
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 33.4,
+"bytes": 167756
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 28.4,
+"bytes": 142676
+}
+],
+"sec": 767.1,
+"bytes": 3843664
+},
+"42": {
+"name": "Rhumatisme articulaire aigu et cardiopathie rhumatismale",
+"hash": "c83ad88adee2",
+"h2": "b63686a6",
+"v": "henri1",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 36.5,
+"bytes": 182756
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 123.9,
+"bytes": 620036
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 24.9,
+"bytes": 125036
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 45.7,
+"bytes": 229196
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
 "sec": 25.7,
-"bytes": 129116
-},
-{
-"key": "phy",
-"title": "Physiopathologie",
-"file": "05-phy.mp3",
-"sec": 47.4,
-"bytes": 237596
-},
-{
-"key": "ana",
-"title": "Anatomopathologie",
-"file": "06-ana.mp3",
-"sec": 25.6,
-"bytes": 128636
-},
-{
-"key": "cli",
-"title": "Symptomatologie",
-"file": "07-cli.mp3",
-"sec": 101.2,
-"bytes": 506516
-},
-{
-"key": "dia",
-"title": "Diagnostic",
-"file": "08-dia.mp3",
-"sec": 53.2,
-"bytes": 266636
-},
-{
-"key": "exp",
-"title": "Explorations",
-"file": "09-exp.mp3",
-"sec": 28.9,
-"bytes": 145196
-},
-{
-"key": "tt",
-"title": "Traitement",
-"file": "10-tt.mp3",
-"sec": 143.0,
-"bytes": 715556
-},
-{
-"key": "sui",
-"title": "Suivi et pronostic",
-"file": "11-sui.mp3",
-"sec": 41.5,
-"bytes": 207836
-},
-{
-"key": "pre",
-"title": "Prévention",
-"file": "12-pre.mp3",
-"sec": 32.7,
-"bytes": 163916
-},
-{
-"key": "ref",
-"title": "Quand référer ou hospitaliser",
-"file": "13-ref.mp3",
-"sec": 27.1,
-"bytes": 136196
-}
-],
-"sec": 734.7,
-"bytes": 3680944
-},
-"42": {
-"name": "Rhumatisme articulaire aigu et cardiopathie rhumatismale",
-"hash": "c83ad88adee2",
-"h2": "b63686a6",
-"v": "ariane3",
-"chapters": [
-{
-"key": "intro",
-"title": "Introduction",
-"file": "00-intro.mp3",
-"sec": 35.2,
-"bytes": 176636
-},
-{
-"key": "pts",
-"title": "Points clés",
-"file": "01-pts.mp3",
-"sec": 119.5,
-"bytes": 598076
-},
-{
-"key": "def",
-"title": "Définition",
-"file": "02-def.mp3",
-"sec": 24.8,
-"bytes": 124676
-},
-{
-"key": "epi",
-"title": "Épidémiologie",
-"file": "03-epi.mp3",
-"sec": 42.5,
-"bytes": 212996
-},
-{
-"key": "cau",
-"title": "Causes et facteurs de risque",
-"file": "04-cau.mp3",
-"sec": 24.0,
-"bytes": 120836
-},
-{
-"key": "phy",
-"title": "Physiopathologie",
-"file": "05-phy.mp3",
-"sec": 25.6,
-"bytes": 128516
-},
-{
-"key": "ana",
-"title": "Anatomopathologie",
-"file": "06-ana.mp3",
-"sec": 16.5,
-"bytes": 83036
-},
-{
-"key": "cli",
-"title": "Symptomatologie",
-"file": "07-cli.mp3",
-"sec": 63.7,
-"bytes": 318956
-},
-{
-"key": "dia",
-"title": "Diagnostic",
-"file": "08-dia.mp3",
-"sec": 43.6,
-"bytes": 218756
-},
-{
-"key": "exp",
-"title": "Explorations",
-"file": "09-exp.mp3",
-"sec": 14.3,
-"bytes": 72236
-},
-{
-"key": "tt",
-"title": "Traitement",
-"file": "10-tt.mp3",
-"sec": 121.3,
-"bytes": 606956
-},
-{
-"key": "sui",
-"title": "Suivi et pronostic",
-"file": "11-sui.mp3",
-"sec": 34.7,
-"bytes": 173876
-},
-{
-"key": "pre",
-"title": "Prévention",
-"file": "12-pre.mp3",
-"sec": 26.0,
-"bytes": 130436
-},
-{
-"key": "ref",
-"title": "Quand référer ou hospitaliser",
-"file": "13-ref.mp3",
-"sec": 29.3,
-"bytes": 146756
-}
-],
-"sec": 621.0,
-"bytes": 3112744
-},
-"38": {
-"name": "Paludisme et grossesse",
-"hash": "3cf608e85709",
-"h2": "c3d15b02",
-"v": "ariane3",
-"chapters": [
-{
-"key": "intro",
-"title": "Introduction",
-"file": "00-intro.mp3",
-"sec": 40.1,
-"bytes": 200876
-},
-{
-"key": "pts",
-"title": "Points clés",
-"file": "01-pts.mp3",
-"sec": 104.0,
-"bytes": 520436
-},
-{
-"key": "def",
-"title": "Définition",
-"file": "02-def.mp3",
-"sec": 21.4,
-"bytes": 107756
-},
-{
-"key": "epi",
-"title": "Épidémiologie",
-"file": "03-epi.mp3",
-"sec": 33.2,
-"bytes": 166556
-},
-{
-"key": "cau",
-"title": "Causes et facteurs de risque",
-"file": "04-cau.mp3",
-"sec": 28.3,
-"bytes": 141836
+"bytes": 128996
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
 "sec": 27.9,
-"bytes": 140276
+"bytes": 140036
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 14.5,
-"bytes": 72836
+"sec": 17.4,
+"bytes": 87716
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 62.0,
-"bytes": 310316
+"sec": 66.1,
+"bytes": 331196
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 27.8,
-"bytes": 139316
+"sec": 44.4,
+"bytes": 222476
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 15.1,
-"bytes": 75956
+"sec": 14.2,
+"bytes": 71396
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 118.0,
-"bytes": 590516
+"sec": 127.3,
+"bytes": 637076
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 28.7,
-"bytes": 143996
+"sec": 36.0,
+"bytes": 180596
 },
 {
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 27.7,
-"bytes": 138836
+"sec": 26.9,
+"bytes": 135116
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 26.5,
-"bytes": 133076
+"sec": 30.4,
+"bytes": 152396
 }
 ],
-"sec": 575.2,
-"bytes": 2882584
+"sec": 647.3,
+"bytes": 3244024
+},
+"38": {
+"name": "Paludisme et grossesse",
+"hash": "3cf608e85709",
+"h2": "c3d15b02",
+"v": "henri1",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 42.4,
+"bytes": 212636
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 109.5,
+"bytes": 547916
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 23.1,
+"bytes": 116276
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 34.2,
+"bytes": 171716
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 31.7,
+"bytes": 159236
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 29.5,
+"bytes": 147836
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 15.0,
+"bytes": 75716
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 64.7,
+"bytes": 323996
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 28.9,
+"bytes": 145196
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 15.2,
+"bytes": 76556
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 124.1,
+"bytes": 620876
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 31.1,
+"bytes": 155876
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 28.7,
+"bytes": 143876
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 28.0,
+"bytes": 140516
+}
+],
+"sec": 606.1,
+"bytes": 3038224
 },
 "36": {
 "name": "Convulsion fébrile du nourrisson et de l’enfant",
@@ -4647,373 +4619,373 @@
 "name": "Hypothyroïdie",
 "hash": "61d1eea0858f",
 "h2": "b6df85c6",
-"v": "ariane3",
-"chapters": [
-{
-"key": "intro",
-"title": "Introduction",
-"file": "00-intro.mp3",
-"sec": 34.0,
-"bytes": 170636
-},
-{
-"key": "pts",
-"title": "Points clés",
-"file": "01-pts.mp3",
-"sec": 92.1,
-"bytes": 461036
-},
-{
-"key": "def",
-"title": "Définition",
-"file": "02-def.mp3",
-"sec": 19.4,
-"bytes": 97676
-},
-{
-"key": "epi",
-"title": "Épidémiologie",
-"file": "03-epi.mp3",
-"sec": 32.9,
-"bytes": 165236
-},
-{
-"key": "cau",
-"title": "Causes et facteurs de risque",
-"file": "04-cau.mp3",
-"sec": 26.3,
-"bytes": 131996
-},
-{
-"key": "phy",
-"title": "Physiopathologie",
-"file": "05-phy.mp3",
-"sec": 20.7,
-"bytes": 103916
-},
-{
-"key": "ana",
-"title": "Anatomopathologie",
-"file": "06-ana.mp3",
-"sec": 16.1,
-"bytes": 81236
-},
-{
-"key": "cli",
-"title": "Symptomatologie",
-"file": "07-cli.mp3",
-"sec": 66.9,
-"bytes": 335036
-},
-{
-"key": "dia",
-"title": "Diagnostic",
-"file": "08-dia.mp3",
-"sec": 31.7,
-"bytes": 159116
-},
-{
-"key": "exp",
-"title": "Explorations",
-"file": "09-exp.mp3",
-"sec": 15.5,
-"bytes": 77876
-},
-{
-"key": "tt",
-"title": "Traitement",
-"file": "10-tt.mp3",
-"sec": 104.9,
-"bytes": 525116
-},
-{
-"key": "sui",
-"title": "Suivi et pronostic",
-"file": "11-sui.mp3",
-"sec": 33.3,
-"bytes": 166916
-},
-{
-"key": "pre",
-"title": "Prévention",
-"file": "12-pre.mp3",
-"sec": 18.6,
-"bytes": 93596
-},
-{
-"key": "ref",
-"title": "Quand référer ou hospitaliser",
-"file": "13-ref.mp3",
-"sec": 22.9,
-"bytes": 114956
-}
-],
-"sec": 535.3,
-"bytes": 2684344
-},
-"45": {
-"name": "Glomérulonéphrite aiguë (syndrome néphritique)",
-"hash": "c8ea621ebc4a",
-"h2": "33780f5e",
-"v": "ariane3",
-"chapters": [
-{
-"key": "intro",
-"title": "Introduction",
-"file": "00-intro.mp3",
-"sec": 37.5,
-"bytes": 188156
-},
-{
-"key": "pts",
-"title": "Points clés",
-"file": "01-pts.mp3",
-"sec": 95.8,
-"bytes": 479396
-},
-{
-"key": "def",
-"title": "Définition",
-"file": "02-def.mp3",
-"sec": 21.3,
-"bytes": 107276
-},
-{
-"key": "epi",
-"title": "Épidémiologie",
-"file": "03-epi.mp3",
-"sec": 36.5,
-"bytes": 182876
-},
-{
-"key": "cau",
-"title": "Causes et facteurs de risque",
-"file": "04-cau.mp3",
-"sec": 30.4,
-"bytes": 152516
-},
-{
-"key": "phy",
-"title": "Physiopathologie",
-"file": "05-phy.mp3",
-"sec": 24.5,
-"bytes": 122996
-},
-{
-"key": "ana",
-"title": "Anatomopathologie",
-"file": "06-ana.mp3",
-"sec": 16.7,
-"bytes": 84116
-},
-{
-"key": "cli",
-"title": "Symptomatologie",
-"file": "07-cli.mp3",
-"sec": 49.0,
-"bytes": 245396
-},
-{
-"key": "dia",
-"title": "Diagnostic",
-"file": "08-dia.mp3",
-"sec": 44.9,
-"bytes": 224996
-},
-{
-"key": "exp",
-"title": "Explorations",
-"file": "09-exp.mp3",
-"sec": 17.9,
-"bytes": 89876
-},
-{
-"key": "tt",
-"title": "Traitement",
-"file": "10-tt.mp3",
-"sec": 72.2,
-"bytes": 361436
-},
-{
-"key": "sui",
-"title": "Suivi et pronostic",
-"file": "11-sui.mp3",
-"sec": 32.7,
-"bytes": 164276
-},
-{
-"key": "pre",
-"title": "Prévention",
-"file": "12-pre.mp3",
-"sec": 13.8,
-"bytes": 69476
-},
-{
-"key": "ref",
-"title": "Quand référer ou hospitaliser",
-"file": "13-ref.mp3",
-"sec": 23.0,
-"bytes": 115676
-}
-],
-"sec": 516.2,
-"bytes": 2588464
-},
-"46": {
-"name": "Pancréatite aiguë",
-"hash": "2b5e8956a8bb",
-"h2": "ddc6cfe0",
-"v": "ariane3",
-"chapters": [
-{
-"key": "intro",
-"title": "Introduction",
-"file": "00-intro.mp3",
-"sec": 34.3,
-"bytes": 171956
-},
-{
-"key": "pts",
-"title": "Points clés",
-"file": "01-pts.mp3",
-"sec": 94.2,
-"bytes": 471236
-},
-{
-"key": "def",
-"title": "Définition",
-"file": "02-def.mp3",
-"sec": 17.3,
-"bytes": 87116
-},
-{
-"key": "epi",
-"title": "Épidémiologie",
-"file": "03-epi.mp3",
-"sec": 34.7,
-"bytes": 173876
-},
-{
-"key": "cau",
-"title": "Causes et facteurs de risque",
-"file": "04-cau.mp3",
-"sec": 26.0,
-"bytes": 130676
-},
-{
-"key": "phy",
-"title": "Physiopathologie",
-"file": "05-phy.mp3",
-"sec": 21.0,
-"bytes": 105716
-},
-{
-"key": "ana",
-"title": "Anatomopathologie",
-"file": "06-ana.mp3",
-"sec": 14.7,
-"bytes": 74036
-},
-{
-"key": "cli",
-"title": "Symptomatologie",
-"file": "07-cli.mp3",
-"sec": 59.5,
-"bytes": 298076
-},
-{
-"key": "dia",
-"title": "Diagnostic",
-"file": "08-dia.mp3",
-"sec": 48.3,
-"bytes": 242156
-},
-{
-"key": "exp",
-"title": "Explorations",
-"file": "09-exp.mp3",
-"sec": 15.5,
-"bytes": 77876
-},
-{
-"key": "tt",
-"title": "Traitement",
-"file": "10-tt.mp3",
-"sec": 101.4,
-"bytes": 507716
-},
-{
-"key": "sui",
-"title": "Suivi et pronostic",
-"file": "11-sui.mp3",
-"sec": 39.7,
-"bytes": 198956
-},
-{
-"key": "pre",
-"title": "Prévention",
-"file": "12-pre.mp3",
-"sec": 18.1,
-"bytes": 91076
-},
-{
-"key": "ref",
-"title": "Quand référer ou hospitaliser",
-"file": "13-ref.mp3",
-"sec": 23.4,
-"bytes": 117596
-}
-],
-"sec": 548.1,
-"bytes": 2748064
-},
-"47": {
-"name": "Ulcère gastroduodénal et Helicobacter pylori",
-"hash": "b7aa8ef9610e",
-"h2": "55d505a4",
-"v": "ariane3",
+"v": "henri1",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
 "sec": 35.7,
-"bytes": 179156
+"bytes": 178916
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 101.2,
-"bytes": 506636
+"sec": 97.0,
+"bytes": 485756
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 20.2,
-"bytes": 101636
+"sec": 21.1,
+"bytes": 106076
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 36.4,
-"bytes": 182516
+"sec": 34.8,
+"bytes": 174596
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 20.7,
-"bytes": 104036
+"sec": 26.6,
+"bytes": 133676
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 18.5,
-"bytes": 92996
+"sec": 21.8,
+"bytes": 109436
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 16.0,
+"bytes": 80756
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 68.9,
+"bytes": 344996
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 32.5,
+"bytes": 163196
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 14.9,
+"bytes": 75116
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 107.0,
+"bytes": 535556
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 34.9,
+"bytes": 175076
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 19.3,
+"bytes": 96956
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 23.3,
+"bytes": 116996
+}
+],
+"sec": 553.8,
+"bytes": 2777104
+},
+"45": {
+"name": "Glomérulonéphrite aiguë (syndrome néphritique)",
+"hash": "c8ea621ebc4a",
+"h2": "33780f5e",
+"v": "henri1",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 38.2,
+"bytes": 191756
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 100.2,
+"bytes": 501716
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 21.5,
+"bytes": 107996
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 37.7,
+"bytes": 189236
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 31.2,
+"bytes": 156716
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 26.2,
+"bytes": 131516
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 16.0,
+"bytes": 80396
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 50.5,
+"bytes": 253196
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 44.2,
+"bytes": 221636
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 17.4,
+"bytes": 87596
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 72.9,
+"bytes": 364916
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 35.3,
+"bytes": 176756
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 13.3,
+"bytes": 67196
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 22.3,
+"bytes": 111956
+}
+],
+"sec": 526.9,
+"bytes": 2642584
+},
+"46": {
+"name": "Pancréatite aiguë",
+"hash": "2b5e8956a8bb",
+"h2": "ddc6cfe0",
+"v": "henri1",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 35.1,
+"bytes": 175916
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 101.1,
+"bytes": 506036
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 17.7,
+"bytes": 89276
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 35.3,
+"bytes": 176756
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 27.8,
+"bytes": 139556
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 22.5,
+"bytes": 112796
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 14.7,
+"bytes": 73916
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 60.5,
+"bytes": 302996
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 51.0,
+"bytes": 255356
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 15.0,
+"bytes": 75716
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 106.2,
+"bytes": 531356
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 43.2,
+"bytes": 216476
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 18.3,
+"bytes": 91916
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 24.2,
+"bytes": 121796
+}
+],
+"sec": 572.6,
+"bytes": 2869864
+},
+"47": {
+"name": "Ulcère gastroduodénal et Helicobacter pylori",
+"hash": "b7aa8ef9610e",
+"h2": "55d505a4",
+"v": "henri1",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 36.7,
+"bytes": 184076
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 107.4,
+"bytes": 537356
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 20.9,
+"bytes": 105116
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 39.5,
+"bytes": 198116
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 20.4,
+"bytes": 102596
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 19.5,
+"bytes": 97916
 },
 {
 "key": "ana",
@@ -5026,677 +4998,29 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 47.5,
-"bytes": 237836
+"sec": 49.7,
+"bytes": 248996
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 41.4,
-"bytes": 207716
+"sec": 43.4,
+"bytes": 217316
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 14.7,
-"bytes": 74036
+"sec": 14.3,
+"bytes": 72236
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 113.7,
-"bytes": 569156
-},
-{
-"key": "sui",
-"title": "Suivi et pronostic",
-"file": "11-sui.mp3",
-"sec": 26.1,
-"bytes": 131276
-},
-{
-"key": "pre",
-"title": "Prévention",
-"file": "12-pre.mp3",
-"sec": 20.5,
-"bytes": 102836
-},
-{
-"key": "ref",
-"title": "Quand référer ou hospitaliser",
-"file": "13-ref.mp3",
-"sec": 23.4,
-"bytes": 117356
-}
-],
-"sec": 531.8,
-"bytes": 2666584
-},
-"48": {
-"name": "Polyarthrite rhumatoïde",
-"hash": "f647e810a75d",
-"h2": "07e68c8c",
-"v": "ariane3",
-"chapters": [
-{
-"key": "intro",
-"title": "Introduction",
-"file": "00-intro.mp3",
-"sec": 31.5,
-"bytes": 158276
-},
-{
-"key": "pts",
-"title": "Points clés",
-"file": "01-pts.mp3",
-"sec": 93.1,
-"bytes": 465836
-},
-{
-"key": "def",
-"title": "Définition",
-"file": "02-def.mp3",
-"sec": 18.5,
-"bytes": 92876
-},
-{
-"key": "epi",
-"title": "Épidémiologie",
-"file": "03-epi.mp3",
-"sec": 33.7,
-"bytes": 169076
-},
-{
-"key": "cau",
-"title": "Causes et facteurs de risque",
-"file": "04-cau.mp3",
-"sec": 16.5,
-"bytes": 83036
-},
-{
-"key": "phy",
-"title": "Physiopathologie",
-"file": "05-phy.mp3",
-"sec": 22.5,
-"bytes": 112916
-},
-{
-"key": "ana",
-"title": "Anatomopathologie",
-"file": "06-ana.mp3",
-"sec": 15.8,
-"bytes": 79436
-},
-{
-"key": "cli",
-"title": "Symptomatologie",
-"file": "07-cli.mp3",
-"sec": 56.9,
-"bytes": 285116
-},
-{
-"key": "dia",
-"title": "Diagnostic",
-"file": "08-dia.mp3",
-"sec": 33.6,
-"bytes": 168716
-},
-{
-"key": "exp",
-"title": "Explorations",
-"file": "09-exp.mp3",
-"sec": 10.2,
-"bytes": 51356
-},
-{
-"key": "tt",
-"title": "Traitement",
-"file": "10-tt.mp3",
-"sec": 91.3,
-"bytes": 457076
-},
-{
-"key": "sui",
-"title": "Suivi et pronostic",
-"file": "11-sui.mp3",
-"sec": 28.0,
-"bytes": 140756
-},
-{
-"key": "pre",
-"title": "Prévention",
-"file": "12-pre.mp3",
-"sec": 17.2,
-"bytes": 86516
-},
-{
-"key": "ref",
-"title": "Quand référer ou hospitaliser",
-"file": "13-ref.mp3",
-"sec": 21.6,
-"bytes": 108596
-}
-],
-"sec": 490.4,
-"bytes": 2459584
-},
-"49": {
-"name": "Lupus érythémateux systémique",
-"hash": "d5ad649c8024",
-"h2": "d325c600",
-"v": "ariane3",
-"chapters": [
-{
-"key": "intro",
-"title": "Introduction",
-"file": "00-intro.mp3",
-"sec": 36.2,
-"bytes": 181316
-},
-{
-"key": "pts",
-"title": "Points clés",
-"file": "01-pts.mp3",
-"sec": 118.1,
-"bytes": 591236
-},
-{
-"key": "def",
-"title": "Définition",
-"file": "02-def.mp3",
-"sec": 19.5,
-"bytes": 98156
-},
-{
-"key": "epi",
-"title": "Épidémiologie",
-"file": "03-epi.mp3",
-"sec": 36.7,
-"bytes": 184076
-},
-{
-"key": "cau",
-"title": "Causes et facteurs de risque",
-"file": "04-cau.mp3",
-"sec": 17.3,
-"bytes": 86876
-},
-{
-"key": "phy",
-"title": "Physiopathologie",
-"file": "05-phy.mp3",
-"sec": 18.9,
-"bytes": 94916
-},
-{
-"key": "ana",
-"title": "Anatomopathologie",
-"file": "06-ana.mp3",
-"sec": 16.7,
-"bytes": 84236
-},
-{
-"key": "cli",
-"title": "Symptomatologie",
-"file": "07-cli.mp3",
-"sec": 61.0,
-"bytes": 305396
-},
-{
-"key": "dia",
-"title": "Diagnostic",
-"file": "08-dia.mp3",
-"sec": 41.5,
-"bytes": 207956
-},
-{
-"key": "exp",
-"title": "Explorations",
-"file": "09-exp.mp3",
-"sec": 12.0,
-"bytes": 60596
-},
-{
-"key": "tt",
-"title": "Traitement",
-"file": "10-tt.mp3",
-"sec": 87.7,
-"bytes": 438836
-},
-{
-"key": "sui",
-"title": "Suivi et pronostic",
-"file": "11-sui.mp3",
-"sec": 32.3,
-"bytes": 162236
-},
-{
-"key": "pre",
-"title": "Prévention",
-"file": "12-pre.mp3",
-"sec": 17.6,
-"bytes": 88556
-},
-{
-"key": "ref",
-"title": "Quand référer ou hospitaliser",
-"file": "13-ref.mp3",
-"sec": 21.8,
-"bytes": 109676
-}
-],
-"sec": 537.3,
-"bytes": 2694064
-},
-"50": {
-"name": "Thrombose veineuse profonde et embolie pulmonaire",
-"hash": "3f120147bd9d",
-"h2": "9f898013",
-"v": "ariane3",
-"chapters": [
-{
-"key": "intro",
-"title": "Introduction",
-"file": "00-intro.mp3",
-"sec": 37.5,
-"bytes": 188156
-},
-{
-"key": "pts",
-"title": "Points clés",
-"file": "01-pts.mp3",
-"sec": 114.9,
-"bytes": 575156
-},
-{
-"key": "def",
-"title": "Définition",
-"file": "02-def.mp3",
-"sec": 17.4,
-"bytes": 87596
-},
-{
-"key": "epi",
-"title": "Épidémiologie",
-"file": "03-epi.mp3",
-"sec": 33.6,
-"bytes": 168716
-},
-{
-"key": "cau",
-"title": "Causes et facteurs de risque",
-"file": "04-cau.mp3",
-"sec": 20.2,
-"bytes": 101516
-},
-{
-"key": "phy",
-"title": "Physiopathologie",
-"file": "05-phy.mp3",
-"sec": 19.9,
-"bytes": 100076
-},
-{
-"key": "ana",
-"title": "Anatomopathologie",
-"file": "06-ana.mp3",
-"sec": 12.3,
-"bytes": 62276
-},
-{
-"key": "cli",
-"title": "Symptomatologie",
-"file": "07-cli.mp3",
-"sec": 48.8,
-"bytes": 244436
-},
-{
-"key": "dia",
-"title": "Diagnostic",
-"file": "08-dia.mp3",
-"sec": 41.6,
-"bytes": 208316
-},
-{
-"key": "exp",
-"title": "Explorations",
-"file": "09-exp.mp3",
-"sec": 16.5,
-"bytes": 82916
-},
-{
-"key": "tt",
-"title": "Traitement",
-"file": "10-tt.mp3",
-"sec": 98.4,
-"bytes": 492356
-},
-{
-"key": "sui",
-"title": "Suivi et pronostic",
-"file": "11-sui.mp3",
-"sec": 29.6,
-"bytes": 148556
-},
-{
-"key": "pre",
-"title": "Prévention",
-"file": "12-pre.mp3",
-"sec": 19.9,
-"bytes": 99956
-},
-{
-"key": "ref",
-"title": "Quand référer ou hospitaliser",
-"file": "13-ref.mp3",
-"sec": 21.4,
-"bytes": 107276
-}
-],
-"sec": 532.0,
-"bytes": 2667304
-},
-"51": {
-"name": "Insuffisance hépatique aiguë",
-"hash": "22e436aa14e6",
-"h2": "4079e747",
-"v": "ariane3",
-"chapters": [
-{
-"key": "intro",
-"title": "Introduction",
-"file": "00-intro.mp3",
-"sec": 36.5,
-"bytes": 183116
-},
-{
-"key": "pts",
-"title": "Points clés",
-"file": "01-pts.mp3",
-"sec": 102.0,
-"bytes": 510596
-},
-{
-"key": "def",
-"title": "Définition",
-"file": "02-def.mp3",
-"sec": 18.9,
-"bytes": 94916
-},
-{
-"key": "epi",
-"title": "Épidémiologie",
-"file": "03-epi.mp3",
-"sec": 36.5,
-"bytes": 183236
-},
-{
-"key": "cau",
-"title": "Causes et facteurs de risque",
-"file": "04-cau.mp3",
-"sec": 35.2,
-"bytes": 176636
-},
-{
-"key": "phy",
-"title": "Physiopathologie",
-"file": "05-phy.mp3",
-"sec": 22.7,
-"bytes": 113876
-},
-{
-"key": "ana",
-"title": "Anatomopathologie",
-"file": "06-ana.mp3",
-"sec": 12.8,
-"bytes": 64676
-},
-{
-"key": "cli",
-"title": "Symptomatologie",
-"file": "07-cli.mp3",
-"sec": 48.6,
-"bytes": 243476
-},
-{
-"key": "dia",
-"title": "Diagnostic",
-"file": "08-dia.mp3",
-"sec": 54.6,
-"bytes": 273596
-},
-{
-"key": "exp",
-"title": "Explorations",
-"file": "09-exp.mp3",
-"sec": 13.4,
-"bytes": 67676
-},
-{
-"key": "tt",
-"title": "Traitement",
-"file": "10-tt.mp3",
-"sec": 109.6,
-"bytes": 548636
-},
-{
-"key": "sui",
-"title": "Suivi et pronostic",
-"file": "11-sui.mp3",
-"sec": 40.8,
-"bytes": 204356
-},
-{
-"key": "pre",
-"title": "Prévention",
-"file": "12-pre.mp3",
-"sec": 24.9,
-"bytes": 125156
-},
-{
-"key": "ref",
-"title": "Quand référer ou hospitaliser",
-"file": "13-ref.mp3",
-"sec": 21.0,
-"bytes": 105356
-}
-],
-"sec": 577.5,
-"bytes": 2895304
-},
-"52": {
-"name": "Hémorragie digestive haute",
-"hash": "c3a0a80287e0",
-"h2": "1a729366",
-"v": "ariane3",
-"chapters": [
-{
-"key": "intro",
-"title": "Introduction",
-"file": "00-intro.mp3",
-"sec": 37.2,
-"bytes": 186476
-},
-{
-"key": "pts",
-"title": "Points clés",
-"file": "01-pts.mp3",
-"sec": 106.0,
-"bytes": 530396
-},
-{
-"key": "def",
-"title": "Définition",
-"file": "02-def.mp3",
-"sec": 14.4,
-"bytes": 72596
-},
-{
-"key": "epi",
-"title": "Épidémiologie",
-"file": "03-epi.mp3",
-"sec": 38.2,
-"bytes": 191756
-},
-{
-"key": "cau",
-"title": "Causes et facteurs de risque",
-"file": "04-cau.mp3",
-"sec": 22.4,
-"bytes": 112556
-},
-{
-"key": "phy",
-"title": "Physiopathologie",
-"file": "05-phy.mp3",
-"sec": 23.7,
-"bytes": 118796
-},
-{
-"key": "ana",
-"title": "Anatomopathologie",
-"file": "06-ana.mp3",
-"sec": 11.4,
-"bytes": 57356
-},
-{
-"key": "cli",
-"title": "Symptomatologie",
-"file": "07-cli.mp3",
-"sec": 60.8,
-"bytes": 304436
-},
-{
-"key": "dia",
-"title": "Diagnostic",
-"file": "08-dia.mp3",
-"sec": 40.4,
-"bytes": 202796
-},
-{
-"key": "exp",
-"title": "Explorations",
-"file": "09-exp.mp3",
-"sec": 10.1,
-"bytes": 51236
-},
-{
-"key": "tt",
-"title": "Traitement",
-"file": "10-tt.mp3",
-"sec": 119.8,
-"bytes": 599516
-},
-{
-"key": "sui",
-"title": "Suivi et pronostic",
-"file": "11-sui.mp3",
-"sec": 30.8,
-"bytes": 154316
-},
-{
-"key": "pre",
-"title": "Prévention",
-"file": "12-pre.mp3",
-"sec": 19.4,
-"bytes": 97796
-},
-{
-"key": "ref",
-"title": "Quand référer ou hospitaliser",
-"file": "13-ref.mp3",
-"sec": 19.8,
-"bytes": 99356
-}
-],
-"sec": 554.4,
-"bytes": 2779384
-},
-"40": {
-"name": "Hyperthyroïdie",
-"hash": "928302fb0dbf",
-"h2": "82882000",
-"v": "ariane3",
-"chapters": [
-{
-"key": "intro",
-"title": "Introduction",
-"file": "00-intro.mp3",
-"sec": 34.4,
-"bytes": 172796
-},
-{
-"key": "pts",
-"title": "Points clés",
-"file": "01-pts.mp3",
-"sec": 102.1,
-"bytes": 511076
-},
-{
-"key": "def",
-"title": "Définition",
-"file": "02-def.mp3",
-"sec": 15.7,
-"bytes": 79076
-},
-{
-"key": "epi",
-"title": "Épidémiologie",
-"file": "03-epi.mp3",
-"sec": 31.0,
-"bytes": 155516
-},
-{
-"key": "cau",
-"title": "Causes et facteurs de risque",
-"file": "04-cau.mp3",
-"sec": 23.1,
-"bytes": 116036
-},
-{
-"key": "phy",
-"title": "Physiopathologie",
-"file": "05-phy.mp3",
-"sec": 27.0,
-"bytes": 135716
-},
-{
-"key": "ana",
-"title": "Anatomopathologie",
-"file": "06-ana.mp3",
-"sec": 17.7,
-"bytes": 89156
-},
-{
-"key": "cli",
-"title": "Symptomatologie",
-"file": "07-cli.mp3",
-"sec": 66.4,
-"bytes": 332396
-},
-{
-"key": "dia",
-"title": "Diagnostic",
-"file": "08-dia.mp3",
-"sec": 33.6,
-"bytes": 168476
-},
-{
-"key": "exp",
-"title": "Explorations",
-"file": "09-exp.mp3",
-"sec": 16.1,
-"bytes": 80876
-},
-{
-"key": "tt",
-"title": "Traitement",
-"file": "10-tt.mp3",
-"sec": 106.0,
-"bytes": 530756
+"sec": 116.1,
+"bytes": 581276
 },
 {
 "key": "sui",
@@ -5709,18 +5033,558 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 15.8,
-"bytes": 79316
+"sec": 21.2,
+"bytes": 106316
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 22.5,
-"bytes": 113036
+"sec": 24.9,
+"bytes": 125156
 }
 ],
-"sec": 538.7,
-"bytes": 2701264
+"sec": 553.1,
+"bytes": 2772904
+},
+"48": {
+"name": "Polyarthrite rhumatoïde",
+"hash": "f647e810a75d",
+"h2": "07e68c8c",
+"v": "henri1",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 33.5,
+"bytes": 168236
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 97.3,
+"bytes": 486956
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 18.7,
+"bytes": 94076
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 35.5,
+"bytes": 178076
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 17.6,
+"bytes": 88436
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 24.6,
+"bytes": 123476
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 15.6,
+"bytes": 78596
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 60.5,
+"bytes": 303116
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 32.9,
+"bytes": 165236
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 10.2,
+"bytes": 51356
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 96.3,
+"bytes": 482276
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 30.0,
+"bytes": 150596
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 18.2,
+"bytes": 91556
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 22.4,
+"bytes": 112316
+}
+],
+"sec": 513.3,
+"bytes": 2574304
+},
+"49": {
+"name": "Lupus érythémateux systémique",
+"hash": "d5ad649c8024",
+"h2": "d325c600",
+"v": "henri1",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 37.0,
+"bytes": 185276
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 127.4,
+"bytes": 637556
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 19.7,
+"bytes": 99116
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 38.7,
+"bytes": 194156
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 18.2,
+"bytes": 91436
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 19.3,
+"bytes": 96956
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 17.8,
+"bytes": 89636
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 59.4,
+"bytes": 297596
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 41.5,
+"bytes": 207956
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 11.6,
+"bytes": 58556
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 90.0,
+"bytes": 450716
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 34.1,
+"bytes": 171236
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 17.9,
+"bytes": 90236
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 23.6,
+"bytes": 118676
+}
+],
+"sec": 556.2,
+"bytes": 2789104
+},
+"50": {
+"name": "Thrombose veineuse profonde et embolie pulmonaire",
+"hash": "3f120147bd9d",
+"h2": "9f898013",
+"v": "henri1",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 40.3,
+"bytes": 201956
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 124.0,
+"bytes": 620516
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 18.2,
+"bytes": 91436
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 35.6,
+"bytes": 178556
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 22.0,
+"bytes": 110636
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 20.5,
+"bytes": 103076
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 12.2,
+"bytes": 61676
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 49.7,
+"bytes": 248876
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 44.0,
+"bytes": 220796
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 17.0,
+"bytes": 85436
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 103.2,
+"bytes": 516356
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 30.3,
+"bytes": 152036
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 20.8,
+"bytes": 104756
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 23.0,
+"bytes": 115316
+}
+],
+"sec": 560.8,
+"bytes": 2811424
+},
+"51": {
+"name": "Insuffisance hépatique aiguë",
+"hash": "22e436aa14e6",
+"h2": "4079e747",
+"v": "henri1",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 38.8,
+"bytes": 194756
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 107.1,
+"bytes": 536036
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 20.3,
+"bytes": 102116
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 38.7,
+"bytes": 194276
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 35.2,
+"bytes": 176396
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 22.9,
+"bytes": 114956
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 13.4,
+"bytes": 67556
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 49.6,
+"bytes": 248516
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 55.9,
+"bytes": 279956
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 13.3,
+"bytes": 67196
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 113.1,
+"bytes": 566276
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 43.0,
+"bytes": 215516
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 27.1,
+"bytes": 135836
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 21.2,
+"bytes": 106316
+}
+],
+"sec": 599.6,
+"bytes": 3005704
+},
+"52": {
+"name": "Hémorragie digestive haute",
+"hash": "c3a0a80287e0",
+"h2": "1a729366",
+"v": "henri1",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 38.5,
+"bytes": 192956
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 112.6,
+"bytes": 563756
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 15.0,
+"bytes": 75596
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 39.7,
+"bytes": 198956
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 24.3,
+"bytes": 121796
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 25.0,
+"bytes": 125516
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 11.2,
+"bytes": 56396
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 62.7,
+"bytes": 314156
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 42.5,
+"bytes": 212996
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 10.0,
+"bytes": 50516
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 125.1,
+"bytes": 626036
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 33.9,
+"bytes": 169916
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 19.8,
+"bytes": 99596
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 20.9,
+"bytes": 105236
+}
+],
+"sec": 581.2,
+"bytes": 2913424
 }
 }
