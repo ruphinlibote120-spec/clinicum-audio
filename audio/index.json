@@ -5506,5 +5506,113 @@
 ],
 "sec": 599.6,
 "bytes": 3005704
+},
+"52": {
+"name": "Hémorragie digestive haute",
+"hash": "c3a0a80287e0",
+"h2": "1a729366",
+"v": "henri1",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 38.5,
+"bytes": 192956
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 112.6,
+"bytes": 563756
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 15.0,
+"bytes": 75596
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 39.7,
+"bytes": 198956
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 24.3,
+"bytes": 121796
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 25.0,
+"bytes": 125516
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 11.2,
+"bytes": 56396
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 62.7,
+"bytes": 314156
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 42.5,
+"bytes": 212996
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 10.0,
+"bytes": 50516
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 125.1,
+"bytes": 626036
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 33.9,
+"bytes": 169916
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 19.8,
+"bytes": 99596
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 20.9,
+"bytes": 105236
+}
+],
+"sec": 581.2,
+"bytes": 2913424
 }
 }
