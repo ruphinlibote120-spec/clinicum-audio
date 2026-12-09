@@ -4966,5 +4966,113 @@
 ],
 "sec": 572.6,
 "bytes": 2869864
+},
+"47": {
+"name": "Ulcère gastroduodénal et Helicobacter pylori",
+"hash": "b7aa8ef9610e",
+"h2": "55d505a4",
+"v": "henri1",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 36.7,
+"bytes": 184076
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 107.4,
+"bytes": 537356
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 20.9,
+"bytes": 105116
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 39.5,
+"bytes": 198116
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 20.4,
+"bytes": 102596
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 19.5,
+"bytes": 97916
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 11.8,
+"bytes": 59396
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 49.7,
+"bytes": 248996
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 43.4,
+"bytes": 217316
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 14.3,
+"bytes": 72236
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 116.1,
+"bytes": 581276
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 27.3,
+"bytes": 137036
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 21.2,
+"bytes": 106316
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 24.9,
+"bytes": 125156
+}
+],
+"sec": 553.1,
+"bytes": 2772904
 }
 }
