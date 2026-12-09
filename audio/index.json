@@ -4107,109 +4107,109 @@
 "name": "Paludisme et grossesse",
 "hash": "3cf608e85709",
 "h2": "c3d15b02",
-"v": "henri1",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 42.4,
-"bytes": 212636
+"sec": 40.1,
+"bytes": 200876
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 109.5,
-"bytes": 547916
+"sec": 104.0,
+"bytes": 520436
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 23.1,
-"bytes": 116276
+"sec": 21.4,
+"bytes": 107756
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 34.2,
-"bytes": 171716
+"sec": 33.2,
+"bytes": 166556
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 31.7,
-"bytes": 159236
+"sec": 28.3,
+"bytes": 141836
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 29.5,
-"bytes": 147836
+"sec": 27.9,
+"bytes": 140276
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 15.0,
-"bytes": 75716
+"sec": 14.5,
+"bytes": 72836
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 64.7,
-"bytes": 323996
+"sec": 62.0,
+"bytes": 310316
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 28.9,
-"bytes": 145196
+"sec": 27.8,
+"bytes": 139316
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 15.2,
-"bytes": 76556
+"sec": 15.1,
+"bytes": 75956
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 124.1,
-"bytes": 620876
+"sec": 118.0,
+"bytes": 590516
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 31.1,
-"bytes": 155876
+"sec": 28.7,
+"bytes": 143996
 },
 {
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 28.7,
-"bytes": 143876
+"sec": 27.7,
+"bytes": 138836
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 28.0,
-"bytes": 140516
+"sec": 26.5,
+"bytes": 133076
 }
 ],
-"sec": 606.1,
-"bytes": 3038224
+"sec": 575.2,
+"bytes": 2882584
 },
 "36": {
 "name": "Convulsion fébrile du nourrisson et de l’enfant",
