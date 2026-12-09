@@ -1,9 +1,9 @@
 {
- "versionCode": 543,
- "versionName": "1.543",
+ "versionCode": 544,
+ "versionName": "1.544",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17144481,
- "sha256": "00d6ac04c4395424fcb1e7ee58c25f0cc0db370945df58bd5544c81437ed8e6d",
- "notes": "Syndrome de détresse respiratoire de l’enfant, bronchiolite refaite, PCIME, réanimation du nouveau-né, déshydratation, méningite, hypoglycémie, convulsions, infection urinaire, néphrologie et cardiopathies de l’enfant.",
+ "size": 17171443,
+ "sha256": "9df8e982e0100c43e2c5fb14e53c1f492d19c13c150a80fdee869cea0ac8cc44",
+ "notes": "Nouveau bouton sur la barre de lecture audio : lecture continue de toutes les fiches, sans arrêt.",
  "date": "2026-12-09"
 }
