@@ -7446,5 +7446,113 @@
 ],
 "sec": 466.7,
 "bytes": 2340904
+},
+"70": {
+"name": "Avortement spontané et avortement septique",
+"hash": "fad248a41f2e",
+"h2": "7e66bcdf",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 37.6,
+"bytes": 188636
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 113.8,
+"bytes": 569516
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 20.9,
+"bytes": 104996
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 37.8,
+"bytes": 189596
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 24.8,
+"bytes": 124676
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 20.6,
+"bytes": 103556
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 11.3,
+"bytes": 57236
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 52.8,
+"bytes": 264356
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 30.2,
+"bytes": 151436
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 13.0,
+"bytes": 65756
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 92.6,
+"bytes": 463676
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 31.8,
+"bytes": 159596
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 20.5,
+"bytes": 102836
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 19.8,
+"bytes": 99476
+}
+],
+"sec": 527.5,
+"bytes": 2645344
 }
 }
