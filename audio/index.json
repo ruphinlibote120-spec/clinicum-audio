@@ -7122,5 +7122,113 @@
 ],
 "sec": 526.4,
 "bytes": 2639464
+},
+"67": {
+"name": "Anémie de la grossesse",
+"hash": "61f284bd0ce1",
+"h2": "d0fee418",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 42.6,
+"bytes": 213356
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 108.2,
+"bytes": 541436
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 18.5,
+"bytes": 93116
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 34.3,
+"bytes": 172076
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 21.7,
+"bytes": 109196
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 23.5,
+"bytes": 118076
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 9.6,
+"bytes": 48596
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 43.6,
+"bytes": 218756
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 32.9,
+"bytes": 165236
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 11.0,
+"bytes": 55676
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 99.9,
+"bytes": 500036
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 24.7,
+"bytes": 123956
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 26.7,
+"bytes": 133916
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 26.1,
+"bytes": 131036
+}
+],
+"sec": 523.3,
+"bytes": 2624464
 }
 }
