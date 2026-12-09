@@ -3567,109 +3567,109 @@
 "name": "Infection urinaire et pyélonéphrite",
 "hash": "9a7566e7a01d",
 "h2": "f3eba0c2",
-"v": "henri1",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 36.3,
-"bytes": 181916
+"sec": 36.2,
+"bytes": 181316
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 97.4,
-"bytes": 487316
+"sec": 92.8,
+"bytes": 464516
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 20.1,
-"bytes": 101276
+"sec": 19.4,
+"bytes": 97316
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 41.7,
-"bytes": 208796
+"sec": 38.4,
+"bytes": 192596
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 25.2,
-"bytes": 126356
+"sec": 24.9,
+"bytes": 125156
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 21.2,
-"bytes": 106316
+"sec": 19.5,
+"bytes": 97796
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 14.5,
-"bytes": 73076
+"sec": 13.8,
+"bytes": 69476
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 59.3,
-"bytes": 297116
+"sec": 58.6,
+"bytes": 293516
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 43.8,
-"bytes": 219356
+"sec": 41.1,
+"bytes": 205796
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 15.3,
-"bytes": 77036
+"sec": 15.2,
+"bytes": 76556
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 130.0,
-"bytes": 650756
+"sec": 124.7,
+"bytes": 624116
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 36.6,
-"bytes": 183596
+"sec": 34.7,
+"bytes": 174116
 },
 {
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 29.5,
-"bytes": 148076
+"sec": 26.9,
+"bytes": 135116
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 25.0,
-"bytes": 125636
+"sec": 23.8,
+"bytes": 119636
 }
 ],
-"sec": 595.9,
-"bytes": 2986624
+"sec": 570.0,
+"bytes": 2857024
 },
 "43": {
 "name": "Tétanos",
