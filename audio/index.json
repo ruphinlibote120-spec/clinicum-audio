@@ -3886,5 +3886,113 @@
 ],
 "sec": 825.6,
 "bytes": 4136464
+},
+"40": {
+"name": "Hyperthyroïdie",
+"hash": "928302fb0dbf",
+"h2": "82882000",
+"v": "henri1",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 35.3,
+"bytes": 177236
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 110.1,
+"bytes": 550916
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 16.4,
+"bytes": 82436
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 33.1,
+"bytes": 166076
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 23.5,
+"bytes": 117956
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 28.1,
+"bytes": 140876
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 18.4,
+"bytes": 92276
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 67.7,
+"bytes": 338996
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 34.3,
+"bytes": 172076
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 15.9,
+"bytes": 79916
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 112.3,
+"bytes": 561956
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 29.2,
+"bytes": 146516
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 16.3,
+"bytes": 82076
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 23.5,
+"bytes": 118196
+}
+],
+"sec": 564.1,
+"bytes": 2827504
 }
 }
