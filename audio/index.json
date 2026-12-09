@@ -5295,109 +5295,109 @@
 "name": "Thrombose veineuse profonde et embolie pulmonaire",
 "hash": "3f120147bd9d",
 "h2": "9f898013",
-"v": "henri1",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 40.3,
-"bytes": 201956
+"sec": 37.5,
+"bytes": 188156
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 124.0,
-"bytes": 620516
+"sec": 114.9,
+"bytes": 575156
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 18.2,
-"bytes": 91436
+"sec": 17.4,
+"bytes": 87596
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 35.6,
-"bytes": 178556
+"sec": 33.6,
+"bytes": 168716
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 22.0,
-"bytes": 110636
+"sec": 20.2,
+"bytes": 101516
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 20.5,
-"bytes": 103076
+"sec": 19.9,
+"bytes": 100076
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 12.2,
-"bytes": 61676
+"sec": 12.3,
+"bytes": 62276
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 49.7,
-"bytes": 248876
+"sec": 48.8,
+"bytes": 244436
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 44.0,
-"bytes": 220796
+"sec": 41.6,
+"bytes": 208316
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 17.0,
-"bytes": 85436
+"sec": 16.5,
+"bytes": 82916
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 103.2,
-"bytes": 516356
+"sec": 98.4,
+"bytes": 492356
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 30.3,
-"bytes": 152036
+"sec": 29.6,
+"bytes": 148556
 },
 {
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 20.8,
-"bytes": 104756
+"sec": 19.9,
+"bytes": 99956
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 23.0,
-"bytes": 115316
+"sec": 21.4,
+"bytes": 107276
 }
 ],
-"sec": 560.8,
-"bytes": 2811424
+"sec": 532.0,
+"bytes": 2667304
 },
 "51": {
 "name": "Insuffisance hépatique aiguë",
