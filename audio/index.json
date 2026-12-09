@@ -10254,5 +10254,113 @@
 ],
 "sec": 606.8,
 "bytes": 3041824
+},
+"96": {
+"name": "Myélome multiple",
+"hash": "e43e7c7ce2d8",
+"h2": "2332b2ab",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 35.4,
+"bytes": 177476
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 109.6,
+"bytes": 548396
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 20.0,
+"bytes": 100796
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 35.3,
+"bytes": 176876
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 25.9,
+"bytes": 130196
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 22.2,
+"bytes": 111596
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 12.6,
+"bytes": 63356
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 48.8,
+"bytes": 244676
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 41.5,
+"bytes": 208076
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 16.5,
+"bytes": 82796
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 108.0,
+"bytes": 540596
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 34.8,
+"bytes": 174716
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 20.6,
+"bytes": 103556
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 24.1,
+"bytes": 120956
+}
+],
+"sec": 555.3,
+"bytes": 2784064
 }
 }
