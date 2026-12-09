@@ -1,9 +1,9 @@
 {
- "versionCode": 544,
- "versionName": "1.544",
+ "versionCode": 545,
+ "versionName": "1.545",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17171443,
- "sha256": "9df8e982e0100c43e2c5fb14e53c1f492d19c13c150a80fdee869cea0ac8cc44",
- "notes": "Nouveau bouton sur la barre de lecture audio : lecture continue de toutes les fiches, sans arrêt.",
+ "size": 17171636,
+ "sha256": "27b06214b6e5a4512922f96048997d9ee115fe9948c7b5412372453e45c30b49",
+ "notes": "Correction : les audios et les pastilles « audio » réapparaissent dans les sujets médicaux (affichage cassé corrigé).",
  "date": "2026-12-09"
 }
