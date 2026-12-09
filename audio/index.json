@@ -645,7 +645,7 @@
 },
 "7": {
 "name": "Diabète de type 2 et ses complications",
-"hash": "f8d107e1d247",
+"hash": "c8d645ade316",
 "h2": "0dc9b6d3",
 "v": "ariane3",
 "chapters": [
@@ -689,14 +689,14 @@
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
 "sec": 24.6,
-"bytes": 123476
+"bytes": 123356
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 18.3,
-"bytes": 91916
+"sec": 18.2,
+"bytes": 91556
 },
 {
 "key": "cli",
@@ -748,8 +748,8 @@
 "bytes": 141716
 }
 ],
-"sec": 690.8,
-"bytes": 3461824
+"sec": 690.7,
+"bytes": 3461344
 },
 "8": {
 "name": "Acidocétose diabétique",
