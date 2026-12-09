@@ -2805,7 +2805,7 @@
 },
 "27": {
 "name": "Malnutrition aiguë sévère de l’enfant",
-"hash": "dde169608bdb",
+"hash": "ca37154842b2",
 "h2": "6b53f2ac",
 "v": "ariane3",
 "chapters": [
@@ -2820,8 +2820,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 97.4,
-"bytes": 487436
+"sec": 97.2,
+"bytes": 486596
 },
 {
 "key": "def",
@@ -2883,8 +2883,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 173.8,
-"bytes": 869516
+"sec": 173.5,
+"bytes": 867836
 },
 {
 "key": "sui",
@@ -2908,8 +2908,8 @@
 "bytes": 164396
 }
 ],
-"sec": 690.6,
-"bytes": 3460264
+"sec": 690.1,
+"bytes": 3457744
 },
 "28": {
 "name": "Bronchopneumopathie chronique obstructive (BPCO)",
