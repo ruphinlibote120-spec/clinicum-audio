@@ -1,9 +1,9 @@
 {
- "versionCode": 536,
- "versionName": "1.536",
+ "versionCode": 537,
+ "versionName": "1.537",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 19234966,
- "sha256": "bfd8043d3da68a3ab4eee9739771c4b2d3c73d1151cbefa36d532456c9e0c010",
- "notes": "11 figures de plus : gestes et classifications de chirurgie.",
+ "size": 19251750,
+ "sha256": "a3df4937236fd5448776403980f4ffcd2f5014dc22bc052249b0ad8d64480eaf",
+ "notes": "Formes pharmaceutiques pour tous les médicaments ; sujets de chirurgie complétés.",
  "date": "2026-12-09"
 }
