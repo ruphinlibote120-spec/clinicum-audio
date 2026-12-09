@@ -4863,109 +4863,109 @@
 "name": "Pancréatite aiguë",
 "hash": "2b5e8956a8bb",
 "h2": "ddc6cfe0",
-"v": "henri1",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 35.1,
-"bytes": 175916
+"sec": 34.3,
+"bytes": 171956
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 101.1,
-"bytes": 506036
+"sec": 94.2,
+"bytes": 471236
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 17.7,
-"bytes": 89276
+"sec": 17.3,
+"bytes": 87116
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 35.3,
-"bytes": 176756
+"sec": 34.7,
+"bytes": 173876
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 27.8,
-"bytes": 139556
+"sec": 26.0,
+"bytes": 130676
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 22.5,
-"bytes": 112796
+"sec": 21.0,
+"bytes": 105716
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
 "sec": 14.7,
-"bytes": 73916
+"bytes": 74036
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 60.5,
-"bytes": 302996
+"sec": 59.5,
+"bytes": 298076
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 51.0,
-"bytes": 255356
+"sec": 48.3,
+"bytes": 242156
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 15.0,
-"bytes": 75716
+"sec": 15.5,
+"bytes": 77876
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 106.2,
-"bytes": 531356
+"sec": 101.4,
+"bytes": 507716
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 43.2,
-"bytes": 216476
+"sec": 39.7,
+"bytes": 198956
 },
 {
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 18.3,
-"bytes": 91916
+"sec": 18.1,
+"bytes": 91076
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 24.2,
-"bytes": 121796
+"sec": 23.4,
+"bytes": 117596
 }
 ],
-"sec": 572.6,
-"bytes": 2869864
+"sec": 548.1,
+"bytes": 2748064
 },
 "47": {
 "name": "Ulcère gastroduodénal et Helicobacter pylori",
