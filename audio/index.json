@@ -10362,5 +10362,113 @@
 ],
 "sec": 555.3,
 "bytes": 2784064
+},
+"97": {
+"name": "Cancer primitif du foie (carcinome hépatocellulaire)",
+"hash": "420745982337",
+"h2": "8ff5d22a",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 37.8,
+"bytes": 189476
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 98.2,
+"bytes": 491396
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 19.5,
+"bytes": 97916
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 39.1,
+"bytes": 195956
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 20.3,
+"bytes": 101996
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 21.9,
+"bytes": 109796
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 17.1,
+"bytes": 85916
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 48.4,
+"bytes": 242276
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 34.4,
+"bytes": 172796
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 13.5,
+"bytes": 68036
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 88.6,
+"bytes": 443516
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 28.6,
+"bytes": 143756
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 21.7,
+"bytes": 108956
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 21.5,
+"bytes": 107876
+}
+],
+"sec": 510.6,
+"bytes": 2559664
 }
 }
