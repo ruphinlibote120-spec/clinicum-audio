@@ -3347,21 +3347,21 @@
 "name": "Intoxication aux organophosphorés",
 "hash": "153ee29805bc",
 "h2": "5c868461",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 32.6,
-"bytes": 163436
+"sec": 32.5,
+"bytes": 162956
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 98.8,
-"bytes": 494396
+"sec": 98.3,
+"bytes": 492236
 },
 {
 "key": "def",
@@ -3402,8 +3402,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 59.9,
-"bytes": 300116
+"sec": 60.7,
+"bytes": 303956
 },
 {
 "key": "dia",
@@ -3448,8 +3448,8 @@
 "bytes": 101036
 }
 ],
-"sec": 451.9,
-"bytes": 2266024
+"sec": 452.1,
+"bytes": 2267224
 },
 "33": {
 "name": "Infection urinaire et pyélonéphrite",
