@@ -6695,7 +6695,7 @@
 "name": "Drépanocytose de l’enfant",
 "hash": "e6556c7e3614",
 "h2": "313b6b0c",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -6708,8 +6708,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 138.3,
-"bytes": 691916
+"sec": 139.0,
+"bytes": 695276
 },
 {
 "key": "def",
@@ -6729,8 +6729,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 14.9,
-"bytes": 75236
+"sec": 17.4,
+"bytes": 87716
 },
 {
 "key": "phy",
@@ -6771,8 +6771,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 117.2,
-"bytes": 586436
+"sec": 119.3,
+"bytes": 597116
 },
 {
 "key": "sui",
@@ -6793,11 +6793,11 @@
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
 "sec": 28.5,
-"bytes": 143156
+"bytes": 143036
 }
 ],
-"sec": 572.4,
-"bytes": 2869864
+"sec": 577.7,
+"bytes": 2896264
 },
 "64": {
 "name": "Infection à VIH de l’enfant",
