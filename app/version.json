@@ -1,9 +1,9 @@
 {
- "versionCode": 565,
- "versionName": "1.565",
+ "versionCode": 566,
+ "versionName": "1.566",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17387085,
- "sha256": "1223d92ec1054cd6565e5ac151cee54489edf164bc7c5da80761dd59bdcc6173",
- "notes": "ECG : chapitre « Bases de l’électrocardiogramme » complet (conduction, ondes, 12 dérivations, pose des électrodes, ECG normal, artefacts).",
+ "size": 17391738,
+ "sha256": "2f714f58247b493196ebf093fff3a50e8a757bb872c42528fc27af6a74647d69",
+ "notes": "ECG : nouveau chapitre « Troubles du rythme » (11 tracés dessinés : fibrillation atriale, flutter, TSV, WPW, TV, torsades, FV).",
  "date": "2026-12-10"
 }
