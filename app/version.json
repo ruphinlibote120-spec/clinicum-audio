@@ -1,9 +1,9 @@
 {
- "versionCode": 558,
- "versionName": "1.558",
+ "versionCode": 559,
+ "versionName": "1.559",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17290265,
- "sha256": "dc85c9e17a36f120e7bef3b7aa9cd71cb356cf0d0b5314144ab6a35de4dc4ce3",
- "notes": "Attelle de Braun : deux photographies ajoutées aux fiches du fémur et du bassin.",
+ "size": 17290838,
+ "sha256": "aa07f5c8d9be8d874be3f411f34d9cf76c804f37bd3e1a5461931a6e36412c81",
+ "notes": "Dictionnaire nettoyé (7 doublons fusionnés, 31 définitions développées) et faute corrigée : traction de Bryant.",
  "date": "2026-12-10"
 }
