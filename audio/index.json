@@ -3671,49 +3671,49 @@
 "name": "Schistosomiase (bilharziose)",
 "hash": "1c526a96fcc1",
 "h2": "278597d0",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 32.2,
-"bytes": 161756
+"sec": 33.6,
+"bytes": 168476
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 92.4,
-"bytes": 462596
+"sec": 93.4,
+"bytes": 467396
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 31.0,
-"bytes": 155636
+"sec": 33.5,
+"bytes": 168116
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 54.2,
-"bytes": 271676
+"sec": 55.5,
+"bytes": 278036
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 34.4,
-"bytes": 172556
+"sec": 35.3,
+"bytes": 177236
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 62.3,
-"bytes": 311996
+"sec": 63.9,
+"bytes": 320036
 },
 {
 "key": "ana",
@@ -3726,15 +3726,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 93.1,
-"bytes": 466076
+"sec": 95.5,
+"bytes": 477956
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 75.5,
-"bytes": 378116
+"sec": 76.4,
+"bytes": 382436
 },
 {
 "key": "exp",
@@ -3747,15 +3747,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 136.6,
-"bytes": 683636
+"sec": 139.9,
+"bytes": 700196
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 42.0,
-"bytes": 210596
+"sec": 41.9,
+"bytes": 210116
 },
 {
 "key": "pre",
@@ -3772,8 +3772,8 @@
 "bytes": 145676
 }
 ],
-"sec": 783.5,
-"bytes": 3926344
+"sec": 798.7,
+"bytes": 4001704
 },
 "41": {
 "name": "Lèpre",
