@@ -11550,5 +11550,113 @@
 ],
 "sec": 504.7,
 "bytes": 2531824
+},
+"108": {
+"name": "Intoxications par les plantes et champignons",
+"hash": "3f95bb518b2c",
+"h2": "77b8040c",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 36.4,
+"bytes": 182636
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 93.8,
+"bytes": 469556
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 17.0,
+"bytes": 85436
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 32.9,
+"bytes": 164876
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 22.3,
+"bytes": 111836
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 21.0,
+"bytes": 105596
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 11.0,
+"bytes": 55436
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 59.0,
+"bytes": 295436
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 30.9,
+"bytes": 155276
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 10.8,
+"bytes": 54356
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 75.1,
+"bytes": 375836
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 24.8,
+"bytes": 124796
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 20.7,
+"bytes": 104156
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 20.9,
+"bytes": 105236
+}
+],
+"sec": 476.6,
+"bytes": 2390464
 }
 }
