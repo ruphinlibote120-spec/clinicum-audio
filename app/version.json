@@ -1,9 +1,9 @@
 {
- "versionCode": 550,
- "versionName": "1.550",
+ "versionCode": 551,
+ "versionName": "1.551",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 25325250,
- "sha256": "52deb23db8528d8766675e881a084a823c595d32bb8f440054f5a62814ddcc0d",
- "notes": "Fiche Gynécologie-obstétrique : partogramme complet au choix (Labour Care Guide OMS 2020 ou partogramme classique) avec tracé, interprétation et PDF ; suivi quotidien des suites de couches jusqu’à 6 semaines ; pelvimétrie interne, externe et radiopelvimétrie avec valeurs et interprétation ; doublons supprimés ; terme « période de Luciani-Wenckebach » au dictionnaire.",
+ "size": 17214970,
+ "sha256": "345a974aa70c2586f6aacfbb14a461e185f33539b522d3ed630d213a8c05c398",
+ "notes": "Sept nouvelles animations de fractures (transversale, oblique, spiroïde, comminutive, en bois vert, tassement vertébral, arrachement) avec son ; Rufus : correction des réponses vides (bilan et traitement).",
  "date": "2026-12-10"
 }
