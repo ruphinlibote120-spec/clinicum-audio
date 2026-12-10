@@ -1,9 +1,9 @@
 {
- "versionCode": 560,
- "versionName": "1.560",
+ "versionCode": 561,
+ "versionName": "1.561",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17294679,
- "sha256": "20832e28fcee3d614e12e271783de0a04d49ee01e728543570bcb3ed5f0e092a",
- "notes": "Dictionnaire : « À retenir » et équivalents anglais ajoutés pour les termes de chirurgie.",
+ "size": 17295236,
+ "sha256": "282c8c91433edb901c685b6a68fa5176e14e6eb241f06a65409453110850677c",
+ "notes": "Dictionnaire : classifications des fractures ouvertes, incisions de Jalaguier et Pfannenstiel, mésorchium, signe de Rovsing.",
  "date": "2026-12-10"
 }
