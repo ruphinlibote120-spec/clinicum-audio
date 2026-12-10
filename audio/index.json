@@ -3,7 +3,7 @@
 "name": "Paludisme grave",
 "hash": "9811155bfd4a",
 "h2": "8f60e416",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -16,36 +16,36 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 93.6,
-"bytes": 468476
+"sec": 93.4,
+"bytes": 467636
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 54.6,
-"bytes": 273476
+"sec": 52.5,
+"bytes": 263276
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
 "sec": 47.0,
-"bytes": 235436
+"bytes": 235316
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 41.4,
-"bytes": 207356
+"sec": 40.9,
+"bytes": 205196
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
 "sec": 60.0,
-"bytes": 300236
+"bytes": 300356
 },
 {
 "key": "ana",
@@ -58,8 +58,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 133.2,
-"bytes": 666596
+"sec": 133.1,
+"bytes": 666236
 },
 {
 "key": "dia",
@@ -79,8 +79,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 238.9,
-"bytes": 1195196
+"sec": 237.1,
+"bytes": 1185836
 },
 {
 "key": "sui",
@@ -94,24 +94,24 @@
 "title": "Prévention",
 "file": "12-pre.mp3",
 "sec": 46.4,
-"bytes": 232676
+"bytes": 232316
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 23.8,
-"bytes": 119636
+"sec": 23.6,
+"bytes": 118316
 }
 ],
-"sec": 984.6,
-"bytes": 4929424
+"sec": 979.7,
+"bytes": 4904824
 },
 "1": {
 "name": "Paludisme simple",
 "hash": "f0809bc2685c",
 "h2": "d6fb2925",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -125,49 +125,49 @@
 "title": "Points clés",
 "file": "01-pts.mp3",
 "sec": 84.0,
-"bytes": 420716
+"bytes": 420356
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 51.5,
-"bytes": 258116
+"sec": 50.8,
+"bytes": 254276
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "03-ana.mp3",
-"sec": 38.6,
-"bytes": 193676
+"sec": 39.2,
+"bytes": 196316
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "04-cli.mp3",
-"sec": 136.4,
-"bytes": 682436
+"sec": 137.5,
+"bytes": 687956
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "05-dia.mp3",
-"sec": 109.5,
-"bytes": 548036
+"sec": 109.2,
+"bytes": 546356
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "06-exp.mp3",
-"sec": 69.9,
-"bytes": 349796
+"sec": 69.6,
+"bytes": 348476
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "07-tt.mp3",
-"sec": 255.2,
-"bytes": 1276436
+"sec": 253.0,
+"bytes": 1265396
 },
 {
 "key": "sui",
@@ -184,35 +184,35 @@
 "bytes": 165476
 }
 ],
-"sec": 866.5,
-"bytes": 4337840
+"sec": 864.7,
+"bytes": 4327760
 },
 "2": {
 "name": "Drépanocytose",
 "hash": "19b65a1fb48f",
 "h2": "d5001a70",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 31.6,
-"bytes": 158756
+"sec": 32.2,
+"bytes": 161636
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 105.5,
-"bytes": 527756
+"sec": 105.2,
+"bytes": 526436
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 22.7,
-"bytes": 113996
+"sec": 22.0,
+"bytes": 110636
 },
 {
 "key": "ana",
@@ -225,8 +225,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "04-cli.mp3",
-"sec": 83.4,
-"bytes": 417596
+"sec": 83.5,
+"bytes": 418076
 },
 {
 "key": "dia",
@@ -239,22 +239,22 @@
 "key": "exp",
 "title": "Explorations",
 "file": "06-exp.mp3",
-"sec": 26.3,
-"bytes": 131876
+"sec": 26.2,
+"bytes": 131396
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "07-tt.mp3",
-"sec": 172.6,
-"bytes": 863756
+"sec": 173.3,
+"bytes": 867116
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "08-sui.mp3",
-"sec": 42.4,
-"bytes": 212516
+"sec": 41.4,
+"bytes": 207356
 },
 {
 "key": "ref",
@@ -264,14 +264,14 @@
 "bytes": 138836
 }
 ],
-"sec": 581.0,
-"bytes": 2909720
+"sec": 580.3,
+"bytes": 2906120
 },
 "3": {
 "name": "Infection par le VIH et infections opportunistes",
 "hash": "a8325c62dba4",
 "h2": "aabd1d40",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -284,50 +284,50 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 98.3,
-"bytes": 491996
+"sec": 96.9,
+"bytes": 485156
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 29.4,
-"bytes": 147596
+"sec": 29.1,
+"bytes": 145916
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "03-ana.mp3",
 "sec": 22.3,
-"bytes": 111836
+"bytes": 112196
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "04-cli.mp3",
-"sec": 109.2,
-"bytes": 546356
+"sec": 108.1,
+"bytes": 540836
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "05-dia.mp3",
-"sec": 79.5,
-"bytes": 398276
+"sec": 77.8,
+"bytes": 389276
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "06-exp.mp3",
-"sec": 33.3,
-"bytes": 167036
+"sec": 32.3,
+"bytes": 161876
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "07-tt.mp3",
-"sec": 190.6,
-"bytes": 953636
+"sec": 184.4,
+"bytes": 922556
 },
 {
 "key": "sui",
@@ -340,32 +340,32 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "09-ref.mp3",
-"sec": 27.6,
-"bytes": 138476
+"sec": 27.8,
+"bytes": 139676
 }
 ],
-"sec": 666.6,
-"bytes": 3338360
+"sec": 655.1,
+"bytes": 3280640
 },
 "4": {
 "name": "Tuberculose",
 "hash": "7815c97d0d76",
 "h2": "1a2c398f",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 43.6,
-"bytes": 218396
+"sec": 35.8,
+"bytes": 179636
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 98.5,
-"bytes": 492956
+"sec": 95.8,
+"bytes": 479396
 },
 {
 "key": "def",
@@ -385,8 +385,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "04-cli.mp3",
-"sec": 80.1,
-"bytes": 401036
+"sec": 80.4,
+"bytes": 402356
 },
 {
 "key": "dia",
@@ -406,8 +406,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "07-tt.mp3",
-"sec": 186.3,
-"bytes": 932036
+"sec": 166.7,
+"bytes": 833876
 },
 {
 "key": "sui",
@@ -424,49 +424,49 @@
 "bytes": 139316
 }
 ],
-"sec": 614.5,
-"bytes": 3077360
+"sec": 584.7,
+"bytes": 2928200
 },
 "5": {
 "name": "Hypertension artérielle",
 "hash": "ab0ef751f0da",
 "h2": "f67a3c87",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 40.1,
-"bytes": 200996
+"sec": 38.7,
+"bytes": 194156
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 123.9,
-"bytes": 620036
+"sec": 123.7,
+"bytes": 619076
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 28.9,
-"bytes": 144956
+"sec": 29.1,
+"bytes": 146276
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 46.3,
-"bytes": 231836
+"sec": 46.4,
+"bytes": 232676
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 34.7,
-"bytes": 174236
+"sec": 34.3,
+"bytes": 172076
 },
 {
 "key": "phy",
@@ -480,7 +480,7 @@
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
 "sec": 15.5,
-"bytes": 78116
+"bytes": 78236
 },
 {
 "key": "cli",
@@ -500,15 +500,15 @@
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 20.7,
-"bytes": 103796
+"sec": 20.9,
+"bytes": 105116
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 165.5,
-"bytes": 827996
+"sec": 162.6,
+"bytes": 813476
 },
 {
 "key": "sui",
@@ -532,28 +532,28 @@
 "bytes": 147476
 }
 ],
-"sec": 717.4,
-"bytes": 3593584
+"sec": 713.0,
+"bytes": 3572704
 },
 "6": {
 "name": "Insuffisance cardiaque",
 "hash": "972767c3f769",
 "h2": "7cfdc591",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 41.4,
-"bytes": 207716
+"sec": 37.6,
+"bytes": 188636
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 145.9,
-"bytes": 730316
+"sec": 142.1,
+"bytes": 710996
 },
 {
 "key": "def",
@@ -566,8 +566,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 57.2,
-"bytes": 286316
+"sec": 57.3,
+"bytes": 287156
 },
 {
 "key": "cau",
@@ -587,8 +587,8 @@
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 14.4,
-"bytes": 72356
+"sec": 14.3,
+"bytes": 71996
 },
 {
 "key": "cli",
@@ -615,8 +615,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 175.6,
-"bytes": 878396
+"sec": 174.6,
+"bytes": 873596
 },
 {
 "key": "sui",
@@ -640,28 +640,28 @@
 "bytes": 150236
 }
 ],
-"sec": 745.0,
-"bytes": 3732904
+"sec": 736.4,
+"bytes": 3690184
 },
 "7": {
 "name": "Diabète de type 2 et ses complications",
 "hash": "c8d645ade316",
 "h2": "0dc9b6d3",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 40.8,
-"bytes": 204356
+"sec": 39.9,
+"bytes": 200156
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 128.6,
-"bytes": 643316
+"sec": 122.4,
+"bytes": 612596
 },
 {
 "key": "def",
@@ -674,22 +674,22 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 52.2,
-"bytes": 261476
+"sec": 52.5,
+"bytes": 262796
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 22.7,
-"bytes": 114236
+"sec": 22.6,
+"bytes": 113756
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 24.5,
-"bytes": 122996
+"sec": 24.6,
+"bytes": 123356
 },
 {
 "key": "ana",
@@ -702,36 +702,36 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 73.3,
-"bytes": 367076
+"sec": 73.1,
+"bytes": 366236
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 43.9,
-"bytes": 219956
+"sec": 44.0,
+"bytes": 220316
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 20.6,
-"bytes": 103796
+"sec": 20.5,
+"bytes": 102956
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 165.8,
-"bytes": 829436
+"sec": 160.4,
+"bytes": 802556
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 35.4,
-"bytes": 177596
+"sec": 35.2,
+"bytes": 176636
 },
 {
 "key": "pre",
@@ -748,14 +748,14 @@
 "bytes": 141716
 }
 ],
-"sec": 703.3,
-"bytes": 3524224
+"sec": 690.7,
+"bytes": 3461344
 },
 "8": {
 "name": "Acidocétose diabétique",
 "hash": "b0a1fc44c9bc",
 "h2": "9e01e1c2",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -768,22 +768,22 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 97.2,
-"bytes": 486716
+"sec": 96.6,
+"bytes": 483356
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
 "sec": 18.4,
-"bytes": 92516
+"bytes": 92636
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 35.9,
-"bytes": 180116
+"sec": 35.8,
+"bytes": 179636
 },
 {
 "key": "cau",
@@ -810,15 +810,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 54.5,
-"bytes": 272876
+"sec": 54.2,
+"bytes": 271556
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 36.0,
-"bytes": 180476
+"sec": 35.9,
+"bytes": 179996
 },
 {
 "key": "exp",
@@ -831,15 +831,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 123.6,
-"bytes": 618716
+"sec": 122.0,
+"bytes": 610676
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 38.8,
-"bytes": 194756
+"sec": 38.9,
+"bytes": 195236
 },
 {
 "key": "pre",
@@ -856,28 +856,28 @@
 "bytes": 112436
 }
 ],
-"sec": 560.9,
-"bytes": 2812744
+"sec": 558.3,
+"bytes": 2799664
 },
 "9": {
 "name": "Insuffisance rénale aiguë",
 "hash": "e8defc8411e1",
 "h2": "31279347",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 38.5,
-"bytes": 193316
+"sec": 38.6,
+"bytes": 193676
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
 "sec": 100.2,
-"bytes": 501716
+"bytes": 501836
 },
 {
 "key": "def",
@@ -918,15 +918,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 51.1,
-"bytes": 255956
+"sec": 50.8,
+"bytes": 254276
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 46.9,
-"bytes": 235076
+"sec": 46.7,
+"bytes": 233756
 },
 {
 "key": "exp",
@@ -939,8 +939,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 91.9,
-"bytes": 460196
+"sec": 91.1,
+"bytes": 455996
 },
 {
 "key": "sui",
@@ -964,28 +964,28 @@
 "bytes": 149756
 }
 ],
-"sec": 571.4,
-"bytes": 2865064
+"sec": 570.2,
+"bytes": 2858344
 },
 "10": {
 "name": "Maladie rénale chronique",
 "hash": "79a2e96cfa5b",
 "h2": "56eb9a90",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 43.2,
-"bytes": 216356
+"sec": 40.0,
+"bytes": 200516
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 118.4,
-"bytes": 592556
+"sec": 115.8,
+"bytes": 579356
 },
 {
 "key": "def",
@@ -1006,14 +1006,14 @@
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
 "sec": 24.3,
-"bytes": 121796
+"bytes": 121916
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 31.3,
-"bytes": 156836
+"sec": 29.7,
+"bytes": 149156
 },
 {
 "key": "ana",
@@ -1047,8 +1047,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 122.9,
-"bytes": 614756
+"sec": 121.5,
+"bytes": 608036
 },
 {
 "key": "sui",
@@ -1072,35 +1072,35 @@
 "bytes": 132956
 }
 ],
-"sec": 611.6,
-"bytes": 3065104
+"sec": 602.8,
+"bytes": 3021784
 },
 "11": {
 "name": "Syndrome néphrotique",
 "hash": "2b03dc56cb41",
 "h2": "fe259428",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 33.2,
-"bytes": 166436
+"sec": 32.9,
+"bytes": 165116
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 103.0,
-"bytes": 515396
+"sec": 101.4,
+"bytes": 507596
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 20.7,
-"bytes": 103916
+"sec": 20.6,
+"bytes": 103556
 },
 {
 "key": "epi",
@@ -1141,29 +1141,29 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 39.6,
-"bytes": 198356
+"sec": 39.7,
+"bytes": 198836
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
 "sec": 18.5,
-"bytes": 92756
+"bytes": 92876
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 108.2,
-"bytes": 541796
+"sec": 105.6,
+"bytes": 528476
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 35.8,
-"bytes": 179516
+"sec": 35.6,
+"bytes": 178556
 },
 {
 "key": "pre",
@@ -1180,14 +1180,14 @@
 "bytes": 134996
 }
 ],
-"sec": 568.5,
-"bytes": 2849944
+"sec": 563.8,
+"bytes": 2826784
 },
 "12": {
 "name": "Cirrhose et ses complications",
 "hash": "e829fc7f62e6",
 "h2": "0085f931",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -1200,8 +1200,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 109.5,
-"bytes": 547796
+"sec": 108.8,
+"bytes": 544796
 },
 {
 "key": "def",
@@ -1228,8 +1228,8 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 31.8,
-"bytes": 159356
+"sec": 30.7,
+"bytes": 154196
 },
 {
 "key": "ana",
@@ -1250,7 +1250,7 @@
 "title": "Diagnostic",
 "file": "08-dia.mp3",
 "sec": 49.0,
-"bytes": 245396
+"bytes": 245756
 },
 {
 "key": "exp",
@@ -1270,8 +1270,8 @@
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 36.1,
-"bytes": 181196
+"sec": 36.4,
+"bytes": 182396
 },
 {
 "key": "pre",
@@ -1288,14 +1288,14 @@
 "bytes": 116516
 }
 ],
-"sec": 584.1,
-"bytes": 2927824
+"sec": 582.6,
+"bytes": 2921224
 },
 "13": {
 "name": "Hépatites virales",
 "hash": "a203b23ca36d",
 "h2": "5c108573",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -1308,8 +1308,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 85.7,
-"bytes": 428876
+"sec": 85.3,
+"bytes": 426836
 },
 {
 "key": "def",
@@ -1322,8 +1322,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 49.9,
-"bytes": 249836
+"sec": 50.0,
+"bytes": 250676
 },
 {
 "key": "cau",
@@ -1337,14 +1337,14 @@
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
 "sec": 40.1,
-"bytes": 201236
+"bytes": 200876
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
 "sec": 21.4,
-"bytes": 107396
+"bytes": 107276
 },
 {
 "key": "cli",
@@ -1386,45 +1386,45 @@
 "title": "Prévention",
 "file": "12-pre.mp3",
 "sec": 41.1,
-"bytes": 205916
+"bytes": 206276
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
 "sec": 29.8,
-"bytes": 149396
+"bytes": 149276
 }
 ],
-"sec": 754.9,
-"bytes": 3781744
+"sec": 754.6,
+"bytes": 3780304
 },
 "14": {
 "name": "Anémies",
 "hash": "6d0bfb4f62b7",
 "h2": "cebbcad7",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 36.4,
-"bytes": 182636
+"sec": 36.6,
+"bytes": 183476
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 120.0,
-"bytes": 600716
+"sec": 119.7,
+"bytes": 599036
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 15.7,
-"bytes": 79196
+"sec": 15.9,
+"bytes": 80036
 },
 {
 "key": "epi",
@@ -1479,8 +1479,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 115.6,
-"bytes": 578636
+"sec": 116.0,
+"bytes": 580796
 },
 {
 "key": "sui",
@@ -1504,28 +1504,28 @@
 "bytes": 118436
 }
 ],
-"sec": 592.5,
-"bytes": 2970424
+"sec": 593.0,
+"bytes": 2972584
 },
 "15": {
 "name": "Fièvre typhoïde",
 "hash": "b895f4d9e8bd",
 "h2": "4452fe57",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 35.7,
-"bytes": 179156
+"sec": 35.6,
+"bytes": 178796
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 82.4,
-"bytes": 412436
+"sec": 82.6,
+"bytes": 413756
 },
 {
 "key": "def",
@@ -1538,8 +1538,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 54.9,
-"bytes": 274916
+"sec": 54.8,
+"bytes": 274436
 },
 {
 "key": "cau",
@@ -1587,8 +1587,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 154.4,
-"bytes": 772676
+"sec": 155.1,
+"bytes": 776036
 },
 {
 "key": "sui",
@@ -1612,14 +1612,14 @@
 "bytes": 129356
 }
 ],
-"sec": 785.9,
-"bytes": 3936184
+"sec": 786.6,
+"bytes": 3940024
 },
 "16": {
 "name": "Méningites",
 "hash": "74cacf6374f1",
 "h2": "09731078",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -1632,29 +1632,29 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 108.8,
-"bytes": 544796
+"sec": 107.3,
+"bytes": 537116
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 37.3,
-"bytes": 187196
+"sec": 37.1,
+"bytes": 185876
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 61.3,
-"bytes": 306956
+"sec": 60.2,
+"bytes": 301436
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 62.8,
-"bytes": 314756
+"sec": 62.5,
+"bytes": 313076
 },
 {
 "key": "phy",
@@ -1681,8 +1681,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 79.5,
-"bytes": 398156
+"sec": 79.1,
+"bytes": 395996
 },
 {
 "key": "exp",
@@ -1695,8 +1695,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 196.4,
-"bytes": 982676
+"sec": 195.0,
+"bytes": 975476
 },
 {
 "key": "sui",
@@ -1709,8 +1709,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 56.5,
-"bytes": 282836
+"sec": 56.6,
+"bytes": 283676
 },
 {
 "key": "ref",
@@ -1720,21 +1720,21 @@
 "bytes": 122996
 }
 ],
-"sec": 921.7,
-"bytes": 4616344
+"sec": 916.9,
+"bytes": 4591624
 },
 "17": {
 "name": "Accident vasculaire cérébral",
 "hash": "6e6a2d1635d0",
 "h2": "bdfacb58",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 41.8,
-"bytes": 209516
+"sec": 41.7,
+"bytes": 209036
 },
 {
 "key": "pts",
@@ -1782,15 +1782,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 76.3,
-"bytes": 382076
+"sec": 76.2,
+"bytes": 381716
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 48.2,
-"bytes": 241796
+"sec": 48.3,
+"bytes": 242156
 },
 {
 "key": "exp",
@@ -1803,8 +1803,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 192.3,
-"bytes": 961916
+"sec": 191.3,
+"bytes": 957236
 },
 {
 "key": "sui",
@@ -1828,14 +1828,14 @@
 "bytes": 123476
 }
 ],
-"sec": 775.7,
-"bytes": 3886624
+"sec": 774.6,
+"bytes": 3881464
 },
 "18": {
 "name": "Pneumonie communautaire",
 "hash": "ed8e114ed51c",
 "h2": "67bc9f9d",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -1848,8 +1848,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 105.1,
-"bytes": 525956
+"sec": 104.2,
+"bytes": 521396
 },
 {
 "key": "def",
@@ -1883,8 +1883,8 @@
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 15.4,
-"bytes": 77636
+"sec": 15.3,
+"bytes": 77276
 },
 {
 "key": "cli",
@@ -1911,15 +1911,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 132.2,
-"bytes": 661436
+"sec": 131.6,
+"bytes": 658436
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 38.5,
-"bytes": 192956
+"sec": 38.2,
+"bytes": 191636
 },
 {
 "key": "pre",
@@ -1936,14 +1936,14 @@
 "bytes": 141836
 }
 ],
-"sec": 657.2,
-"bytes": 3293704
+"sec": 655.3,
+"bytes": 3284464
 },
 "19": {
 "name": "Sepsis et choc septique",
 "hash": "ca730a48822c",
 "h2": "cb4b9114",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -1956,8 +1956,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 103.5,
-"bytes": 517796
+"sec": 103.7,
+"bytes": 519116
 },
 {
 "key": "def",
@@ -1977,36 +1977,36 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 31.3,
-"bytes": 157196
+"sec": 31.2,
+"bytes": 156356
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 41.6,
-"bytes": 208436
+"sec": 39.6,
+"bytes": 198596
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 17.2,
-"bytes": 86636
+"sec": 17.1,
+"bytes": 86156
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 75.8,
-"bytes": 379436
+"sec": 76.1,
+"bytes": 381236
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
 "sec": 61.7,
-"bytes": 308756
+"bytes": 309236
 },
 {
 "key": "exp",
@@ -2019,15 +2019,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 147.8,
-"bytes": 739316
+"sec": 146.6,
+"bytes": 733316
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 42.6,
-"bytes": 213716
+"sec": 42.9,
+"bytes": 215036
 },
 {
 "key": "pre",
@@ -2044,14 +2044,14 @@
 "bytes": 102836
 }
 ],
-"sec": 706.0,
-"bytes": 3537184
+"sec": 703.4,
+"bytes": 3524944
 },
 "20": {
 "name": "Maladie à virus Ebola",
 "hash": "9a41849cb069",
 "h2": "245e2975",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -2064,8 +2064,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 95.5,
-"bytes": 477956
+"sec": 95.8,
+"bytes": 479756
 },
 {
 "key": "def",
@@ -2127,8 +2127,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 143.4,
-"bytes": 717716
+"sec": 141.1,
+"bytes": 706316
 },
 {
 "key": "sui",
@@ -2149,31 +2149,31 @@
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
 "sec": 30.4,
-"bytes": 152756
+"bytes": 152276
 }
 ],
-"sec": 818.7,
-"bytes": 4102024
+"sec": 816.7,
+"bytes": 4091944
 },
 "21": {
 "name": "Choléra",
 "hash": "8d728f7b286a",
 "h2": "34ee580d",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 31.9,
-"bytes": 159956
+"sec": 31.8,
+"bytes": 159596
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 81.0,
-"bytes": 405356
+"sec": 80.9,
+"bytes": 404996
 },
 {
 "key": "def",
@@ -2200,8 +2200,8 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 43.5,
-"bytes": 217916
+"sec": 43.6,
+"bytes": 218756
 },
 {
 "key": "ana",
@@ -2214,15 +2214,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 93.6,
-"bytes": 468356
+"sec": 93.1,
+"bytes": 466196
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 48.6,
-"bytes": 243596
+"sec": 48.8,
+"bytes": 244436
 },
 {
 "key": "exp",
@@ -2235,8 +2235,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 148.0,
-"bytes": 740276
+"sec": 146.2,
+"bytes": 731276
 },
 {
 "key": "sui",
@@ -2249,8 +2249,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 46.6,
-"bytes": 233756
+"sec": 46.4,
+"bytes": 232556
 },
 {
 "key": "ref",
@@ -2260,28 +2260,28 @@
 "bytes": 136916
 }
 ],
-"sec": 726.3,
-"bytes": 3638104
+"sec": 723.9,
+"bytes": 3626704
 },
 "22": {
 "name": "Rougeole",
 "hash": "9cf1bd15a546",
 "h2": "5cf8fa49",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 33.2,
-"bytes": 166436
+"sec": 33.3,
+"bytes": 166796
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 88.9,
-"bytes": 444956
+"sec": 88.5,
+"bytes": 443156
 },
 {
 "key": "def",
@@ -2322,8 +2322,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 77.2,
-"bytes": 386276
+"sec": 76.2,
+"bytes": 381596
 },
 {
 "key": "dia",
@@ -2343,8 +2343,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 87.0,
-"bytes": 435476
+"sec": 86.7,
+"bytes": 434276
 },
 {
 "key": "sui",
@@ -2368,28 +2368,28 @@
 "bytes": 120596
 }
 ],
-"sec": 558.6,
-"bytes": 2799904
+"sec": 557.0,
+"bytes": 2792584
 },
 "23": {
 "name": "Syndrome coronarien aigu",
 "hash": "ba78bd3dd23e",
 "h2": "686771e4",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 33.7,
-"bytes": 168956
+"sec": 33.1,
+"bytes": 165956
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 113.4,
-"bytes": 567716
+"sec": 113.0,
+"bytes": 565556
 },
 {
 "key": "def",
@@ -2451,15 +2451,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 145.7,
-"bytes": 728996
+"sec": 143.1,
+"bytes": 716276
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 38.2,
-"bytes": 191636
+"sec": 38.5,
+"bytes": 192956
 },
 {
 "key": "pre",
@@ -2476,14 +2476,14 @@
 "bytes": 107756
 }
 ],
-"sec": 637.2,
-"bytes": 3192664
+"sec": 633.9,
+"bytes": 3176104
 },
 "24": {
 "name": "Asthme",
 "hash": "9b4a0a8a1548",
 "h2": "a88f5d00",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -2496,8 +2496,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 104.7,
-"bytes": 524276
+"sec": 104.6,
+"bytes": 523316
 },
 {
 "key": "def",
@@ -2559,8 +2559,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 94.8,
-"bytes": 474356
+"sec": 95.2,
+"bytes": 476396
 },
 {
 "key": "sui",
@@ -2584,14 +2584,14 @@
 "bytes": 117836
 }
 ],
-"sec": 532.3,
-"bytes": 2668264
+"sec": 532.6,
+"bytes": 2669344
 },
 "25": {
 "name": "Épilepsie et état de mal épileptique",
 "hash": "357f32476e75",
 "h2": "5df6f45a",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -2604,8 +2604,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 116.2,
-"bytes": 581396
+"sec": 116.0,
+"bytes": 580556
 },
 {
 "key": "def",
@@ -2618,8 +2618,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 43.8,
-"bytes": 219476
+"sec": 43.3,
+"bytes": 216956
 },
 {
 "key": "cau",
@@ -2647,7 +2647,7 @@
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
 "sec": 62.5,
-"bytes": 313316
+"bytes": 312836
 },
 {
 "key": "dia",
@@ -2667,8 +2667,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 137.6,
-"bytes": 688556
+"sec": 135.0,
+"bytes": 675356
 },
 {
 "key": "sui",
@@ -2692,14 +2692,14 @@
 "bytes": 109436
 }
 ],
-"sec": 610.2,
-"bytes": 3058024
+"sec": 606.9,
+"bytes": 3040984
 },
 "26": {
 "name": "Pré-éclampsie et éclampsie",
 "hash": "220877ed8691",
 "h2": "79e1eb29",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -2712,8 +2712,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 126.4,
-"bytes": 632516
+"sec": 125.6,
+"bytes": 628316
 },
 {
 "key": "def",
@@ -2754,15 +2754,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 68.9,
-"bytes": 345236
+"sec": 68.3,
+"bytes": 342116
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 45.1,
-"bytes": 226076
+"sec": 45.0,
+"bytes": 225596
 },
 {
 "key": "exp",
@@ -2775,8 +2775,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 137.9,
-"bytes": 689876
+"sec": 134.0,
+"bytes": 670316
 },
 {
 "key": "sui",
@@ -2789,25 +2789,25 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 25.4,
-"bytes": 127556
+"sec": 25.2,
+"bytes": 126356
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 25.9,
-"bytes": 129956
+"sec": 26.0,
+"bytes": 130316
 }
 ],
-"sec": 663.1,
-"bytes": 3323104
+"sec": 657.6,
+"bytes": 3294904
 },
 "27": {
 "name": "Malnutrition aiguë sévère de l’enfant",
 "hash": "ca37154842b2",
 "h2": "6b53f2ac",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -2820,8 +2820,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 96.9,
-"bytes": 484796
+"sec": 97.2,
+"bytes": 486596
 },
 {
 "key": "def",
@@ -2834,15 +2834,15 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 46.2,
-"bytes": 231476
+"sec": 46.1,
+"bytes": 230996
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 32.9,
-"bytes": 164876
+"sec": 33.0,
+"bytes": 165716
 },
 {
 "key": "phy",
@@ -2883,15 +2883,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 174.9,
-"bytes": 875036
+"sec": 173.5,
+"bytes": 867836
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 41.5,
-"bytes": 207956
+"sec": 41.6,
+"bytes": 208436
 },
 {
 "key": "pre",
@@ -2904,18 +2904,18 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 32.9,
-"bytes": 164756
+"sec": 32.8,
+"bytes": 164396
 }
 ],
-"sec": 691.2,
-"bytes": 3462664
+"sec": 690.1,
+"bytes": 3457744
 },
 "28": {
 "name": "Bronchopneumopathie chronique obstructive (BPCO)",
 "hash": "73dff83a6b0a",
 "h2": "7ee79590",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -2928,22 +2928,22 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 122.3,
-"bytes": 612116
+"sec": 123.2,
+"bytes": 616436
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 24.8,
-"bytes": 124436
+"sec": 24.9,
+"bytes": 124916
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 36.0,
-"bytes": 180476
+"sec": 35.9,
+"bytes": 179996
 },
 {
 "key": "cau",
@@ -2956,15 +2956,15 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 30.3,
-"bytes": 152156
+"sec": 30.2,
+"bytes": 151796
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 13.7,
-"bytes": 68876
+"sec": 13.5,
+"bytes": 68036
 },
 {
 "key": "cli",
@@ -2991,8 +2991,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 99.0,
-"bytes": 495356
+"sec": 98.7,
+"bytes": 494036
 },
 {
 "key": "sui",
@@ -3016,14 +3016,14 @@
 "bytes": 114956
 }
 ],
-"sec": 554.0,
-"bytes": 2776864
+"sec": 554.3,
+"bytes": 2778664
 },
 "29": {
 "name": "Hémorragie du post-partum",
 "hash": "113e5a436990",
 "h2": "9dc29d4f",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -3078,15 +3078,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 65.4,
-"bytes": 327596
+"sec": 65.5,
+"bytes": 328076
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 44.6,
-"bytes": 223556
+"sec": 44.8,
+"bytes": 224396
 },
 {
 "key": "exp",
@@ -3099,8 +3099,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 143.2,
-"bytes": 716396
+"sec": 142.5,
+"bytes": 712916
 },
 {
 "key": "sui",
@@ -3124,14 +3124,14 @@
 "bytes": 115676
 }
 ],
-"sec": 643.3,
-"bytes": 3224584
+"sec": 642.9,
+"bytes": 3222424
 },
 "30": {
 "name": "Diarrhée aiguë de l’enfant",
 "hash": "b7e90e34c2df",
 "h2": "eb20f2b3",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -3144,8 +3144,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 84.3,
-"bytes": 421916
+"sec": 83.7,
+"bytes": 418916
 },
 {
 "key": "def",
@@ -3165,8 +3165,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 36.3,
-"bytes": 182036
+"sec": 35.9,
+"bytes": 179876
 },
 {
 "key": "phy",
@@ -3186,8 +3186,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 95.5,
-"bytes": 477956
+"sec": 95.2,
+"bytes": 476636
 },
 {
 "key": "dia",
@@ -3207,8 +3207,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 150.7,
-"bytes": 753956
+"sec": 150.0,
+"bytes": 750476
 },
 {
 "key": "sui",
@@ -3222,24 +3222,24 @@
 "title": "Prévention",
 "file": "12-pre.mp3",
 "sec": 30.8,
-"bytes": 154676
+"bytes": 154316
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 26.7,
-"bytes": 133916
+"sec": 26.5,
+"bytes": 133076
 }
 ],
-"sec": 651.9,
-"bytes": 3267544
+"sec": 649.7,
+"bytes": 3256384
 },
 "31": {
 "name": "Envenimation par morsure de serpent",
 "hash": "cefc7c3f7069",
 "h2": "2442faee",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -3252,8 +3252,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 110.1,
-"bytes": 550916
+"sec": 110.2,
+"bytes": 551276
 },
 {
 "key": "def",
@@ -3280,8 +3280,8 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 28.1,
-"bytes": 140996
+"sec": 26.6,
+"bytes": 133316
 },
 {
 "key": "ana",
@@ -3301,29 +3301,29 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 53.1,
-"bytes": 266276
+"sec": 49.1,
+"bytes": 246236
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 18.5,
-"bytes": 92996
+"sec": 16.9,
+"bytes": 85196
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 147.5,
-"bytes": 737876
+"sec": 142.3,
+"bytes": 711836
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 34.9,
-"bytes": 175076
+"sec": 33.4,
+"bytes": 167396
 },
 {
 "key": "pre",
@@ -3340,28 +3340,28 @@
 "bytes": 117356
 }
 ],
-"sec": 664.5,
-"bytes": 3329824
+"sec": 650.8,
+"bytes": 3260944
 },
 "32": {
 "name": "Intoxication aux organophosphorés",
 "hash": "153ee29805bc",
 "h2": "5c868461",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 32.5,
-"bytes": 162956
+"sec": 32.6,
+"bytes": 163436
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 98.3,
-"bytes": 492236
+"sec": 98.8,
+"bytes": 494396
 },
 {
 "key": "def",
@@ -3402,8 +3402,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 60.7,
-"bytes": 303956
+"sec": 59.9,
+"bytes": 300116
 },
 {
 "key": "dia",
@@ -3448,14 +3448,14 @@
 "bytes": 101036
 }
 ],
-"sec": 452.1,
-"bytes": 2267224
+"sec": 451.9,
+"bytes": 2266024
 },
 "33": {
 "name": "Infection urinaire et pyélonéphrite",
 "hash": "9a7566e7a01d",
 "h2": "f3eba0c2",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -3468,8 +3468,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 93.4,
-"bytes": 467396
+"sec": 92.8,
+"bytes": 464516
 },
 {
 "key": "def",
@@ -3489,8 +3489,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 25.5,
-"bytes": 128036
+"sec": 24.9,
+"bytes": 125156
 },
 {
 "key": "phy",
@@ -3517,8 +3517,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 43.4,
-"bytes": 217436
+"sec": 41.1,
+"bytes": 205796
 },
 {
 "key": "exp",
@@ -3531,8 +3531,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 125.1,
-"bytes": 625916
+"sec": 124.7,
+"bytes": 624116
 },
 {
 "key": "sui",
@@ -3556,14 +3556,14 @@
 "bytes": 119636
 }
 ],
-"sec": 573.9,
-"bytes": 2876224
+"sec": 570.0,
+"bytes": 2857024
 },
 "43": {
 "name": "Tétanos",
 "hash": "e585676daea7",
 "h2": "0429c0c2",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -3576,8 +3576,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 81.4,
-"bytes": 407516
+"sec": 81.5,
+"bytes": 407876
 },
 {
 "key": "def",
@@ -3625,8 +3625,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 51.1,
-"bytes": 256196
+"sec": 50.8,
+"bytes": 254516
 },
 {
 "key": "exp",
@@ -3639,22 +3639,22 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 151.0,
-"bytes": 755396
+"sec": 151.1,
+"bytes": 756236
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 38.9,
-"bytes": 195116
+"sec": 38.8,
+"bytes": 194756
 },
 {
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 55.2,
-"bytes": 276596
+"sec": 55.4,
+"bytes": 277436
 },
 {
 "key": "ref",
@@ -3671,49 +3671,49 @@
 "name": "Schistosomiase (bilharziose)",
 "hash": "1c526a96fcc1",
 "h2": "278597d0",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 33.6,
-"bytes": 168476
+"sec": 32.2,
+"bytes": 161756
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 93.4,
-"bytes": 467396
+"sec": 92.4,
+"bytes": 462596
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 33.5,
-"bytes": 168116
+"sec": 31.0,
+"bytes": 155636
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 55.5,
-"bytes": 278036
+"sec": 54.2,
+"bytes": 271676
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 35.3,
-"bytes": 177236
+"sec": 34.4,
+"bytes": 172556
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 63.9,
-"bytes": 320036
+"sec": 62.3,
+"bytes": 311996
 },
 {
 "key": "ana",
@@ -3726,15 +3726,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 95.5,
-"bytes": 477956
+"sec": 93.1,
+"bytes": 466076
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 76.4,
-"bytes": 382436
+"sec": 75.5,
+"bytes": 378116
 },
 {
 "key": "exp",
@@ -3747,15 +3747,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 139.9,
-"bytes": 700196
+"sec": 136.6,
+"bytes": 683636
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 41.9,
-"bytes": 210116
+"sec": 42.0,
+"bytes": 210596
 },
 {
 "key": "pre",
@@ -3772,14 +3772,14 @@
 "bytes": 145676
 }
 ],
-"sec": 798.7,
-"bytes": 4001704
+"sec": 783.5,
+"bytes": 3926344
 },
 "41": {
 "name": "Lèpre",
 "hash": "e8755a6ff6b9",
 "h2": "b6866997",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -3792,15 +3792,15 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 97.8,
-"bytes": 489596
+"sec": 98.1,
+"bytes": 490916
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 21.2,
-"bytes": 106556
+"sec": 20.4,
+"bytes": 102356
 },
 {
 "key": "epi",
@@ -3813,8 +3813,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 25.7,
-"bytes": 129116
+"sec": 25.6,
+"bytes": 128636
 },
 {
 "key": "phy",
@@ -3827,8 +3827,8 @@
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 25.5,
-"bytes": 128156
+"sec": 25.6,
+"bytes": 128636
 },
 {
 "key": "cli",
@@ -3855,8 +3855,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 142.8,
-"bytes": 714716
+"sec": 143.0,
+"bytes": 715556
 },
 {
 "key": "sui",
@@ -3869,8 +3869,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 32.7,
-"bytes": 163916
+"sec": 32.8,
+"bytes": 164276
 },
 {
 "key": "ref",
@@ -3880,28 +3880,28 @@
 "bytes": 136196
 }
 ],
-"sec": 734.9,
-"bytes": 3682504
+"sec": 734.7,
+"bytes": 3680824
 },
 "42": {
 "name": "Rhumatisme articulaire aigu et cardiopathie rhumatismale",
 "hash": "c83ad88adee2",
 "h2": "b63686a6",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 35.0,
-"bytes": 175796
+"sec": 35.1,
+"bytes": 176156
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 118.2,
-"bytes": 591596
+"sec": 119.5,
+"bytes": 598076
 },
 {
 "key": "def",
@@ -3936,7 +3936,7 @@
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
 "sec": 16.5,
-"bytes": 83036
+"bytes": 82916
 },
 {
 "key": "cli",
@@ -3949,8 +3949,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 43.7,
-"bytes": 219116
+"sec": 43.6,
+"bytes": 218756
 },
 {
 "key": "exp",
@@ -3963,8 +3963,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 124.0,
-"bytes": 620516
+"sec": 121.3,
+"bytes": 606956
 },
 {
 "key": "sui",
@@ -3988,42 +3988,42 @@
 "bytes": 146756
 }
 ],
-"sec": 622.2,
-"bytes": 3118864
+"sec": 620.8,
+"bytes": 3111664
 },
 "38": {
 "name": "Paludisme et grossesse",
 "hash": "97cd9657b2cf",
 "h2": "c3d15b02",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 41.1,
-"bytes": 206156
+"sec": 41.0,
+"bytes": 205676
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 104.1,
-"bytes": 520796
+"sec": 103.5,
+"bytes": 518276
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 21.5,
-"bytes": 108116
+"sec": 21.4,
+"bytes": 107756
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 33.1,
-"bytes": 166196
+"sec": 33.2,
+"bytes": 166556
 },
 {
 "key": "cau",
@@ -4036,8 +4036,8 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 28.5,
-"bytes": 142796
+"sec": 27.9,
+"bytes": 140276
 },
 {
 "key": "ana",
@@ -4071,8 +4071,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 122.7,
-"bytes": 613916
+"sec": 118.0,
+"bytes": 590516
 },
 {
 "key": "sui",
@@ -4096,14 +4096,14 @@
 "bytes": 133076
 }
 ],
-"sec": 581.6,
-"bytes": 2914144
+"sec": 575.6,
+"bytes": 2885224
 },
 "36": {
 "name": "Convulsion fébrile du nourrisson et de l’enfant",
 "hash": "a699bdc618c0",
 "h2": "69c1401a",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -4116,8 +4116,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 95.8,
-"bytes": 479516
+"sec": 95.2,
+"bytes": 476516
 },
 {
 "key": "def",
@@ -4130,8 +4130,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 35.1,
-"bytes": 175916
+"sec": 34.8,
+"bytes": 174716
 },
 {
 "key": "cau",
@@ -4144,8 +4144,8 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 17.4,
-"bytes": 87596
+"sec": 17.3,
+"bytes": 87116
 },
 {
 "key": "ana",
@@ -4179,8 +4179,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 101.4,
-"bytes": 507716
+"sec": 100.6,
+"bytes": 503516
 },
 {
 "key": "sui",
@@ -4204,14 +4204,14 @@
 "bytes": 127436
 }
 ],
-"sec": 489.9,
-"bytes": 2456944
+"sec": 488.1,
+"bytes": 2448064
 },
 "34": {
 "name": "Goutte",
 "hash": "57018b8df911",
 "h2": "be84c041",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -4224,8 +4224,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 109.4,
-"bytes": 547556
+"sec": 109.6,
+"bytes": 548396
 },
 {
 "key": "def",
@@ -4287,8 +4287,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 89.8,
-"bytes": 449516
+"sec": 90.0,
+"bytes": 450356
 },
 {
 "key": "sui",
@@ -4312,14 +4312,14 @@
 "bytes": 101636
 }
 ],
-"sec": 497.6,
-"bytes": 2495704
+"sec": 498.0,
+"bytes": 2497384
 },
 "35": {
 "name": "Fibrillation atriale",
 "hash": "989bb75a2498",
 "h2": "f209e593",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -4427,7 +4427,7 @@
 "name": "Hypoglycémie",
 "hash": "e3f46b457d60",
 "h2": "064a6912",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -4461,8 +4461,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 31.8,
-"bytes": 159356
+"sec": 31.9,
+"bytes": 160196
 },
 {
 "key": "phy",
@@ -4482,8 +4482,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 46.3,
-"bytes": 232196
+"sec": 46.2,
+"bytes": 231716
 },
 {
 "key": "dia",
@@ -4510,8 +4510,8 @@
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 24.6,
-"bytes": 123596
+"sec": 24.7,
+"bytes": 123956
 },
 {
 "key": "pre",
@@ -4528,21 +4528,21 @@
 "bytes": 98276
 }
 ],
-"sec": 491.6,
-"bytes": 2465344
+"sec": 491.7,
+"bytes": 2466064
 },
 "44": {
 "name": "Hypothyroïdie",
 "hash": "61d1eea0858f",
 "h2": "b6df85c6",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 34.1,
-"bytes": 171116
+"sec": 34.0,
+"bytes": 170636
 },
 {
 "key": "pts",
@@ -4562,8 +4562,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 32.7,
-"bytes": 163916
+"sec": 32.9,
+"bytes": 165236
 },
 {
 "key": "cau",
@@ -4577,7 +4577,7 @@
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
 "sec": 20.7,
-"bytes": 103796
+"bytes": 103916
 },
 {
 "key": "ana",
@@ -4611,8 +4611,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 105.8,
-"bytes": 529796
+"sec": 105.1,
+"bytes": 525956
 },
 {
 "key": "sui",
@@ -4636,14 +4636,14 @@
 "bytes": 114956
 }
 ],
-"sec": 536.1,
-"bytes": 2688064
+"sec": 535.5,
+"bytes": 2685184
 },
 "45": {
 "name": "Glomérulonéphrite aiguë (syndrome néphritique)",
 "hash": "c8ea621ebc4a",
 "h2": "33780f5e",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -4719,8 +4719,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 72.4,
-"bytes": 362396
+"sec": 72.3,
+"bytes": 361796
 },
 {
 "key": "sui",
@@ -4740,18 +4740,18 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 22.8,
-"bytes": 114356
+"sec": 22.9,
+"bytes": 115196
 }
 ],
 "sec": 516.4,
-"bytes": 2588824
+"bytes": 2589064
 },
 "46": {
 "name": "Pancréatite aiguë",
 "hash": "2b5e8956a8bb",
 "h2": "ddc6cfe0",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -4765,7 +4765,7 @@
 "title": "Points clés",
 "file": "01-pts.mp3",
 "sec": 94.2,
-"bytes": 471356
+"bytes": 471236
 },
 {
 "key": "def",
@@ -4806,29 +4806,29 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 59.4,
-"bytes": 297596
+"sec": 59.5,
+"bytes": 298076
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 48.6,
-"bytes": 243356
+"sec": 48.4,
+"bytes": 242516
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 15.4,
-"bytes": 77396
+"sec": 15.5,
+"bytes": 77876
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 101.6,
-"bytes": 508676
+"sec": 101.4,
+"bytes": 507716
 },
 {
 "key": "sui",
@@ -4852,63 +4852,63 @@
 "bytes": 117596
 }
 ],
-"sec": 548.4,
-"bytes": 2749384
+"sec": 548.2,
+"bytes": 2748424
 },
 "47": {
 "name": "Ulcère gastroduodénal et Helicobacter pylori",
 "hash": "b7aa8ef9610e",
 "h2": "55d505a4",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 36.3,
-"bytes": 182156
+"sec": 35.7,
+"bytes": 179156
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 104.8,
-"bytes": 524516
+"sec": 101.2,
+"bytes": 506636
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 21.0,
-"bytes": 105476
+"sec": 20.3,
+"bytes": 102116
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 37.2,
-"bytes": 186716
+"sec": 36.3,
+"bytes": 182036
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 21.1,
-"bytes": 106196
+"sec": 20.7,
+"bytes": 104036
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 19.2,
-"bytes": 96356
+"sec": 18.5,
+"bytes": 92996
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 12.2,
-"bytes": 61436
+"sec": 11.8,
+"bytes": 59396
 },
 {
 "key": "cli",
@@ -4921,8 +4921,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 41.9,
-"bytes": 210236
+"sec": 41.4,
+"bytes": 207716
 },
 {
 "key": "exp",
@@ -4935,8 +4935,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 115.4,
-"bytes": 577676
+"sec": 113.7,
+"bytes": 569156
 },
 {
 "key": "sui",
@@ -4949,8 +4949,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 21.0,
-"bytes": 105356
+"sec": 20.5,
+"bytes": 102836
 },
 {
 "key": "ref",
@@ -4960,21 +4960,21 @@
 "bytes": 117356
 }
 ],
-"sec": 541.8,
-"bytes": 2716624
+"sec": 531.8,
+"bytes": 2666584
 },
 "48": {
 "name": "Polyarthrite rhumatoïde",
 "hash": "f647e810a75d",
 "h2": "07e68c8c",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
 "sec": 31.5,
-"bytes": 157796
+"bytes": 158276
 },
 {
 "key": "pts",
@@ -5043,8 +5043,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 91.1,
-"bytes": 455876
+"sec": 91.3,
+"bytes": 457076
 },
 {
 "key": "sui",
@@ -5068,14 +5068,14 @@
 "bytes": 108596
 }
 ],
-"sec": 489.9,
-"bytes": 2456584
+"sec": 490.1,
+"bytes": 2458264
 },
 "49": {
 "name": "Lupus érythémateux systémique",
 "hash": "d5ad649c8024",
 "h2": "d325c600",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -5088,8 +5088,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 117.8,
-"bytes": 589556
+"sec": 118.1,
+"bytes": 591236
 },
 {
 "key": "def",
@@ -5137,8 +5137,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 41.8,
-"bytes": 209636
+"sec": 41.4,
+"bytes": 207476
 },
 {
 "key": "exp",
@@ -5151,8 +5151,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 86.7,
-"bytes": 434156
+"sec": 87.7,
+"bytes": 438836
 },
 {
 "key": "sui",
@@ -5165,8 +5165,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 17.5,
-"bytes": 88196
+"sec": 17.6,
+"bytes": 88556
 },
 {
 "key": "ref",
@@ -5176,28 +5176,28 @@
 "bytes": 109676
 }
 ],
-"sec": 536.2,
-"bytes": 2689024
+"sec": 537.2,
+"bytes": 2693584
 },
 "50": {
 "name": "Thrombose veineuse profonde et embolie pulmonaire",
 "hash": "3f120147bd9d",
 "h2": "9f898013",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 37.8,
-"bytes": 189476
+"sec": 37.5,
+"bytes": 188156
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 114.1,
-"bytes": 570836
+"sec": 114.9,
+"bytes": 575156
 },
 {
 "key": "def",
@@ -5238,15 +5238,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 48.8,
-"bytes": 244436
+"sec": 48.7,
+"bytes": 243956
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 41.7,
-"bytes": 209276
+"sec": 41.5,
+"bytes": 207956
 },
 {
 "key": "exp",
@@ -5259,8 +5259,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 98.2,
-"bytes": 491516
+"sec": 98.4,
+"bytes": 492356
 },
 {
 "key": "sui",
@@ -5284,14 +5284,14 @@
 "bytes": 107276
 }
 ],
-"sec": 531.4,
-"bytes": 2664424
+"sec": 531.8,
+"bytes": 2666464
 },
 "51": {
 "name": "Insuffisance hépatique aiguë",
 "hash": "22e436aa14e6",
 "h2": "4079e747",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -5332,8 +5332,8 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 22.7,
-"bytes": 113876
+"sec": 22.6,
+"bytes": 113516
 },
 {
 "key": "ana",
@@ -5346,8 +5346,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 48.4,
-"bytes": 242636
+"sec": 48.5,
+"bytes": 242996
 },
 {
 "key": "dia",
@@ -5367,15 +5367,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 111.1,
-"bytes": 555836
+"sec": 109.6,
+"bytes": 548636
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 40.9,
-"bytes": 205196
+"sec": 40.8,
+"bytes": 204356
 },
 {
 "key": "pre",
@@ -5392,14 +5392,14 @@
 "bytes": 105356
 }
 ],
-"sec": 578.9,
-"bytes": 2902504
+"sec": 577.3,
+"bytes": 2894464
 },
 "52": {
 "name": "Hémorragie digestive haute",
 "hash": "c3a0a80287e0",
 "h2": "1a729366",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -5412,22 +5412,22 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 106.3,
-"bytes": 532076
+"sec": 106.0,
+"bytes": 530396
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 14.1,
-"bytes": 71036
+"sec": 14.4,
+"bytes": 72596
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 38.8,
-"bytes": 194396
+"sec": 38.3,
+"bytes": 192236
 },
 {
 "key": "cau",
@@ -5461,22 +5461,22 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 41.0,
-"bytes": 205676
+"sec": 40.4,
+"bytes": 202796
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 10.5,
-"bytes": 53276
+"sec": 10.1,
+"bytes": 51236
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 123.8,
-"bytes": 619676
+"sec": 119.8,
+"bytes": 599516
 },
 {
 "key": "sui",
@@ -5489,8 +5489,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 19.9,
-"bytes": 99956
+"sec": 19.4,
+"bytes": 97796
 },
 {
 "key": "ref",
@@ -5500,28 +5500,28 @@
 "bytes": 99356
 }
 ],
-"sec": 560.6,
-"bytes": 2809744
+"sec": 554.6,
+"bytes": 2780224
 },
 "40": {
 "name": "Hyperthyroïdie",
 "hash": "928302fb0dbf",
 "h2": "82882000",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 34.8,
-"bytes": 174476
+"sec": 34.4,
+"bytes": 172796
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 102.5,
-"bytes": 513116
+"sec": 102.1,
+"bytes": 511076
 },
 {
 "key": "def",
@@ -5583,8 +5583,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 107.2,
-"bytes": 536276
+"sec": 106.0,
+"bytes": 530756
 },
 {
 "key": "sui",
@@ -5608,14 +5608,14 @@
 "bytes": 113036
 }
 ],
-"sec": 540.7,
-"bytes": 2710504
+"sec": 538.7,
+"bytes": 2701264
 },
 "53": {
 "name": "Choc anaphylactique",
 "hash": "162bb06f0151",
 "h2": "a15e8aef",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -5628,8 +5628,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 97.1,
-"bytes": 486236
+"sec": 97.2,
+"bytes": 486596
 },
 {
 "key": "def",
@@ -5691,8 +5691,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 115.8,
-"bytes": 579356
+"sec": 113.6,
+"bytes": 568796
 },
 {
 "key": "sui",
@@ -5716,28 +5716,28 @@
 "bytes": 94556
 }
 ],
-"sec": 521.6,
-"bytes": 2615704
+"sec": 519.5,
+"bytes": 2605504
 },
 "54": {
 "name": "Arrêt cardiaque et réanimation cardiopulmonaire",
 "hash": "b39b0561cbe4",
 "h2": "0a336adc",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
 "sec": 35.0,
-"bytes": 175316
+"bytes": 175796
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 113.3,
-"bytes": 566996
+"sec": 114.0,
+"bytes": 570356
 },
 {
 "key": "def",
@@ -5785,8 +5785,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 34.3,
-"bytes": 172076
+"sec": 34.5,
+"bytes": 173036
 },
 {
 "key": "exp",
@@ -5799,8 +5799,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 145.7,
-"bytes": 729236
+"sec": 143.3,
+"bytes": 717236
 },
 {
 "key": "sui",
@@ -5824,14 +5824,14 @@
 "bytes": 88916
 }
 ],
-"sec": 565.4,
-"bytes": 2834104
+"sec": 563.9,
+"bytes": 2826904
 },
 "55": {
 "name": "Dengue",
 "hash": "f1dc9e199b0b",
 "h2": "d6285114",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -5844,15 +5844,15 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 82.6,
-"bytes": 413276
+"sec": 82.0,
+"bytes": 410756
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 25.7,
-"bytes": 129116
+"sec": 25.8,
+"bytes": 129596
 },
 {
 "key": "epi",
@@ -5865,8 +5865,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 33.3,
-"bytes": 166916
+"sec": 33.0,
+"bytes": 165596
 },
 {
 "key": "phy",
@@ -5886,29 +5886,29 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 106.0,
-"bytes": 530516
+"sec": 105.6,
+"bytes": 528356
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 51.7,
-"bytes": 258956
+"sec": 51.8,
+"bytes": 259436
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
 "sec": 33.4,
-"bytes": 167396
+"bytes": 167516
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 134.3,
-"bytes": 672116
+"sec": 134.7,
+"bytes": 674156
 },
 {
 "key": "sui",
@@ -5932,14 +5932,14 @@
 "bytes": 163196
 }
 ],
-"sec": 738.6,
-"bytes": 3700984
+"sec": 737.9,
+"bytes": 3698104
 },
 "56": {
 "name": "Fièvre jaune",
 "hash": "d788e9d841f6",
 "h2": "cc82e1cc",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -5959,8 +5959,8 @@
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 25.1,
-"bytes": 126116
+"sec": 25.3,
+"bytes": 127076
 },
 {
 "key": "epi",
@@ -5973,8 +5973,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 28.8,
-"bytes": 144716
+"sec": 28.9,
+"bytes": 145076
 },
 {
 "key": "phy",
@@ -6015,8 +6015,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 80.2,
-"bytes": 401636
+"sec": 79.5,
+"bytes": 397796
 },
 {
 "key": "sui",
@@ -6029,8 +6029,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 49.0,
-"bytes": 245396
+"sec": 49.1,
+"bytes": 245876
 },
 {
 "key": "ref",
@@ -6040,14 +6040,14 @@
 "bytes": 114716
 }
 ],
-"sec": 586.6,
-"bytes": 2940904
+"sec": 586.3,
+"bytes": 2938864
 },
 "57": {
 "name": "Brucellose",
 "hash": "82dfbf2ea15b",
 "h2": "a9875494",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -6060,36 +6060,36 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 78.6,
-"bytes": 393476
+"sec": 77.7,
+"bytes": 389156
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 27.9,
-"bytes": 139916
+"sec": 27.0,
+"bytes": 135716
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 49.6,
-"bytes": 248756
+"sec": 49.5,
+"bytes": 247916
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 35.2,
-"bytes": 176636
+"sec": 34.6,
+"bytes": 173276
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 37.8,
-"bytes": 189596
+"sec": 35.8,
+"bytes": 179756
 },
 {
 "key": "ana",
@@ -6109,22 +6109,22 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 50.0,
-"bytes": 250676
+"sec": 50.5,
+"bytes": 253316
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 29.1,
-"bytes": 146156
+"sec": 29.2,
+"bytes": 146516
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 101.3,
-"bytes": 506996
+"sec": 99.8,
+"bytes": 499316
 },
 {
 "key": "sui",
@@ -6148,14 +6148,14 @@
 "bytes": 103916
 }
 ],
-"sec": 626.6,
-"bytes": 3141064
+"sec": 621.2,
+"bytes": 3113824
 },
 "58": {
 "name": "Fièvre de Lassa",
 "hash": "3473d814e153",
 "h2": "db243763",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -6168,8 +6168,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 71.7,
-"bytes": 359156
+"sec": 71.6,
+"bytes": 358676
 },
 {
 "key": "def",
@@ -6231,8 +6231,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 102.0,
-"bytes": 510476
+"sec": 101.2,
+"bytes": 506636
 },
 {
 "key": "sui",
@@ -6256,28 +6256,28 @@
 "bytes": 99236
 }
 ],
-"sec": 569.5,
-"bytes": 2854384
+"sec": 568.6,
+"bytes": 2850064
 },
 "59": {
 "name": "Infection néonatale",
 "hash": "d0c2f35bca5d",
 "h2": "0813a4aa",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 34.6,
-"bytes": 173636
+"sec": 34.5,
+"bytes": 173276
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 107.5,
-"bytes": 537956
+"sec": 107.0,
+"bytes": 535676
 },
 {
 "key": "def",
@@ -6290,8 +6290,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 48.4,
-"bytes": 242756
+"sec": 47.8,
+"bytes": 239756
 },
 {
 "key": "cau",
@@ -6325,8 +6325,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 44.5,
-"bytes": 222956
+"sec": 44.6,
+"bytes": 223436
 },
 {
 "key": "exp",
@@ -6339,8 +6339,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 130.1,
-"bytes": 650756
+"sec": 130.3,
+"bytes": 652076
 },
 {
 "key": "sui",
@@ -6364,14 +6364,14 @@
 "bytes": 94676
 }
 ],
-"sec": 654.1,
-"bytes": 3278344
+"sec": 653.2,
+"bytes": 3274504
 },
 "60": {
 "name": "Ictère néonatal",
 "hash": "d2720e0a67aa",
 "h2": "d489c3ef",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -6426,8 +6426,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 55.8,
-"bytes": 279236
+"sec": 55.9,
+"bytes": 280196
 },
 {
 "key": "dia",
@@ -6447,8 +6447,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 96.0,
-"bytes": 480236
+"sec": 96.2,
+"bytes": 481556
 },
 {
 "key": "sui",
@@ -6461,25 +6461,25 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 21.4,
-"bytes": 107396
+"sec": 21.6,
+"bytes": 108236
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 25.6,
-"bytes": 128636
+"sec": 25.4,
+"bytes": 127436
 }
 ],
-"sec": 551.7,
-"bytes": 2764744
+"sec": 552.0,
+"bytes": 2766664
 },
 "61": {
 "name": "Détresse respiratoire du nouveau-né",
 "hash": "75232249ad00",
 "h2": "c09f324e",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -6492,8 +6492,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 116.1,
-"bytes": 580916
+"sec": 115.1,
+"bytes": 576236
 },
 {
 "key": "def",
@@ -6513,8 +6513,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 27.5,
-"bytes": 137876
+"sec": 27.0,
+"bytes": 135716
 },
 {
 "key": "phy",
@@ -6534,15 +6534,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 46.8,
-"bytes": 234596
+"sec": 46.7,
+"bytes": 234116
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 30.8,
-"bytes": 154436
+"sec": 30.7,
+"bytes": 154076
 },
 {
 "key": "exp",
@@ -6555,8 +6555,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 118.4,
-"bytes": 592436
+"sec": 118.3,
+"bytes": 591956
 },
 {
 "key": "sui",
@@ -6569,8 +6569,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 22.1,
-"bytes": 110876
+"sec": 21.8,
+"bytes": 109676
 },
 {
 "key": "ref",
@@ -6580,14 +6580,14 @@
 "bytes": 138356
 }
 ],
-"sec": 565.4,
-"bytes": 2833744
+"sec": 563.3,
+"bytes": 2824384
 },
 "62": {
 "name": "Bronchiolite du nourrisson",
 "hash": "120c6a13f1b4",
 "h2": "13ddc0ec",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -6600,8 +6600,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 102.2,
-"bytes": 511796
+"sec": 102.0,
+"bytes": 510476
 },
 {
 "key": "def",
@@ -6663,8 +6663,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 86.6,
-"bytes": 433436
+"sec": 86.2,
+"bytes": 431756
 },
 {
 "key": "sui",
@@ -6688,14 +6688,14 @@
 "bytes": 128036
 }
 ],
-"sec": 483.1,
-"bytes": 2423584
+"sec": 482.5,
+"bytes": 2420584
 },
 "63": {
 "name": "Drépanocytose de l’enfant",
 "hash": "e6556c7e3614",
 "h2": "313b6b0c",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -6708,8 +6708,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 139.0,
-"bytes": 695276
+"sec": 138.3,
+"bytes": 691916
 },
 {
 "key": "def",
@@ -6729,8 +6729,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 17.4,
-"bytes": 87716
+"sec": 14.9,
+"bytes": 75236
 },
 {
 "key": "phy",
@@ -6771,8 +6771,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 119.3,
-"bytes": 597116
+"sec": 117.2,
+"bytes": 586436
 },
 {
 "key": "sui",
@@ -6793,31 +6793,31 @@
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
 "sec": 28.5,
-"bytes": 143036
+"bytes": 143156
 }
 ],
-"sec": 577.7,
-"bytes": 2896264
+"sec": 572.4,
+"bytes": 2869864
 },
 "64": {
 "name": "Infection à VIH de l’enfant",
 "hash": "651d0e5106b0",
 "h2": "e868f562",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 37.1,
-"bytes": 185996
+"sec": 37.5,
+"bytes": 188156
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 116.9,
-"bytes": 584876
+"sec": 114.6,
+"bytes": 573356
 },
 {
 "key": "def",
@@ -6851,7 +6851,7 @@
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 11.8,
+"sec": 11.7,
 "bytes": 59276
 },
 {
@@ -6879,22 +6879,22 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 98.9,
-"bytes": 494876
+"sec": 95.9,
+"bytes": 479996
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 32.5,
-"bytes": 163076
+"sec": 32.4,
+"bytes": 162356
 },
 {
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 23.3,
-"bytes": 116876
+"sec": 23.5,
+"bytes": 118196
 },
 {
 "key": "ref",
@@ -6904,14 +6904,14 @@
 "bytes": 133316
 }
 ],
-"sec": 541.3,
-"bytes": 2713744
+"sec": 536.4,
+"bytes": 2690104
 },
 "65": {
 "name": "Anémie du nourrisson et de l’enfant",
 "hash": "4f8bd0103a97",
 "h2": "e3fc2ff8",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -6924,8 +6924,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 116.8,
-"bytes": 584636
+"sec": 118.1,
+"bytes": 591116
 },
 {
 "key": "def",
@@ -6945,8 +6945,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 21.6,
-"bytes": 108356
+"sec": 21.3,
+"bytes": 107036
 },
 {
 "key": "phy",
@@ -6987,8 +6987,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 100.7,
-"bytes": 504116
+"sec": 96.3,
+"bytes": 481916
 },
 {
 "key": "sui",
@@ -7001,8 +7001,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 25.2,
-"bytes": 126596
+"sec": 25.5,
+"bytes": 127796
 },
 {
 "key": "ref",
@@ -7012,35 +7012,35 @@
 "bytes": 124076
 }
 ],
-"sec": 522.8,
-"bytes": 2622304
+"sec": 519.7,
+"bytes": 2606464
 },
 "66": {
 "name": "Retard de croissance de l’enfant",
 "hash": "bdf672de8472",
 "h2": "b8e2d9dd",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
 "sec": 34.5,
-"bytes": 173156
+"bytes": 173276
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 127.8,
-"bytes": 639476
+"sec": 128.3,
+"bytes": 641996
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 19.5,
-"bytes": 98156
+"sec": 19.7,
+"bytes": 98996
 },
 {
 "key": "epi",
@@ -7053,8 +7053,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 21.6,
-"bytes": 108716
+"sec": 21.9,
+"bytes": 110036
 },
 {
 "key": "phy",
@@ -7074,8 +7074,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 50.1,
-"bytes": 251156
+"sec": 49.9,
+"bytes": 249836
 },
 {
 "key": "dia",
@@ -7089,14 +7089,14 @@
 "title": "Explorations",
 "file": "09-exp.mp3",
 "sec": 11.5,
-"bytes": 57836
+"bytes": 57956
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 85.1,
-"bytes": 426236
+"sec": 85.3,
+"bytes": 427076
 },
 {
 "key": "sui",
@@ -7116,32 +7116,32 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 24.0,
-"bytes": 120356
+"sec": 23.9,
+"bytes": 119996
 }
 ],
-"sec": 525.5,
-"bytes": 2635384
+"sec": 526.4,
+"bytes": 2639464
 },
 "67": {
 "name": "Anémie de la grossesse",
 "hash": "61f284bd0ce1",
 "h2": "d0fee418",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 43.4,
-"bytes": 217556
+"sec": 42.6,
+"bytes": 213356
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 108.5,
-"bytes": 543116
+"sec": 108.2,
+"bytes": 541436
 },
 {
 "key": "def",
@@ -7154,15 +7154,15 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 34.1,
-"bytes": 170876
+"sec": 34.3,
+"bytes": 172076
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 21.5,
-"bytes": 107876
+"sec": 21.7,
+"bytes": 109196
 },
 {
 "key": "phy",
@@ -7203,8 +7203,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 100.3,
-"bytes": 502196
+"sec": 99.9,
+"bytes": 500036
 },
 {
 "key": "sui",
@@ -7228,42 +7228,42 @@
 "bytes": 131036
 }
 ],
-"sec": 524.4,
-"bytes": 2629984
+"sec": 523.3,
+"bytes": 2624464
 },
 "68": {
 "name": "Diabète gestationnel",
 "hash": "443435804858",
 "h2": "fb161152",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 43.5,
-"bytes": 218036
+"sec": 43.1,
+"bytes": 215876
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 114.0,
-"bytes": 570356
+"sec": 112.6,
+"bytes": 563516
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 17.8,
-"bytes": 89516
+"sec": 18.1,
+"bytes": 90836
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 37.2,
-"bytes": 186716
+"sec": 37.1,
+"bytes": 186236
 },
 {
 "key": "cau",
@@ -7311,8 +7311,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 96.0,
-"bytes": 480476
+"sec": 95.2,
+"bytes": 476636
 },
 {
 "key": "sui",
@@ -7336,28 +7336,28 @@
 "bytes": 100196
 }
 ],
-"sec": 511.3,
-"bytes": 2563384
+"sec": 508.9,
+"bytes": 2551384
 },
 "69": {
 "name": "Grossesse extra-utérine",
 "hash": "1a242b9c0c0b",
 "h2": "35f6acbf",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 36.7,
-"bytes": 183836
+"sec": 36.0,
+"bytes": 180476
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 106.9,
-"bytes": 535076
+"sec": 103.2,
+"bytes": 516716
 },
 {
 "key": "def",
@@ -7377,8 +7377,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 20.2,
-"bytes": 101516
+"sec": 20.1,
+"bytes": 101156
 },
 {
 "key": "phy",
@@ -7405,29 +7405,29 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 29.2,
-"bytes": 146636
+"sec": 28.7,
+"bytes": 144116
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 9.4,
-"bytes": 47396
+"sec": 8.8,
+"bytes": 44276
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 91.1,
-"bytes": 455876
+"sec": 86.9,
+"bytes": 434996
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 26.5,
-"bytes": 133076
+"sec": 26.1,
+"bytes": 130916
 },
 {
 "key": "pre",
@@ -7440,18 +7440,18 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 22.3,
-"bytes": 112196
+"sec": 21.8,
+"bytes": 109676
 }
 ],
-"sec": 477.4,
-"bytes": 2394184
+"sec": 466.7,
+"bytes": 2340904
 },
 "70": {
 "name": "Avortement spontané et avortement septique",
 "hash": "fad248a41f2e",
 "h2": "7e66bcdf",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -7464,8 +7464,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 114.6,
-"bytes": 573716
+"sec": 113.8,
+"bytes": 569516
 },
 {
 "key": "def",
@@ -7486,7 +7486,7 @@
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
 "sec": 24.8,
-"bytes": 124796
+"bytes": 124676
 },
 {
 "key": "phy",
@@ -7499,22 +7499,22 @@
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 11.2,
-"bytes": 56756
+"sec": 11.3,
+"bytes": 57236
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 52.7,
-"bytes": 263996
+"sec": 52.8,
+"bytes": 264356
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 30.4,
-"bytes": 152756
+"sec": 30.2,
+"bytes": 151436
 },
 {
 "key": "exp",
@@ -7527,8 +7527,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 95.6,
-"bytes": 478676
+"sec": 92.6,
+"bytes": 463676
 },
 {
 "key": "sui",
@@ -7552,14 +7552,14 @@
 "bytes": 99476
 }
 ],
-"sec": 531.3,
-"bytes": 2665144
+"sec": 527.5,
+"bytes": 2645344
 },
 "71": {
 "name": "Infections sexuellement transmissibles",
 "hash": "04349d0cd90e",
 "h2": "6a206721",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -7572,8 +7572,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 93.2,
-"bytes": 466796
+"sec": 93.3,
+"bytes": 467156
 },
 {
 "key": "def",
@@ -7593,8 +7593,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 43.2,
-"bytes": 216356
+"sec": 40.9,
+"bytes": 205196
 },
 {
 "key": "phy",
@@ -7607,8 +7607,8 @@
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 18.1,
-"bytes": 90836
+"sec": 17.9,
+"bytes": 89996
 },
 {
 "key": "cli",
@@ -7635,8 +7635,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 150.8,
-"bytes": 754316
+"sec": 149.1,
+"bytes": 746156
 },
 {
 "key": "sui",
@@ -7660,14 +7660,14 @@
 "bytes": 144956
 }
 ],
-"sec": 714.4,
-"bytes": 3579424
+"sec": 710.3,
+"bytes": 3559624
 },
 "72": {
 "name": "Cancer du col de l’utérus",
 "hash": "d2733d236e11",
 "h2": "2e04f238",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -7680,8 +7680,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 122.8,
-"bytes": 614636
+"sec": 123.6,
+"bytes": 618476
 },
 {
 "key": "def",
@@ -7743,22 +7743,22 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 88.6,
-"bytes": 443276
+"sec": 85.2,
+"bytes": 426596
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 37.5,
+"sec": 37.6,
 "bytes": 188276
 },
 {
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 19.9,
-"bytes": 100076
+"sec": 20.1,
+"bytes": 100916
 },
 {
 "key": "ref",
@@ -7768,14 +7768,14 @@
 "bytes": 114596
 }
 ],
-"sec": 545.7,
-"bytes": 2736904
+"sec": 543.4,
+"bytes": 2724904
 },
 "73": {
 "name": "Rupture prématurée des membranes",
 "hash": "0ad8c62b778f",
 "h2": "34359f3c",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -7788,8 +7788,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 111.5,
-"bytes": 557996
+"sec": 108.8,
+"bytes": 544796
 },
 {
 "key": "def",
@@ -7816,7 +7816,7 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 19.6,
+"sec": 19.7,
 "bytes": 98756
 },
 {
@@ -7837,8 +7837,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 29.2,
-"bytes": 146756
+"sec": 29.4,
+"bytes": 147596
 },
 {
 "key": "exp",
@@ -7851,8 +7851,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 98.4,
-"bytes": 492716
+"sec": 97.1,
+"bytes": 485996
 },
 {
 "key": "sui",
@@ -7876,14 +7876,14 @@
 "bytes": 118196
 }
 ],
-"sec": 506.2,
-"bytes": 2538784
+"sec": 502.5,
+"bytes": 2519704
 },
 "74": {
 "name": "Placenta prævia et hématome rétroplacentaire",
 "hash": "581262f22776",
 "h2": "98a46998",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -7932,7 +7932,7 @@
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
 "sec": 18.0,
-"bytes": 90596
+"bytes": 90476
 },
 {
 "key": "cli",
@@ -7985,13 +7985,13 @@
 }
 ],
 "sec": 512.0,
-"bytes": 2567824
+"bytes": 2567704
 },
 "75": {
 "name": "Dépression",
 "hash": "37ac553e1ac7",
 "h2": "3bfc529b",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -8004,15 +8004,15 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 102.7,
-"bytes": 513956
+"sec": 102.3,
+"bytes": 511916
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 18.6,
-"bytes": 93596
+"sec": 19.0,
+"bytes": 95276
 },
 {
 "key": "epi",
@@ -8046,15 +8046,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 56.7,
-"bytes": 284036
+"sec": 56.6,
+"bytes": 283556
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
 "sec": 26.6,
-"bytes": 133436
+"bytes": 133556
 },
 {
 "key": "exp",
@@ -8067,8 +8067,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 98.2,
-"bytes": 491516
+"sec": 97.0,
+"bytes": 485516
 },
 {
 "key": "sui",
@@ -8092,14 +8092,14 @@
 "bytes": 115436
 }
 ],
-"sec": 506.4,
-"bytes": 2538784
+"sec": 505.1,
+"bytes": 2532064
 },
 "76": {
 "name": "Schizophrénie et troubles psychotiques",
 "hash": "5b7ae1961ee5",
 "h2": "8080be2b",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -8112,8 +8112,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 121.3,
-"bytes": 606956
+"sec": 119.0,
+"bytes": 595436
 },
 {
 "key": "def",
@@ -8175,8 +8175,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 103.2,
-"bytes": 516716
+"sec": 102.6,
+"bytes": 513716
 },
 {
 "key": "sui",
@@ -8200,14 +8200,14 @@
 "bytes": 121556
 }
 ],
-"sec": 531.4,
-"bytes": 2665144
+"sec": 528.5,
+"bytes": 2650624
 },
 "77": {
 "name": "Troubles anxieux",
 "hash": "8ddd41da772d",
 "h2": "32ae07ed",
-"v": "ariane3-c2",
+"v": "ariane3",
 "chapters": [
 {
 "key": "intro",
@@ -8241,8 +8241,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 21.1,
-"bytes": 106196
+"sec": 21.3,
+"bytes": 107036
 },
 {
 "key": "phy",
@@ -8269,8 +8269,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 23.7,
-"bytes": 119276
+"sec": 24.0,
+"bytes": 120596
 },
 {
 "key": "exp",
@@ -8283,15 +8283,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 84.6,
-"bytes": 423596
+"sec": 84.4,
+"bytes": 422756
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
 "sec": 30.7,
-"bytes": 154196
+"bytes": 153836
 },
 {
 "key": "pre",
@@ -8308,8 +8308,8 @@
 "bytes": 111956
 }
 ],
-"sec": 489.4,
-"bytes": 2455624
+"sec": 489.7,
+"bytes": 2456584
 },
 "78": {
 "name": "Délirium (état confusionnel aigu)",
@@ -8423,7 +8423,7 @@
 "name": "Démence",
 "hash": "0cecabc9948e",
 "h2": "b666e095",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -8492,8 +8492,8 @@
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 12.2,
-"bytes": 61796
+"sec": 12.5,
+"bytes": 62996
 },
 {
 "key": "tt",
@@ -8524,8 +8524,8 @@
 "bytes": 118196
 }
 ],
-"sec": 522.3,
-"bytes": 2619544
+"sec": 522.6,
+"bytes": 2620744
 },
 "80": {
 "name": "Migraine",
