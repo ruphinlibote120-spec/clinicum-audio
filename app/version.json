@@ -1,9 +1,9 @@
 {
- "versionCode": 549,
- "versionName": "1.549",
+ "versionCode": 550,
+ "versionName": "1.550",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17213456,
- "sha256": "1252d661ab138e7129379aa2398cef865bd217d2fb6eebf9f8471eb493a880f2",
+ "size": 25325250,
+ "sha256": "52deb23db8528d8766675e881a084a823c595d32bb8f440054f5a62814ddcc0d",
  "notes": "Fiche Gynécologie-obstétrique : partogramme complet au choix (Labour Care Guide OMS 2020 ou partogramme classique) avec tracé, interprétation et PDF ; suivi quotidien des suites de couches jusqu’à 6 semaines ; pelvimétrie interne, externe et radiopelvimétrie avec valeurs et interprétation ; doublons supprimés ; terme « période de Luciani-Wenckebach » au dictionnaire.",
  "date": "2026-12-10"
 }
