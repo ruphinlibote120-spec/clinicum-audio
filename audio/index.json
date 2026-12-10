@@ -7235,35 +7235,35 @@
 "name": "Diabète gestationnel",
 "hash": "443435804858",
 "h2": "fb161152",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 43.1,
-"bytes": 215876
+"sec": 43.5,
+"bytes": 218036
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 112.6,
-"bytes": 563516
+"sec": 114.0,
+"bytes": 570356
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 18.1,
-"bytes": 90836
+"sec": 17.8,
+"bytes": 89516
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 37.1,
-"bytes": 186236
+"sec": 37.2,
+"bytes": 186716
 },
 {
 "key": "cau",
@@ -7311,8 +7311,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 95.2,
-"bytes": 476636
+"sec": 96.0,
+"bytes": 480476
 },
 {
 "key": "sui",
@@ -7336,8 +7336,8 @@
 "bytes": 100196
 }
 ],
-"sec": 508.9,
-"bytes": 2551384
+"sec": 511.3,
+"bytes": 2563384
 },
 "69": {
 "name": "Grossesse extra-utérine",
