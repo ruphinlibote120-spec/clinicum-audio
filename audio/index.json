@@ -17706,5 +17706,113 @@
 ],
 "sec": 342.7,
 "bytes": 1721704
+},
+"165": {
+"name": "Pneumopathie d’inhalation",
+"hash": "380830a1f014",
+"h2": "151b45aa",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 30.0,
+"bytes": 150596
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 74.5,
+"bytes": 372836
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 12.7,
+"bytes": 63836
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 14.4,
+"bytes": 72596
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 12.9,
+"bytes": 65036
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 10.5,
+"bytes": 52916
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 8.2,
+"bytes": 41756
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 22.8,
+"bytes": 114476
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 17.4,
+"bytes": 87716
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 9.2,
+"bytes": 46556
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 45.9,
+"bytes": 230276
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 18.3,
+"bytes": 92156
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 11.0,
+"bytes": 55436
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 16.4,
+"bytes": 82796
+}
+],
+"sec": 304.2,
+"bytes": 1528984
 }
 }
