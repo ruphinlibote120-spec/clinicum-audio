@@ -5723,21 +5723,21 @@
 "name": "Arrêt cardiaque et réanimation cardiopulmonaire",
 "hash": "b39b0561cbe4",
 "h2": "0a336adc",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
 "sec": 35.0,
-"bytes": 175796
+"bytes": 175316
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 114.0,
-"bytes": 570356
+"sec": 113.3,
+"bytes": 566996
 },
 {
 "key": "def",
@@ -5785,8 +5785,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 34.5,
-"bytes": 173036
+"sec": 34.3,
+"bytes": 172076
 },
 {
 "key": "exp",
@@ -5799,8 +5799,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 143.3,
-"bytes": 717236
+"sec": 145.7,
+"bytes": 729236
 },
 {
 "key": "sui",
@@ -5824,8 +5824,8 @@
 "bytes": 88916
 }
 ],
-"sec": 563.9,
-"bytes": 2826904
+"sec": 565.4,
+"bytes": 2834104
 },
 "55": {
 "name": "Dengue",
