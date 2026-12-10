@@ -1,9 +1,9 @@
 {
- "versionCode": 555,
- "versionName": "1.555",
+ "versionCode": 556,
+ "versionName": "1.556",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17218169,
- "sha256": "661769fde4d710aa23024cee20c944468e8366bb7c5627bbd7b0d6ab8574d0e1",
- "notes": "Fiche Gynécologie-obstétrique : la rubrique « Examen physique » est retirée ; il reste l’examen obstétrical et gynécologique, avec un bouton pour ajouter l’examen général ou d’un appareil.",
+ "size": 17229682,
+ "sha256": "4d0f6fe702faad50be9adb3b0992679e3dbcaab0cabca4b22386bbaa2f3fd182",
+ "notes": "Dictionnaire : 123 termes de chirurgie ajoutés (séances du jury 1 à 5) et fiches de chirurgie complétées ; « Larrey et Verneuil » corrigé.",
  "date": "2026-12-10"
 }
