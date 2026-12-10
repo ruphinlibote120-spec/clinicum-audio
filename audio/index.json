@@ -9935,7 +9935,7 @@
 "name": "Lombalgie",
 "hash": "1318c97a2bf6",
 "h2": "8a8f2553",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -9969,8 +9969,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 33.9,
-"bytes": 169796
+"sec": 34.0,
+"bytes": 170636
 },
 {
 "key": "phy",
@@ -9983,8 +9983,8 @@
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 13.6,
-"bytes": 68396
+"sec": 13.3,
+"bytes": 67076
 },
 {
 "key": "cli",
@@ -9997,8 +9997,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 41.5,
-"bytes": 208316
+"sec": 41.3,
+"bytes": 206996
 },
 {
 "key": "exp",
@@ -10019,7 +10019,7 @@
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
 "sec": 24.8,
-"bytes": 124436
+"bytes": 124796
 },
 {
 "key": "pre",
@@ -10036,8 +10036,8 @@
 "bytes": 107156
 }
 ],
-"sec": 503.0,
-"bytes": 2522224
+"sec": 502.6,
+"bytes": 2520784
 },
 "94": {
 "name": "Lymphome de Burkitt",
