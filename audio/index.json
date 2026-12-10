@@ -2807,7 +2807,7 @@
 "name": "Malnutrition aiguë sévère de l’enfant",
 "hash": "ca37154842b2",
 "h2": "6b53f2ac",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -2820,8 +2820,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 97.2,
-"bytes": 486596
+"sec": 96.9,
+"bytes": 484796
 },
 {
 "key": "def",
@@ -2834,15 +2834,15 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 46.1,
-"bytes": 230996
+"sec": 46.2,
+"bytes": 231476
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 33.0,
-"bytes": 165716
+"sec": 32.9,
+"bytes": 164876
 },
 {
 "key": "phy",
@@ -2883,15 +2883,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 173.5,
-"bytes": 867836
+"sec": 174.9,
+"bytes": 875036
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 41.6,
-"bytes": 208436
+"sec": 41.5,
+"bytes": 207956
 },
 {
 "key": "pre",
@@ -2904,12 +2904,12 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 32.8,
-"bytes": 164396
+"sec": 32.9,
+"bytes": 164756
 }
 ],
-"sec": 690.1,
-"bytes": 3457744
+"sec": 691.2,
+"bytes": 3462664
 },
 "28": {
 "name": "Bronchopneumopathie chronique obstructive (BPCO)",
