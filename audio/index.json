@@ -13602,5 +13602,113 @@
 ],
 "sec": 394.4,
 "bytes": 1978384
+},
+"127": {
+"name": "Fièvre récurrente (borréliose)",
+"hash": "24f30c031cdc",
+"h2": "e5ab5158",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 39.7,
+"bytes": 198836
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 93.9,
+"bytes": 470036
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 16.5,
+"bytes": 83036
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 22.7,
+"bytes": 113876
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 13.7,
+"bytes": 68996
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 16.6,
+"bytes": 83756
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 10.4,
+"bytes": 52436
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 41.9,
+"bytes": 209996
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 20.2,
+"bytes": 101276
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 8.9,
+"bytes": 44876
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 58.0,
+"bytes": 290516
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 21.7,
+"bytes": 108956
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 16.8,
+"bytes": 84596
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 16.0,
+"bytes": 80636
+}
+],
+"sec": 397.0,
+"bytes": 1991824
 }
 }
