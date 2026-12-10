@@ -8099,7 +8099,7 @@
 "name": "Schizophrénie et troubles psychotiques",
 "hash": "5b7ae1961ee5",
 "h2": "8080be2b",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -8112,8 +8112,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 119.0,
-"bytes": 595436
+"sec": 121.3,
+"bytes": 606956
 },
 {
 "key": "def",
@@ -8175,8 +8175,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 102.6,
-"bytes": 513716
+"sec": 103.2,
+"bytes": 516716
 },
 {
 "key": "sui",
@@ -8200,8 +8200,8 @@
 "bytes": 121556
 }
 ],
-"sec": 528.5,
-"bytes": 2650624
+"sec": 531.4,
+"bytes": 2665144
 },
 "77": {
 "name": "Troubles anxieux",
