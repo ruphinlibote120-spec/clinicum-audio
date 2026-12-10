@@ -10259,7 +10259,7 @@
 "name": "Myélome multiple",
 "hash": "e43e7c7ce2d8",
 "h2": "2332b2ab",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -10272,8 +10272,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 109.6,
-"bytes": 548396
+"sec": 109.9,
+"bytes": 550076
 },
 {
 "key": "def",
@@ -10293,8 +10293,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 25.9,
-"bytes": 130196
+"sec": 25.8,
+"bytes": 129476
 },
 {
 "key": "phy",
@@ -10321,22 +10321,22 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 41.5,
-"bytes": 208076
+"sec": 42.1,
+"bytes": 211076
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 16.5,
-"bytes": 82796
+"sec": 16.3,
+"bytes": 81956
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 108.0,
-"bytes": 540596
+"sec": 108.3,
+"bytes": 541796
 },
 {
 "key": "sui",
@@ -10360,8 +10360,8 @@
 "bytes": 120956
 }
 ],
-"sec": 555.3,
-"bytes": 2784064
+"sec": 556.2,
+"bytes": 2788384
 },
 "97": {
 "name": "Cancer primitif du foie (carcinome hépatocellulaire)",
