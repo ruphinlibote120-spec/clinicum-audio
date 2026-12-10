@@ -7883,7 +7883,7 @@
 "name": "Placenta prævia et hématome rétroplacentaire",
 "hash": "581262f22776",
 "h2": "98a46998",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -7932,7 +7932,7 @@
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
 "sec": 18.0,
-"bytes": 90476
+"bytes": 90596
 },
 {
 "key": "cli",
@@ -7985,7 +7985,7 @@
 }
 ],
 "sec": 512.0,
-"bytes": 2567704
+"bytes": 2567824
 },
 "75": {
 "name": "Dépression",
