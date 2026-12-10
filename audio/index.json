@@ -7343,21 +7343,21 @@
 "name": "Grossesse extra-utérine",
 "hash": "1a242b9c0c0b",
 "h2": "35f6acbf",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 36.0,
-"bytes": 180476
+"sec": 36.7,
+"bytes": 183836
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 103.2,
-"bytes": 516716
+"sec": 106.9,
+"bytes": 535076
 },
 {
 "key": "def",
@@ -7377,8 +7377,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 20.1,
-"bytes": 101156
+"sec": 20.2,
+"bytes": 101516
 },
 {
 "key": "phy",
@@ -7405,29 +7405,29 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 28.7,
-"bytes": 144116
+"sec": 29.2,
+"bytes": 146636
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 8.8,
-"bytes": 44276
+"sec": 9.4,
+"bytes": 47396
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 86.9,
-"bytes": 434996
+"sec": 91.1,
+"bytes": 455876
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 26.1,
-"bytes": 130916
+"sec": 26.5,
+"bytes": 133076
 },
 {
 "key": "pre",
@@ -7440,12 +7440,12 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 21.8,
-"bytes": 109676
+"sec": 22.3,
+"bytes": 112196
 }
 ],
-"sec": 466.7,
-"bytes": 2340904
+"sec": 477.4,
+"bytes": 2394184
 },
 "70": {
 "name": "Avortement spontané et avortement septique",
