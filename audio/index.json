@@ -7451,7 +7451,7 @@
 "name": "Avortement spontané et avortement septique",
 "hash": "fad248a41f2e",
 "h2": "7e66bcdf",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -7464,8 +7464,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 113.8,
-"bytes": 569516
+"sec": 114.6,
+"bytes": 573716
 },
 {
 "key": "def",
@@ -7486,7 +7486,7 @@
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
 "sec": 24.8,
-"bytes": 124676
+"bytes": 124796
 },
 {
 "key": "phy",
@@ -7499,22 +7499,22 @@
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 11.3,
-"bytes": 57236
+"sec": 11.2,
+"bytes": 56756
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 52.8,
-"bytes": 264356
+"sec": 52.7,
+"bytes": 263996
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 30.2,
-"bytes": 151436
+"sec": 30.4,
+"bytes": 152756
 },
 {
 "key": "exp",
@@ -7527,8 +7527,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 92.6,
-"bytes": 463676
+"sec": 95.6,
+"bytes": 478676
 },
 {
 "key": "sui",
@@ -7552,8 +7552,8 @@
 "bytes": 99476
 }
 ],
-"sec": 527.5,
-"bytes": 2645344
+"sec": 531.3,
+"bytes": 2665144
 },
 "71": {
 "name": "Infections sexuellement transmissibles",
