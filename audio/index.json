@@ -12090,5 +12090,113 @@
 ],
 "sec": 901.5,
 "bytes": 4514224
+},
+"113": {
+"name": "Syndrome de Guillain-Barré",
+"hash": "5eb853184147",
+"h2": "56b251ef",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 30.8,
+"bytes": 154436
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 95.3,
+"bytes": 477236
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 31.4,
+"bytes": 157316
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 31.2,
+"bytes": 156356
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 33.6,
+"bytes": 168356
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 26.8,
+"bytes": 134756
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 12.8,
+"bytes": 64676
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 74.4,
+"bytes": 372476
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 51.7,
+"bytes": 259076
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 16.3,
+"bytes": 81836
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 110.2,
+"bytes": 551516
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 38.8,
+"bytes": 194396
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 23.1,
+"bytes": 115796
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 22.4,
+"bytes": 112676
+}
+],
+"sec": 598.8,
+"bytes": 3000904
 }
 }
