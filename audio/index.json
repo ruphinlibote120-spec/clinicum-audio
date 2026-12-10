@@ -755,7 +755,7 @@
 "name": "Acidocétose diabétique",
 "hash": "b0a1fc44c9bc",
 "h2": "9e01e1c2",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -768,22 +768,22 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 96.6,
-"bytes": 483356
+"sec": 97.2,
+"bytes": 486716
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
 "sec": 18.4,
-"bytes": 92636
+"bytes": 92516
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 35.8,
-"bytes": 179636
+"sec": 35.9,
+"bytes": 180116
 },
 {
 "key": "cau",
@@ -810,15 +810,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 54.2,
-"bytes": 271556
+"sec": 54.5,
+"bytes": 272876
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 35.9,
-"bytes": 179996
+"sec": 36.0,
+"bytes": 180476
 },
 {
 "key": "exp",
@@ -831,15 +831,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 122.0,
-"bytes": 610676
+"sec": 123.6,
+"bytes": 618716
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 38.9,
-"bytes": 195236
+"sec": 38.8,
+"bytes": 194756
 },
 {
 "key": "pre",
@@ -856,8 +856,8 @@
 "bytes": 112436
 }
 ],
-"sec": 558.3,
-"bytes": 2799664
+"sec": 560.9,
+"bytes": 2812744
 },
 "9": {
 "name": "Insuffisance rénale aiguë",
