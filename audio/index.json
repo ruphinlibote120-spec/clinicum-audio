@@ -4535,14 +4535,14 @@
 "name": "Hypothyroïdie",
 "hash": "61d1eea0858f",
 "h2": "b6df85c6",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 34.0,
-"bytes": 170636
+"sec": 34.1,
+"bytes": 171116
 },
 {
 "key": "pts",
@@ -4562,8 +4562,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 32.9,
-"bytes": 165236
+"sec": 32.7,
+"bytes": 163916
 },
 {
 "key": "cau",
@@ -4577,7 +4577,7 @@
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
 "sec": 20.7,
-"bytes": 103916
+"bytes": 103796
 },
 {
 "key": "ana",
@@ -4611,8 +4611,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 105.1,
-"bytes": 525956
+"sec": 105.8,
+"bytes": 529796
 },
 {
 "key": "sui",
@@ -4636,8 +4636,8 @@
 "bytes": 114956
 }
 ],
-"sec": 535.5,
-"bytes": 2685184
+"sec": 536.1,
+"bytes": 2688064
 },
 "45": {
 "name": "Glomérulonéphrite aiguë (syndrome néphritique)",
