@@ -3779,7 +3779,7 @@
 "name": "Lèpre",
 "hash": "e8755a6ff6b9",
 "h2": "b6866997",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -3792,15 +3792,15 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 98.1,
-"bytes": 490916
+"sec": 97.8,
+"bytes": 489596
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 20.4,
-"bytes": 102356
+"sec": 21.2,
+"bytes": 106556
 },
 {
 "key": "epi",
@@ -3813,8 +3813,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 25.6,
-"bytes": 128636
+"sec": 25.7,
+"bytes": 129116
 },
 {
 "key": "phy",
@@ -3827,8 +3827,8 @@
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 25.6,
-"bytes": 128636
+"sec": 25.5,
+"bytes": 128156
 },
 {
 "key": "cli",
@@ -3855,8 +3855,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 143.0,
-"bytes": 715556
+"sec": 142.8,
+"bytes": 714716
 },
 {
 "key": "sui",
@@ -3869,8 +3869,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 32.8,
-"bytes": 164276
+"sec": 32.7,
+"bytes": 163916
 },
 {
 "key": "ref",
@@ -3880,8 +3880,8 @@
 "bytes": 136196
 }
 ],
-"sec": 734.7,
-"bytes": 3680824
+"sec": 734.9,
+"bytes": 3682504
 },
 "42": {
 "name": "Rhumatisme articulaire aigu et cardiopathie rhumatismale",
