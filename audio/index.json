@@ -14466,5 +14466,113 @@
 ],
 "sec": 322.5,
 "bytes": 1619824
+},
+"135": {
+"name": "Abcès amibien du foie",
+"hash": "fb65b2d0e1c9",
+"h2": "d1a52a93",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 31.3,
+"bytes": 156956
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 67.2,
+"bytes": 336596
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 12.1,
+"bytes": 60836
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 16.3,
+"bytes": 82076
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 10.2,
+"bytes": 51236
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 13.8,
+"bytes": 69716
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 9.9,
+"bytes": 50156
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 26.6,
+"bytes": 133676
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 17.4,
+"bytes": 87596
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 8.2,
+"bytes": 41516
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 46.8,
+"bytes": 234356
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 18.1,
+"bytes": 91196
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 10.8,
+"bytes": 54716
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 16.3,
+"bytes": 81956
+}
+],
+"sec": 305.0,
+"bytes": 1532584
 }
 }
