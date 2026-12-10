@@ -4211,7 +4211,7 @@
 "name": "Goutte",
 "hash": "57018b8df911",
 "h2": "be84c041",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -4224,8 +4224,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 109.6,
-"bytes": 548396
+"sec": 109.4,
+"bytes": 547556
 },
 {
 "key": "def",
@@ -4287,8 +4287,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 90.0,
-"bytes": 450356
+"sec": 89.8,
+"bytes": 449516
 },
 {
 "key": "sui",
@@ -4312,8 +4312,8 @@
 "bytes": 101636
 }
 ],
-"sec": 498.0,
-"bytes": 2497384
+"sec": 497.6,
+"bytes": 2495704
 },
 "35": {
 "name": "Fibrillation atriale",
