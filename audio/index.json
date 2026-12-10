@@ -6263,21 +6263,21 @@
 "name": "Infection néonatale",
 "hash": "d0c2f35bca5d",
 "h2": "0813a4aa",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 34.5,
-"bytes": 173276
+"sec": 34.6,
+"bytes": 173636
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 107.0,
-"bytes": 535676
+"sec": 107.5,
+"bytes": 537956
 },
 {
 "key": "def",
@@ -6290,8 +6290,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 47.8,
-"bytes": 239756
+"sec": 48.4,
+"bytes": 242756
 },
 {
 "key": "cau",
@@ -6325,8 +6325,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 44.6,
-"bytes": 223436
+"sec": 44.5,
+"bytes": 222956
 },
 {
 "key": "exp",
@@ -6339,8 +6339,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 130.3,
-"bytes": 652076
+"sec": 130.1,
+"bytes": 650756
 },
 {
 "key": "sui",
@@ -6364,8 +6364,8 @@
 "bytes": 94676
 }
 ],
-"sec": 653.2,
-"bytes": 3274504
+"sec": 654.1,
+"bytes": 3278344
 },
 "60": {
 "name": "Ictère néonatal",
