@@ -191,28 +191,28 @@
 "name": "Drépanocytose",
 "hash": "19b65a1fb48f",
 "h2": "d5001a70",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 32.2,
-"bytes": 161636
+"sec": 31.6,
+"bytes": 158756
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 105.2,
-"bytes": 526436
+"sec": 105.5,
+"bytes": 527756
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 22.0,
-"bytes": 110636
+"sec": 22.7,
+"bytes": 113996
 },
 {
 "key": "ana",
@@ -225,8 +225,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "04-cli.mp3",
-"sec": 83.5,
-"bytes": 418076
+"sec": 83.4,
+"bytes": 417596
 },
 {
 "key": "dia",
@@ -239,22 +239,22 @@
 "key": "exp",
 "title": "Explorations",
 "file": "06-exp.mp3",
-"sec": 26.2,
-"bytes": 131396
+"sec": 26.3,
+"bytes": 131876
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "07-tt.mp3",
-"sec": 173.3,
-"bytes": 867116
+"sec": 172.6,
+"bytes": 863756
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "08-sui.mp3",
-"sec": 41.4,
-"bytes": 207356
+"sec": 42.4,
+"bytes": 212516
 },
 {
 "key": "ref",
@@ -264,8 +264,8 @@
 "bytes": 138836
 }
 ],
-"sec": 580.3,
-"bytes": 2906120
+"sec": 581.0,
+"bytes": 2909720
 },
 "3": {
 "name": "Infection par le VIH et infections opportunistes",
