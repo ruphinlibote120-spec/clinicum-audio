@@ -12198,5 +12198,113 @@
 ],
 "sec": 598.8,
 "bytes": 3000904
+},
+"114": {
+"name": "Traumatisme crânien",
+"hash": "5b93f561084e",
+"h2": "490dc08d",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 35.6,
+"bytes": 178316
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 120.8,
+"bytes": 604316
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 22.8,
+"bytes": 114596
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 37.3,
+"bytes": 187076
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 24.6,
+"bytes": 123836
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 36.2,
+"bytes": 181316
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 21.7,
+"bytes": 108836
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 74.5,
+"bytes": 372956
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 58.9,
+"bytes": 295196
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 14.8,
+"bytes": 74276
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 139.7,
+"bytes": 699116
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 43.3,
+"bytes": 216956
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 29.0,
+"bytes": 145436
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 30.8,
+"bytes": 154676
+}
+],
+"sec": 690.0,
+"bytes": 3456904
 }
 }
