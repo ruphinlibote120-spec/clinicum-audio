@@ -6155,7 +6155,7 @@
 "name": "Fièvre de Lassa",
 "hash": "3473d814e153",
 "h2": "db243763",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -6168,8 +6168,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 71.6,
-"bytes": 358676
+"sec": 71.7,
+"bytes": 359156
 },
 {
 "key": "def",
@@ -6231,8 +6231,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 101.2,
-"bytes": 506636
+"sec": 102.0,
+"bytes": 510476
 },
 {
 "key": "sui",
@@ -6256,8 +6256,8 @@
 "bytes": 99236
 }
 ],
-"sec": 568.6,
-"bytes": 2850064
+"sec": 569.5,
+"bytes": 2854384
 },
 "59": {
 "name": "Infection néonatale",
