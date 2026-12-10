@@ -1,6 +1,6 @@
 {
  "v": 1,
- "maj": "2026-11-28",
+ "maj": "2026-12-10",
  "format": "MP4 720x1280, 20 images/s",
  "items": [
   {
@@ -112,6 +112,76 @@
    "d": 14,
    "s": "faite",
    "n": "Nouveau terme ajouté au dictionnaire ; à valider médicalement"
+  },
+  {
+   "id": "a201",
+   "t": "Fracture transversale",
+   "r": "Membres",
+   "f": "a201.mp4",
+   "b": 430530,
+   "d": 13,
+   "s": "faite",
+   "n": "Trait perpendiculaire à l’axe de l’os, par flexion en trois points ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a202",
+   "t": "Fracture oblique",
+   "r": "Membres",
+   "f": "a202.mp4",
+   "b": 442512,
+   "d": 13,
+   "s": "faite",
+   "n": "Trait en biseau, flexion avec compression ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a203",
+   "t": "Fracture spiroïde",
+   "r": "Membres",
+   "f": "a203.mp4",
+   "b": 417401,
+   "d": 13,
+   "s": "faite",
+   "n": "Trait hélicoïdal, par torsion ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a204",
+   "t": "Fracture comminutive",
+   "r": "Membres",
+   "f": "a204.mp4",
+   "b": 474444,
+   "d": 13,
+   "s": "faite",
+   "n": "Plus de deux fragments, choc de forte énergie ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a205",
+   "t": "Fracture en bois vert",
+   "r": "Membres",
+   "f": "a205.mp4",
+   "b": 438819,
+   "d": 13,
+   "s": "faite",
+   "n": "Fracture incomplète de l’enfant, un seul cortex rompu ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a206",
+   "t": "Tassement vertébral",
+   "r": "Membres",
+   "f": "a206.mp4",
+   "b": 424419,
+   "d": 13,
+   "s": "faite",
+   "n": "Écrasement du corps vertébral en coin, charge axiale ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a207",
+   "t": "Fracture par arrachement",
+   "r": "Membres",
+   "f": "a207.mp4",
+   "b": 385009,
+   "d": 13,
+   "s": "faite",
+   "n": "Fragment osseux arraché par un tendon ; validée par l’auteur ; à valider médicalement"
   }
  ]
 }
