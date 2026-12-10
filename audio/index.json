@@ -11982,5 +11982,113 @@
 ],
 "sec": 338.1,
 "bytes": 1698664
+},
+"181": {
+"name": "Diabète de type 1",
+"hash": "06240124e609",
+"h2": "22225057",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 33.1,
+"bytes": 165956
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 95.4,
+"bytes": 477356
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 14.1,
+"bytes": 70916
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 17.1,
+"bytes": 86276
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 13.3,
+"bytes": 67196
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 13.0,
+"bytes": 65756
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 7.0,
+"bytes": 35396
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 40.0,
+"bytes": 200756
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 23.6,
+"bytes": 118676
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 10.2,
+"bytes": 51716
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 53.5,
+"bytes": 267836
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 19.7,
+"bytes": 98996
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 11.0,
+"bytes": 55556
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 12.7,
+"bytes": 63836
+}
+],
+"sec": 363.7,
+"bytes": 1826224
 }
 }
