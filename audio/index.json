@@ -2159,21 +2159,21 @@
 "name": "Choléra",
 "hash": "8d728f7b286a",
 "h2": "34ee580d",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 31.8,
-"bytes": 159596
+"sec": 31.9,
+"bytes": 159956
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 80.9,
-"bytes": 404996
+"sec": 81.0,
+"bytes": 405356
 },
 {
 "key": "def",
@@ -2200,8 +2200,8 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 43.6,
-"bytes": 218756
+"sec": 43.5,
+"bytes": 217916
 },
 {
 "key": "ana",
@@ -2214,15 +2214,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 93.1,
-"bytes": 466196
+"sec": 93.6,
+"bytes": 468356
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 48.8,
-"bytes": 244436
+"sec": 48.6,
+"bytes": 243596
 },
 {
 "key": "exp",
@@ -2235,8 +2235,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 146.2,
-"bytes": 731276
+"sec": 148.0,
+"bytes": 740276
 },
 {
 "key": "sui",
@@ -2249,8 +2249,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 46.4,
-"bytes": 232556
+"sec": 46.6,
+"bytes": 233756
 },
 {
 "key": "ref",
@@ -2260,8 +2260,8 @@
 "bytes": 136916
 }
 ],
-"sec": 723.9,
-"bytes": 3626704
+"sec": 726.3,
+"bytes": 3638104
 },
 "22": {
 "name": "Rougeole",
