@@ -16734,5 +16734,113 @@
 ],
 "sec": 341.2,
 "bytes": 1714024
+},
+"156": {
+"name": "Cardiopathies congénitales",
+"hash": "e2f7331e6b07",
+"h2": "666c6c2e",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 35.1,
+"bytes": 176276
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 76.3,
+"bytes": 382196
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 12.9,
+"bytes": 65036
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 15.0,
+"bytes": 75476
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 14.8,
+"bytes": 74636
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 14.3,
+"bytes": 71876
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 10.2,
+"bytes": 51356
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 32.7,
+"bytes": 163796
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 14.2,
+"bytes": 71756
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 7.3,
+"bytes": 36836
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 42.7,
+"bytes": 214196
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 18.8,
+"bytes": 94556
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 13.2,
+"bytes": 66596
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 14.3,
+"bytes": 71876
+}
+],
+"sec": 321.8,
+"bytes": 1616464
 }
 }
