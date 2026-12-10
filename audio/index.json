@@ -6911,7 +6911,7 @@
 "name": "Anémie du nourrisson et de l’enfant",
 "hash": "4f8bd0103a97",
 "h2": "e3fc2ff8",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -6924,8 +6924,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 118.1,
-"bytes": 591116
+"sec": 116.8,
+"bytes": 584636
 },
 {
 "key": "def",
@@ -6945,8 +6945,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 21.3,
-"bytes": 107036
+"sec": 21.6,
+"bytes": 108356
 },
 {
 "key": "phy",
@@ -6987,8 +6987,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 96.3,
-"bytes": 481916
+"sec": 100.7,
+"bytes": 504116
 },
 {
 "key": "sui",
@@ -7001,8 +7001,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 25.5,
-"bytes": 127796
+"sec": 25.2,
+"bytes": 126596
 },
 {
 "key": "ref",
@@ -7012,8 +7012,8 @@
 "bytes": 124076
 }
 ],
-"sec": 519.7,
-"bytes": 2606464
+"sec": 522.8,
+"bytes": 2622304
 },
 "66": {
 "name": "Retard de croissance de l’enfant",
