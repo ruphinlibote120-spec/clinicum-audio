@@ -1187,7 +1187,7 @@
 "name": "Cirrhose et ses complications",
 "hash": "e829fc7f62e6",
 "h2": "0085f931",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -1200,8 +1200,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 108.8,
-"bytes": 544796
+"sec": 109.5,
+"bytes": 547796
 },
 {
 "key": "def",
@@ -1228,8 +1228,8 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 30.7,
-"bytes": 154196
+"sec": 31.8,
+"bytes": 159356
 },
 {
 "key": "ana",
@@ -1250,7 +1250,7 @@
 "title": "Diagnostic",
 "file": "08-dia.mp3",
 "sec": 49.0,
-"bytes": 245756
+"bytes": 245396
 },
 {
 "key": "exp",
@@ -1270,8 +1270,8 @@
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 36.4,
-"bytes": 182396
+"sec": 36.1,
+"bytes": 181196
 },
 {
 "key": "pre",
@@ -1288,8 +1288,8 @@
 "bytes": 116516
 }
 ],
-"sec": 582.6,
-"bytes": 2921224
+"sec": 584.1,
+"bytes": 2927824
 },
 "13": {
 "name": "Hépatites virales",
