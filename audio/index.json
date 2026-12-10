@@ -13926,5 +13926,113 @@
 ],
 "sec": 414.8,
 "bytes": 2081104
+},
+"130": {
+"name": "Cryptococcose",
+"hash": "d5b9189c3b12",
+"h2": "754d3281",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 36.6,
+"bytes": 183476
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 90.4,
+"bytes": 452636
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 15.7,
+"bytes": 78956
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 18.8,
+"bytes": 94316
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 12.8,
+"bytes": 64556
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 17.3,
+"bytes": 87116
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 9.7,
+"bytes": 49076
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 39.1,
+"bytes": 196196
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 19.9,
+"bytes": 100196
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 11.1,
+"bytes": 56156
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 62.2,
+"bytes": 311636
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 20.9,
+"bytes": 105116
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 16.8,
+"bytes": 84596
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 15.7,
+"bytes": 78956
+}
+],
+"sec": 387.0,
+"bytes": 1942984
 }
 }
