@@ -2591,7 +2591,7 @@
 "name": "Épilepsie et état de mal épileptique",
 "hash": "357f32476e75",
 "h2": "5df6f45a",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -2604,8 +2604,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 116.0,
-"bytes": 580556
+"sec": 116.2,
+"bytes": 581396
 },
 {
 "key": "def",
@@ -2618,8 +2618,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 43.3,
-"bytes": 216956
+"sec": 43.8,
+"bytes": 219476
 },
 {
 "key": "cau",
@@ -2647,7 +2647,7 @@
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
 "sec": 62.5,
-"bytes": 312836
+"bytes": 313316
 },
 {
 "key": "dia",
@@ -2667,8 +2667,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 135.0,
-"bytes": 675356
+"sec": 137.6,
+"bytes": 688556
 },
 {
 "key": "sui",
@@ -2692,8 +2692,8 @@
 "bytes": 109436
 }
 ],
-"sec": 606.9,
-"bytes": 3040984
+"sec": 610.2,
+"bytes": 3058024
 },
 "26": {
 "name": "Pré-éclampsie et éclampsie",
