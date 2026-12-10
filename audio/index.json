@@ -351,21 +351,21 @@
 "name": "Tuberculose",
 "hash": "7815c97d0d76",
 "h2": "1a2c398f",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 35.8,
-"bytes": 179636
+"sec": 43.6,
+"bytes": 218396
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 95.8,
-"bytes": 479396
+"sec": 98.5,
+"bytes": 492956
 },
 {
 "key": "def",
@@ -385,8 +385,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "04-cli.mp3",
-"sec": 80.4,
-"bytes": 402356
+"sec": 80.1,
+"bytes": 401036
 },
 {
 "key": "dia",
@@ -406,8 +406,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "07-tt.mp3",
-"sec": 166.7,
-"bytes": 833876
+"sec": 186.3,
+"bytes": 932036
 },
 {
 "key": "sui",
@@ -424,8 +424,8 @@
 "bytes": 139316
 }
 ],
-"sec": 584.7,
-"bytes": 2928200
+"sec": 614.5,
+"bytes": 3077360
 },
 "5": {
 "name": "Hypertension artérielle",
