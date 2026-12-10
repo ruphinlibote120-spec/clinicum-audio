@@ -13818,5 +13818,113 @@
 ],
 "sec": 413.5,
 "bytes": 2074984
+},
+"129": {
+"name": "COVID-19",
+"hash": "03ccf18b807e",
+"h2": "99dfaa7c",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 34.8,
+"bytes": 174476
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 101.2,
+"bytes": 506276
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 17.1,
+"bytes": 86276
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 25.1,
+"bytes": 125996
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 12.3,
+"bytes": 61796
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 17.6,
+"bytes": 88436
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 10.4,
+"bytes": 52676
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 41.7,
+"bytes": 208916
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 22.8,
+"bytes": 114596
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 8.5,
+"bytes": 42836
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 59.0,
+"bytes": 295436
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 25.4,
+"bytes": 127316
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 16.9,
+"bytes": 85316
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 22.0,
+"bytes": 110756
+}
+],
+"sec": 414.8,
+"bytes": 2081104
 }
 }
