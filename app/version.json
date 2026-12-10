@@ -1,9 +1,9 @@
 {
- "versionCode": 557,
- "versionName": "1.557",
+ "versionCode": 558,
+ "versionName": "1.558",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17229689,
- "sha256": "459e796a6a796bbf4c502f48efd8bd627db4e245dc04d374164479414477071b",
- "notes": "Dictionnaire : 123 termes de chirurgie ajoutés (séances du jury 1 à 5) et fiches de chirurgie complétées ; « Larrey et Verneuil » corrigé.",
+ "size": 17290265,
+ "sha256": "dc85c9e17a36f120e7bef3b7aa9cd71cb356cf0d0b5314144ab6a35de4dc4ce3",
+ "notes": "Attelle de Braun : deux photographies ajoutées aux fiches du fémur et du bassin.",
  "date": "2026-12-10"
 }
