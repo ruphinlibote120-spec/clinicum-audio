@@ -13062,5 +13062,113 @@
 ],
 "sec": 636.5,
 "bytes": 3189784
+},
+"122": {
+"name": "Maladie à virus Marburg",
+"hash": "ac01f19a666a",
+"h2": "7e4c4392",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 34.7,
+"bytes": 174116
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 85.5,
+"bytes": 428276
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 13.0,
+"bytes": 65396
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 34.5,
+"bytes": 172916
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 11.6,
+"bytes": 58556
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 17.3,
+"bytes": 86996
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 10.9,
+"bytes": 55196
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 45.4,
+"bytes": 227276
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 28.7,
+"bytes": 143876
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 11.4,
+"bytes": 57596
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 58.5,
+"bytes": 293156
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 25.4,
+"bytes": 127676
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 15.8,
+"bytes": 79796
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 17.3,
+"bytes": 86996
+}
+],
+"sec": 410.0,
+"bytes": 2057824
 }
 }
