@@ -431,42 +431,42 @@
 "name": "Hypertension artérielle",
 "hash": "ab0ef751f0da",
 "h2": "f67a3c87",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 38.7,
-"bytes": 194156
+"sec": 40.1,
+"bytes": 200996
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 123.7,
-"bytes": 619076
+"sec": 123.9,
+"bytes": 620036
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 29.1,
-"bytes": 146276
+"sec": 28.9,
+"bytes": 144956
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 46.4,
-"bytes": 232676
+"sec": 46.3,
+"bytes": 231836
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 34.3,
-"bytes": 172076
+"sec": 34.7,
+"bytes": 174236
 },
 {
 "key": "phy",
@@ -480,7 +480,7 @@
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
 "sec": 15.5,
-"bytes": 78236
+"bytes": 78116
 },
 {
 "key": "cli",
@@ -500,15 +500,15 @@
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 20.9,
-"bytes": 105116
+"sec": 20.7,
+"bytes": 103796
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 162.6,
-"bytes": 813476
+"sec": 165.5,
+"bytes": 827996
 },
 {
 "key": "sui",
@@ -532,8 +532,8 @@
 "bytes": 147476
 }
 ],
-"sec": 713.0,
-"bytes": 3572704
+"sec": 717.4,
+"bytes": 3593584
 },
 "6": {
 "name": "Insuffisance cardiaque",
