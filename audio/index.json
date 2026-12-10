@@ -16302,5 +16302,113 @@
 ],
 "sec": 394.9,
 "bytes": 1981744
+},
+"152": {
+"name": "Cardiomyopathie du péripartum",
+"hash": "e66e6cd630d6",
+"h2": "d6c296dd",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 38.4,
+"bytes": 192476
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 90.4,
+"bytes": 452756
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 13.8,
+"bytes": 69476
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 24.2,
+"bytes": 121556
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 14.9,
+"bytes": 74876
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 13.4,
+"bytes": 67676
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 10.9,
+"bytes": 54836
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 35.0,
+"bytes": 175556
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 20.9,
+"bytes": 105236
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 8.1,
+"bytes": 41156
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 49.1,
+"bytes": 246236
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 26.1,
+"bytes": 131036
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 13.5,
+"bytes": 67796
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 13.6,
+"bytes": 68756
+}
+],
+"sec": 372.3,
+"bytes": 1869424
 }
 }
