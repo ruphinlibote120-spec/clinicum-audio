@@ -2915,7 +2915,7 @@
 "name": "Bronchopneumopathie chronique obstructive (BPCO)",
 "hash": "73dff83a6b0a",
 "h2": "7ee79590",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -2928,22 +2928,22 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 123.2,
-"bytes": 616436
+"sec": 122.3,
+"bytes": 612116
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 24.9,
-"bytes": 124916
+"sec": 24.8,
+"bytes": 124436
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 35.9,
-"bytes": 179996
+"sec": 36.0,
+"bytes": 180476
 },
 {
 "key": "cau",
@@ -2956,15 +2956,15 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 30.2,
-"bytes": 151796
+"sec": 30.3,
+"bytes": 152156
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 13.5,
-"bytes": 68036
+"sec": 13.7,
+"bytes": 68876
 },
 {
 "key": "cli",
@@ -2991,8 +2991,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 98.7,
-"bytes": 494036
+"sec": 99.0,
+"bytes": 495356
 },
 {
 "key": "sui",
@@ -3016,8 +3016,8 @@
 "bytes": 114956
 }
 ],
-"sec": 554.3,
-"bytes": 2778664
+"sec": 554.0,
+"bytes": 2776864
 },
 "29": {
 "name": "Hémorragie du post-partum",
