@@ -10583,7 +10583,7 @@
 "name": "Cancer de l’œsophage",
 "hash": "d914fa2cd775",
 "h2": "cba12950",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -10596,8 +10596,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 121.7,
-"bytes": 609236
+"sec": 123.1,
+"bytes": 615956
 },
 {
 "key": "def",
@@ -10625,7 +10625,7 @@
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
 "sec": 19.6,
-"bytes": 98636
+"bytes": 98756
 },
 {
 "key": "ana",
@@ -10645,8 +10645,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 30.6,
-"bytes": 153716
+"sec": 30.5,
+"bytes": 153236
 },
 {
 "key": "exp",
@@ -10659,15 +10659,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 84.7,
-"bytes": 423836
+"sec": 84.5,
+"bytes": 422996
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
 "sec": 33.8,
-"bytes": 169556
+"bytes": 169676
 },
 {
 "key": "pre",
@@ -10684,8 +10684,8 @@
 "bytes": 116636
 }
 ],
-"sec": 532.6,
-"bytes": 2671024
+"sec": 533.7,
+"bytes": 2676664
 },
 "100": {
 "name": "Cancer de la prostate",
