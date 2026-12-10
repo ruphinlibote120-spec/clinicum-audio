@@ -1,9 +1,9 @@
 {
- "versionCode": 567,
- "versionName": "1.567",
+ "versionCode": 568,
+ "versionName": "1.568",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17400681,
- "sha256": "d999efbda965065f44f740424fef6a83ce13615e5e14e63e9e5ff336f3c8ef65",
- "notes": "ECG : nouveau chapitre « Blocs et conduction » (dysfonction sinusale, blocs auriculo-ventriculaires, blocs de branche, hémiblocs, avec 15 tracés dessinés).",
+ "size": 17405765,
+ "sha256": "aff311ec592bc68770d9ed17c446c32f3e7a0c2c50fb1ad61500e52d02dddd4b",
+ "notes": "ECG : nouveau chapitre « Ischémie et infarctus » (territoires, sus-décalage, sous-décalage, De Winter, Wellens, tronc commun, Sgarbossa, onde Q, conduite ; 10 tracés dessinés).",
  "date": "2026-12-10"
 }
