@@ -2375,21 +2375,21 @@
 "name": "Syndrome coronarien aigu",
 "hash": "ba78bd3dd23e",
 "h2": "686771e4",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 33.1,
-"bytes": 165956
+"sec": 33.7,
+"bytes": 168956
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 113.0,
-"bytes": 565556
+"sec": 113.4,
+"bytes": 567716
 },
 {
 "key": "def",
@@ -2451,15 +2451,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 143.1,
-"bytes": 716276
+"sec": 145.7,
+"bytes": 728996
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 38.5,
-"bytes": 192956
+"sec": 38.2,
+"bytes": 191636
 },
 {
 "key": "pre",
@@ -2476,8 +2476,8 @@
 "bytes": 107756
 }
 ],
-"sec": 633.9,
-"bytes": 3176104
+"sec": 637.2,
+"bytes": 3192664
 },
 "24": {
 "name": "Asthme",
