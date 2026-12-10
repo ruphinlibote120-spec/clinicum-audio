@@ -6479,7 +6479,7 @@
 "name": "Détresse respiratoire du nouveau-né",
 "hash": "75232249ad00",
 "h2": "c09f324e",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -6492,8 +6492,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 115.1,
-"bytes": 576236
+"sec": 116.1,
+"bytes": 580916
 },
 {
 "key": "def",
@@ -6513,8 +6513,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 27.0,
-"bytes": 135716
+"sec": 27.5,
+"bytes": 137876
 },
 {
 "key": "phy",
@@ -6534,15 +6534,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 46.7,
-"bytes": 234116
+"sec": 46.8,
+"bytes": 234596
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 30.7,
-"bytes": 154076
+"sec": 30.8,
+"bytes": 154436
 },
 {
 "key": "exp",
@@ -6555,8 +6555,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 118.3,
-"bytes": 591956
+"sec": 118.4,
+"bytes": 592436
 },
 {
 "key": "sui",
@@ -6569,8 +6569,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 21.8,
-"bytes": 109676
+"sec": 22.1,
+"bytes": 110876
 },
 {
 "key": "ref",
@@ -6580,8 +6580,8 @@
 "bytes": 138356
 }
 ],
-"sec": 563.3,
-"bytes": 2824384
+"sec": 565.4,
+"bytes": 2833744
 },
 "62": {
 "name": "Bronchiolite du nourrisson",
