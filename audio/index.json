@@ -3239,7 +3239,7 @@
 "name": "Envenimation par morsure de serpent",
 "hash": "cefc7c3f7069",
 "h2": "2442faee",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -3252,8 +3252,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 110.2,
-"bytes": 551276
+"sec": 110.1,
+"bytes": 550916
 },
 {
 "key": "def",
@@ -3280,8 +3280,8 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 26.6,
-"bytes": 133316
+"sec": 28.1,
+"bytes": 140996
 },
 {
 "key": "ana",
@@ -3301,29 +3301,29 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 49.1,
-"bytes": 246236
+"sec": 53.1,
+"bytes": 266276
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 16.9,
-"bytes": 85196
+"sec": 18.5,
+"bytes": 92996
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 142.3,
-"bytes": 711836
+"sec": 147.5,
+"bytes": 737876
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 33.4,
-"bytes": 167396
+"sec": 34.9,
+"bytes": 175076
 },
 {
 "key": "pre",
@@ -3340,8 +3340,8 @@
 "bytes": 117356
 }
 ],
-"sec": 650.8,
-"bytes": 3260944
+"sec": 664.5,
+"bytes": 3329824
 },
 "32": {
 "name": "Intoxication aux organophosphorés",
