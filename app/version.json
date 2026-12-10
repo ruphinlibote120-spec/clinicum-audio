@@ -1,9 +1,9 @@
 {
- "versionCode": 556,
- "versionName": "1.556",
+ "versionCode": 557,
+ "versionName": "1.557",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17229682,
- "sha256": "4d0f6fe702faad50be9adb3b0992679e3dbcaab0cabca4b22386bbaa2f3fd182",
+ "size": 17229689,
+ "sha256": "459e796a6a796bbf4c502f48efd8bd627db4e245dc04d374164479414477071b",
  "notes": "Dictionnaire : 123 termes de chirurgie ajoutés (séances du jury 1 à 5) et fiches de chirurgie complétées ; « Larrey et Verneuil » corrigé.",
  "date": "2026-12-10"
 }
