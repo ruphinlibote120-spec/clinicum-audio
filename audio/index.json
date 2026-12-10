@@ -1511,21 +1511,21 @@
 "name": "Fièvre typhoïde",
 "hash": "b895f4d9e8bd",
 "h2": "4452fe57",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 35.6,
-"bytes": 178796
+"sec": 35.7,
+"bytes": 179156
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 82.6,
-"bytes": 413756
+"sec": 82.4,
+"bytes": 412436
 },
 {
 "key": "def",
@@ -1538,8 +1538,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 54.8,
-"bytes": 274436
+"sec": 54.9,
+"bytes": 274916
 },
 {
 "key": "cau",
@@ -1587,8 +1587,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 155.1,
-"bytes": 776036
+"sec": 154.4,
+"bytes": 772676
 },
 {
 "key": "sui",
@@ -1612,8 +1612,8 @@
 "bytes": 129356
 }
 ],
-"sec": 786.6,
-"bytes": 3940024
+"sec": 785.9,
+"bytes": 3936184
 },
 "16": {
 "name": "Méningites",
