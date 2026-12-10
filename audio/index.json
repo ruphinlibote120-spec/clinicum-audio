@@ -5615,7 +5615,7 @@
 "name": "Choc anaphylactique",
 "hash": "162bb06f0151",
 "h2": "a15e8aef",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -5628,8 +5628,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 97.2,
-"bytes": 486596
+"sec": 97.1,
+"bytes": 486236
 },
 {
 "key": "def",
@@ -5691,8 +5691,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 113.6,
-"bytes": 568796
+"sec": 115.8,
+"bytes": 579356
 },
 {
 "key": "sui",
@@ -5716,8 +5716,8 @@
 "bytes": 94556
 }
 ],
-"sec": 519.5,
-"bytes": 2605504
+"sec": 521.6,
+"bytes": 2615704
 },
 "54": {
 "name": "Arrêt cardiaque et réanimation cardiopulmonaire",
