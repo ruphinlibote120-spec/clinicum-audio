@@ -4427,7 +4427,7 @@
 "name": "Hypoglycémie",
 "hash": "e3f46b457d60",
 "h2": "064a6912",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -4461,8 +4461,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 31.9,
-"bytes": 160196
+"sec": 31.8,
+"bytes": 159356
 },
 {
 "key": "phy",
@@ -4482,8 +4482,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 46.2,
-"bytes": 231716
+"sec": 46.3,
+"bytes": 232196
 },
 {
 "key": "dia",
@@ -4510,8 +4510,8 @@
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 24.7,
-"bytes": 123956
+"sec": 24.6,
+"bytes": 123596
 },
 {
 "key": "pre",
@@ -4528,8 +4528,8 @@
 "bytes": 98276
 }
 ],
-"sec": 491.7,
-"bytes": 2466064
+"sec": 491.6,
+"bytes": 2465344
 },
 "44": {
 "name": "Hypothyroïdie",
