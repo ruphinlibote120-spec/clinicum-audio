@@ -9395,7 +9395,7 @@
 "name": "Ulcère de Buruli",
 "hash": "ca6ac745809d",
 "h2": "ec9b13a5",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -9408,8 +9408,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 83.5,
-"bytes": 418076
+"sec": 83.6,
+"bytes": 418436
 },
 {
 "key": "def",
@@ -9457,8 +9457,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 48.6,
-"bytes": 243596
+"sec": 51.9,
+"bytes": 259796
 },
 {
 "key": "exp",
@@ -9471,8 +9471,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 87.2,
-"bytes": 436676
+"sec": 90.1,
+"bytes": 451196
 },
 {
 "key": "sui",
@@ -9496,8 +9496,8 @@
 "bytes": 110156
 }
 ],
-"sec": 578.8,
-"bytes": 2901664
+"sec": 585.1,
+"bytes": 2932744
 },
 "89": {
 "name": "Onchocercose",
