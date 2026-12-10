@@ -2483,7 +2483,7 @@
 "name": "Asthme",
 "hash": "9b4a0a8a1548",
 "h2": "a88f5d00",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -2496,8 +2496,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 104.6,
-"bytes": 523316
+"sec": 104.7,
+"bytes": 524276
 },
 {
 "key": "def",
@@ -2559,8 +2559,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 95.2,
-"bytes": 476396
+"sec": 94.8,
+"bytes": 474356
 },
 {
 "key": "sui",
@@ -2584,8 +2584,8 @@
 "bytes": 117836
 }
 ],
-"sec": 532.6,
-"bytes": 2669344
+"sec": 532.3,
+"bytes": 2668264
 },
 "25": {
 "name": "Épilepsie et état de mal épileptique",
