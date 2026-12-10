@@ -7775,7 +7775,7 @@
 "name": "Rupture prématurée des membranes",
 "hash": "0ad8c62b778f",
 "h2": "34359f3c",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -7788,8 +7788,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 108.8,
-"bytes": 544796
+"sec": 111.5,
+"bytes": 557996
 },
 {
 "key": "def",
@@ -7816,7 +7816,7 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 19.7,
+"sec": 19.6,
 "bytes": 98756
 },
 {
@@ -7837,8 +7837,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 29.4,
-"bytes": 147596
+"sec": 29.2,
+"bytes": 146756
 },
 {
 "key": "exp",
@@ -7851,8 +7851,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 97.1,
-"bytes": 485996
+"sec": 98.4,
+"bytes": 492716
 },
 {
 "key": "sui",
@@ -7876,8 +7876,8 @@
 "bytes": 118196
 }
 ],
-"sec": 502.5,
-"bytes": 2519704
+"sec": 506.2,
+"bytes": 2538784
 },
 "74": {
 "name": "Placenta prævia et hématome rétroplacentaire",
