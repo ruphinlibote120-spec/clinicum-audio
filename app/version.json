@@ -1,9 +1,9 @@
 {
- "versionCode": 559,
- "versionName": "1.559",
+ "versionCode": 560,
+ "versionName": "1.560",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17290838,
- "sha256": "aa07f5c8d9be8d874be3f411f34d9cf76c804f37bd3e1a5461931a6e36412c81",
- "notes": "Dictionnaire nettoyé (7 doublons fusionnés, 31 définitions développées) et faute corrigée : traction de Bryant.",
+ "size": 17294679,
+ "sha256": "20832e28fcee3d614e12e271783de0a04d49ee01e728543570bcb3ed5f0e092a",
+ "notes": "Dictionnaire : « À retenir » et équivalents anglais ajoutés pour les termes de chirurgie.",
  "date": "2026-12-10"
 }
