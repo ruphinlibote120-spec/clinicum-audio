@@ -10475,7 +10475,7 @@
 "name": "Cancer du sein",
 "hash": "fe3799138fcc",
 "h2": "ee56e058",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -10488,8 +10488,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 104.4,
-"bytes": 522716
+"sec": 103.8,
+"bytes": 519716
 },
 {
 "key": "def",
@@ -10502,15 +10502,15 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 45.8,
-"bytes": 229676
+"sec": 46.0,
+"bytes": 230516
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 22.3,
-"bytes": 111836
+"sec": 22.4,
+"bytes": 112676
 },
 {
 "key": "phy",
@@ -10551,8 +10551,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 93.6,
-"bytes": 468596
+"sec": 92.8,
+"bytes": 464756
 },
 {
 "key": "sui",
@@ -10572,12 +10572,12 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 20.6,
-"bytes": 103436
+"sec": 20.7,
+"bytes": 104276
 }
 ],
-"sec": 526.4,
-"bytes": 2639704
+"sec": 525.4,
+"bytes": 2635384
 },
 "99": {
 "name": "Cancer de l’œsophage",
