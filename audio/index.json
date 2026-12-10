@@ -271,7 +271,7 @@
 "name": "Infection par le VIH et infections opportunistes",
 "hash": "a8325c62dba4",
 "h2": "aabd1d40",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -284,50 +284,50 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 96.9,
-"bytes": 485156
+"sec": 98.3,
+"bytes": 491996
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 29.1,
-"bytes": 145916
+"sec": 29.4,
+"bytes": 147596
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "03-ana.mp3",
 "sec": 22.3,
-"bytes": 112196
+"bytes": 111836
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "04-cli.mp3",
-"sec": 108.1,
-"bytes": 540836
+"sec": 109.2,
+"bytes": 546356
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "05-dia.mp3",
-"sec": 77.8,
-"bytes": 389276
+"sec": 79.5,
+"bytes": 398276
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "06-exp.mp3",
-"sec": 32.3,
-"bytes": 161876
+"sec": 33.3,
+"bytes": 167036
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "07-tt.mp3",
-"sec": 184.4,
-"bytes": 922556
+"sec": 190.6,
+"bytes": 953636
 },
 {
 "key": "sui",
@@ -340,12 +340,12 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "09-ref.mp3",
-"sec": 27.8,
-"bytes": 139676
+"sec": 27.6,
+"bytes": 138476
 }
 ],
-"sec": 655.1,
-"bytes": 3280640
+"sec": 666.6,
+"bytes": 3338360
 },
 "4": {
 "name": "Tuberculose",
