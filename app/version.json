@@ -1,9 +1,9 @@
 {
- "versionCode": 561,
- "versionName": "1.561",
+ "versionCode": 562,
+ "versionName": "1.562",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17295236,
- "sha256": "282c8c91433edb901c685b6a68fa5176e14e6eb241f06a65409453110850677c",
- "notes": "Dictionnaire : classifications des fractures ouvertes, incisions de Jalaguier et Pfannenstiel, mésorchium, signe de Rovsing.",
+ "size": 17362495,
+ "sha256": "c9a3d573e207b2ddd8b6dec4cd3b44822c1fa37ba3fc7d6fd7542869f7d39974",
+ "notes": "Séances du jury : rubrique dans chaque fiche de chirurgie, quiz des questions du jury et quiz de cas cliniques avec choix du diagnostic.",
  "date": "2026-12-10"
 }
