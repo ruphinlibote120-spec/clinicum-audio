@@ -1835,7 +1835,7 @@
 "name": "Pneumonie communautaire",
 "hash": "ed8e114ed51c",
 "h2": "67bc9f9d",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -1848,8 +1848,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 104.2,
-"bytes": 521396
+"sec": 105.1,
+"bytes": 525956
 },
 {
 "key": "def",
@@ -1883,8 +1883,8 @@
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 15.3,
-"bytes": 77276
+"sec": 15.4,
+"bytes": 77636
 },
 {
 "key": "cli",
@@ -1911,15 +1911,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 131.6,
-"bytes": 658436
+"sec": 132.2,
+"bytes": 661436
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 38.2,
-"bytes": 191636
+"sec": 38.5,
+"bytes": 192956
 },
 {
 "key": "pre",
@@ -1936,8 +1936,8 @@
 "bytes": 141836
 }
 ],
-"sec": 655.3,
-"bytes": 3284464
+"sec": 657.2,
+"bytes": 3293704
 },
 "19": {
 "name": "Sepsis et choc septique",
