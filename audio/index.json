@@ -1943,7 +1943,7 @@
 "name": "Sepsis et choc septique",
 "hash": "ca730a48822c",
 "h2": "cb4b9114",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -1956,8 +1956,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 103.7,
-"bytes": 519116
+"sec": 103.5,
+"bytes": 517796
 },
 {
 "key": "def",
@@ -1977,36 +1977,36 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 31.2,
-"bytes": 156356
+"sec": 31.3,
+"bytes": 157196
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 39.6,
-"bytes": 198596
+"sec": 41.6,
+"bytes": 208436
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 17.1,
-"bytes": 86156
+"sec": 17.2,
+"bytes": 86636
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 76.1,
-"bytes": 381236
+"sec": 75.8,
+"bytes": 379436
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
 "sec": 61.7,
-"bytes": 309236
+"bytes": 308756
 },
 {
 "key": "exp",
@@ -2019,15 +2019,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 146.6,
-"bytes": 733316
+"sec": 147.8,
+"bytes": 739316
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 42.9,
-"bytes": 215036
+"sec": 42.6,
+"bytes": 213716
 },
 {
 "key": "pre",
@@ -2044,8 +2044,8 @@
 "bytes": 102836
 }
 ],
-"sec": 703.4,
-"bytes": 3524944
+"sec": 706.0,
+"bytes": 3537184
 },
 "20": {
 "name": "Maladie à virus Ebola",
