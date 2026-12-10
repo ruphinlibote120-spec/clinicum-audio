@@ -1727,14 +1727,14 @@
 "name": "Accident vasculaire cérébral",
 "hash": "6e6a2d1635d0",
 "h2": "bdfacb58",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 41.7,
-"bytes": 209036
+"sec": 41.8,
+"bytes": 209516
 },
 {
 "key": "pts",
@@ -1782,15 +1782,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 76.2,
-"bytes": 381716
+"sec": 76.3,
+"bytes": 382076
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 48.3,
-"bytes": 242156
+"sec": 48.2,
+"bytes": 241796
 },
 {
 "key": "exp",
@@ -1803,8 +1803,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 191.3,
-"bytes": 957236
+"sec": 192.3,
+"bytes": 961916
 },
 {
 "key": "sui",
@@ -1828,8 +1828,8 @@
 "bytes": 123476
 }
 ],
-"sec": 774.6,
-"bytes": 3881464
+"sec": 775.7,
+"bytes": 3886624
 },
 "18": {
 "name": "Pneumonie communautaire",
