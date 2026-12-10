@@ -12954,5 +12954,113 @@
 ],
 "sec": 614.4,
 "bytes": 3079984
+},
+"121": {
+"name": "Angine et otite moyenne aiguë",
+"hash": "b8f808c2ddfd",
+"h2": "807abd6b",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 30.1,
+"bytes": 151076
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 91.9,
+"bytes": 459956
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 24.5,
+"bytes": 123116
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 39.4,
+"bytes": 197276
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 40.1,
+"bytes": 200876
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 25.9,
+"bytes": 130196
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 13.4,
+"bytes": 67556
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 78.0,
+"bytes": 390596
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 43.8,
+"bytes": 219596
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 16.0,
+"bytes": 80636
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 138.6,
+"bytes": 693476
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 37.8,
+"bytes": 189356
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 28.6,
+"bytes": 143636
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 28.4,
+"bytes": 142436
+}
+],
+"sec": 636.5,
+"bytes": 3189784
 }
 }
