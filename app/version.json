@@ -1,9 +1,9 @@
 {
- "versionCode": 562,
- "versionName": "1.562",
+ "versionCode": 563,
+ "versionName": "1.563",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17362495,
- "sha256": "c9a3d573e207b2ddd8b6dec4cd3b44822c1fa37ba3fc7d6fd7542869f7d39974",
- "notes": "Séances du jury : rubrique dans chaque fiche de chirurgie, quiz des questions du jury et quiz de cas cliniques avec choix du diagnostic.",
+ "size": 17362911,
+ "sha256": "97181764da5eba56082e11c694aa81d00256b31b223fe3e854353c7a849ce1c2",
+ "notes": "Cas cliniques : les arguments contre chaque diagnostic viennent maintenant de vos documents ; réponses manquantes ajoutées.",
  "date": "2026-12-10"
 }
