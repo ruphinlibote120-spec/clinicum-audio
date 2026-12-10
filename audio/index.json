@@ -10043,7 +10043,7 @@
 "name": "Lymphome de Burkitt",
 "hash": "ccc2798fb9b5",
 "h2": "0b1a4290",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -10056,8 +10056,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 95.5,
-"bytes": 478196
+"sec": 95.7,
+"bytes": 479156
 },
 {
 "key": "def",
@@ -10105,8 +10105,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 36.6,
-"bytes": 183716
+"sec": 36.7,
+"bytes": 184196
 },
 {
 "key": "exp",
@@ -10119,8 +10119,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 87.6,
-"bytes": 438596
+"sec": 89.7,
+"bytes": 448796
 },
 {
 "key": "sui",
@@ -10144,8 +10144,8 @@
 "bytes": 107996
 }
 ],
-"sec": 517.7,
-"bytes": 2596504
+"sec": 520.1,
+"bytes": 2608144
 },
 "95": {
 "name": "Leucémies aiguës et chroniques",
