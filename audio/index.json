@@ -6047,7 +6047,7 @@
 "name": "Brucellose",
 "hash": "82dfbf2ea15b",
 "h2": "a9875494",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -6060,36 +6060,36 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 77.7,
-"bytes": 389156
+"sec": 78.6,
+"bytes": 393476
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 27.0,
-"bytes": 135716
+"sec": 27.9,
+"bytes": 139916
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 49.5,
-"bytes": 247916
+"sec": 49.6,
+"bytes": 248756
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 34.6,
-"bytes": 173276
+"sec": 35.2,
+"bytes": 176636
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 35.8,
-"bytes": 179756
+"sec": 37.8,
+"bytes": 189596
 },
 {
 "key": "ana",
@@ -6109,22 +6109,22 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 50.5,
-"bytes": 253316
+"sec": 50.0,
+"bytes": 250676
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 29.2,
-"bytes": 146516
+"sec": 29.1,
+"bytes": 146156
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 99.8,
-"bytes": 499316
+"sec": 101.3,
+"bytes": 506996
 },
 {
 "key": "sui",
@@ -6148,8 +6148,8 @@
 "bytes": 103916
 }
 ],
-"sec": 621.2,
-"bytes": 3113824
+"sec": 626.6,
+"bytes": 3141064
 },
 "58": {
 "name": "Fièvre de Lassa",
