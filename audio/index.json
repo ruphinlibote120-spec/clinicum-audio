@@ -8207,7 +8207,7 @@
 "name": "Troubles anxieux",
 "hash": "8ddd41da772d",
 "h2": "32ae07ed",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -8241,8 +8241,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 21.3,
-"bytes": 107036
+"sec": 21.1,
+"bytes": 106196
 },
 {
 "key": "phy",
@@ -8269,8 +8269,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 24.0,
-"bytes": 120596
+"sec": 23.7,
+"bytes": 119276
 },
 {
 "key": "exp",
@@ -8283,15 +8283,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 84.4,
-"bytes": 422756
+"sec": 84.6,
+"bytes": 423596
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
 "sec": 30.7,
-"bytes": 153836
+"bytes": 154196
 },
 {
 "key": "pre",
@@ -8308,8 +8308,8 @@
 "bytes": 111956
 }
 ],
-"sec": 489.7,
-"bytes": 2456584
+"sec": 489.4,
+"bytes": 2455624
 },
 "78": {
 "name": "Délirium (état confusionnel aigu)",
