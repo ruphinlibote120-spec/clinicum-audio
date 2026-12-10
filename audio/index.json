@@ -3131,7 +3131,7 @@
 "name": "Diarrhée aiguë de l’enfant",
 "hash": "b7e90e34c2df",
 "h2": "eb20f2b3",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -3144,8 +3144,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 83.7,
-"bytes": 418916
+"sec": 84.3,
+"bytes": 421916
 },
 {
 "key": "def",
@@ -3165,8 +3165,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 35.9,
-"bytes": 179876
+"sec": 36.3,
+"bytes": 182036
 },
 {
 "key": "phy",
@@ -3186,8 +3186,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 95.2,
-"bytes": 476636
+"sec": 95.5,
+"bytes": 477956
 },
 {
 "key": "dia",
@@ -3207,8 +3207,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 150.0,
-"bytes": 750476
+"sec": 150.7,
+"bytes": 753956
 },
 {
 "key": "sui",
@@ -3222,18 +3222,18 @@
 "title": "Prévention",
 "file": "12-pre.mp3",
 "sec": 30.8,
-"bytes": 154316
+"bytes": 154676
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 26.5,
-"bytes": 133076
+"sec": 26.7,
+"bytes": 133916
 }
 ],
-"sec": 649.7,
-"bytes": 3256384
+"sec": 651.9,
+"bytes": 3267544
 },
 "31": {
 "name": "Envenimation par morsure de serpent",
