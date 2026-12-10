@@ -1,9 +1,9 @@
 {
- "versionCode": 553,
- "versionName": "1.553",
+ "versionCode": 554,
+ "versionName": "1.554",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17216593,
- "sha256": "20e580c8ffc769210933d39b71d2877262310913151e3f6c23df8fdf765d21ca",
- "notes": "Six animations de fractures de plus : Bennett, boxeur, Pott, Maisonneuve, col du fémur, supracondylienne de l’humérus.",
+ "size": 17217569,
+ "sha256": "f8c64943d6a6febf4baf864c5553d16fe80c39c6fdfbbe0127377dd3443ce3fc",
+ "notes": "Dernières animations de fractures : Chance, Jefferson, odontoïde, luxation de l’épaule, luxation postérieure de hanche, syndrome des loges.",
  "date": "2026-12-10"
 }
