@@ -1,9 +1,9 @@
 {
- "versionCode": 568,
- "versionName": "1.568",
+ "versionCode": 569,
+ "versionName": "1.569",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17405765,
- "sha256": "aff311ec592bc68770d9ed17c446c32f3e7a0c2c50fb1ad61500e52d02dddd4b",
- "notes": "ECG : nouveau chapitre « Ischémie et infarctus » (territoires, sus-décalage, sous-décalage, De Winter, Wellens, tronc commun, Sgarbossa, onde Q, conduite ; 10 tracés dessinés).",
+ "size": 17448586,
+ "sha256": "6f4542e004fdd9ed93b7953d128b4a4b74ffd0e3cbd43b359dd1dc98412a67ec",
+ "notes": "ECG : 6 nouveaux chapitres dont un quiz de lecture de tracés (hypertrophies, ioniques/EP/péricardite/QT, cardiomyopathies et valvulopathies, mort subite et syncope, variantes normales et stimulateurs), 18 tracés dessinés ; dictionnaire : 223 termes d’ECG avec définition et « à retenir ».",
  "date": "2026-12-10"
 }
