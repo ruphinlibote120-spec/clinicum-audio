@@ -122,7 +122,7 @@ def publier(fid):
     print("envoi différé pour", fid, flush=True)
 
 async def main():
-    lot = json.load(open("tools/lot.json"))
+    lot = json.load(open(__import__("sys").argv[1] if len(__import__("sys").argv)>1 else "tools/lot.json"))
     idx_path = "audio/index.json"
     os.makedirs("audio", exist_ok=True)
     idx = json.load(open(idx_path)) if os.path.exists(idx_path) else {}
