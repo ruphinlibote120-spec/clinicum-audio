@@ -16842,5 +16842,113 @@
 ],
 "sec": 321.8,
 "bytes": 1616464
+},
+"157": {
+"name": "Choc cardiogénique et œdème aigu du poumon",
+"hash": "a3976215f4a0",
+"h2": "5b12939f",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 36.9,
+"bytes": 185156
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 90.0,
+"bytes": 450476
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 16.5,
+"bytes": 83036
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 19.7,
+"bytes": 98996
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 15.7,
+"bytes": 79196
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 11.7,
+"bytes": 59036
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 7.8,
+"bytes": 39596
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 33.1,
+"bytes": 165956
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 17.0,
+"bytes": 85676
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 8.9,
+"bytes": 45116
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 55.6,
+"bytes": 278756
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 20.4,
+"bytes": 102476
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 13.0,
+"bytes": 65396
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 14.7,
+"bytes": 73796
+}
+],
+"sec": 361.0,
+"bytes": 1812664
 }
 }
