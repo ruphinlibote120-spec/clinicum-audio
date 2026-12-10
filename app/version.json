@@ -1,9 +1,9 @@
 {
- "versionCode": 547,
- "versionName": "1.547",
+ "versionCode": 548,
+ "versionName": "1.548",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17182970,
- "sha256": "e49a87647225cd9bcbee43a633a7a0270d075e394ace8e066158f6bb60a52393",
- "notes": "Téléchargements : le compteur peut enfin atteindre 100 % et le message est exact ; les fichiers obsolètes sont séparés et peuvent être supprimés.",
+ "size": 17186111,
+ "sha256": "74d642c41430f80641759bf72f0bea09671dbb7220a959ec9466d831709f309c",
+ "notes": "Fiche Gynécologie-obstétrique : motifs de consultation propres à la spécialité et examen physique réduit à l’examen obstétrical et gynécologique, avec un bouton pour ajouter l’examen d’un autre appareil ; Rufus refait un essai quand sa réponse arrive vide ; terme « effet antabuse » au dictionnaire.",
  "date": "2026-12-10"
 }
