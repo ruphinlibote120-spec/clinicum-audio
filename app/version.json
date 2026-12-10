@@ -1,9 +1,9 @@
 {
- "versionCode": 563,
- "versionName": "1.563",
+ "versionCode": 564,
+ "versionName": "1.564",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17362911,
- "sha256": "97181764da5eba56082e11c694aa81d00256b31b223fe3e854353c7a849ce1c2",
- "notes": "Cas cliniques : les arguments contre chaque diagnostic viennent maintenant de vos documents ; réponses manquantes ajoutées.",
+ "size": 17377511,
+ "sha256": "71619bc8d970158f4290820933d75edae7a65cc8ece1f80340b42b93f7c43176",
+ "notes": "Deux nouvelles rubriques dans le menu : « ECG — lire et interpréter » (méthode de lecture en 8 étapes avec tracés dessinés) et « Sémiologie et propédeutique » (examen de l’abdomen avec manœuvres).",
  "date": "2026-12-10"
 }
