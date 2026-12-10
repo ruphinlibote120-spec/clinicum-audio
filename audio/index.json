@@ -12414,5 +12414,113 @@
 ],
 "sec": 621.7,
 "bytes": 3115864
+},
+"116": {
+"name": "Troubles hydro-électrolytiques (hyponatrémie, hyperkaliémie)",
+"hash": "2a27d543b166",
+"h2": "4f3d4cee",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 42.1,
+"bytes": 211196
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 118.3,
+"bytes": 592076
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 22.6,
+"bytes": 113396
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 44.5,
+"bytes": 223196
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 53.9,
+"bytes": 270236
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 32.8,
+"bytes": 164636
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 13.9,
+"bytes": 70196
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 62.2,
+"bytes": 311516
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 45.3,
+"bytes": 226916
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 20.4,
+"bytes": 102596
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 131.7,
+"bytes": 659276
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 32.3,
+"bytes": 161876
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 29.3,
+"bytes": 147236
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 25.5,
+"bytes": 127916
+}
+],
+"sec": 674.8,
+"bytes": 3382264
 }
 }
