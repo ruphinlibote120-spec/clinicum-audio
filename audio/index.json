@@ -17598,5 +17598,113 @@
 ],
 "sec": 318.4,
 "bytes": 1599664
+},
+"164": {
+"name": "Cancer bronchique",
+"hash": "2556b4876ef5",
+"h2": "6f1c029b",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 34.6,
+"bytes": 173636
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 86.7,
+"bytes": 433796
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 13.0,
+"bytes": 65396
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 17.0,
+"bytes": 85796
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 14.9,
+"bytes": 75236
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 16.5,
+"bytes": 82916
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 10.7,
+"bytes": 54236
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 32.7,
+"bytes": 163916
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 19.1,
+"bytes": 96236
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 12.9,
+"bytes": 65276
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 41.4,
+"bytes": 207356
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 16.8,
+"bytes": 84596
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 11.9,
+"bytes": 60116
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 14.5,
+"bytes": 73196
+}
+],
+"sec": 342.7,
+"bytes": 1721704
 }
 }
