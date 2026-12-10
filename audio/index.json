@@ -3887,21 +3887,21 @@
 "name": "Rhumatisme articulaire aigu et cardiopathie rhumatismale",
 "hash": "c83ad88adee2",
 "h2": "b63686a6",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 35.1,
-"bytes": 176156
+"sec": 35.0,
+"bytes": 175796
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 119.5,
-"bytes": 598076
+"sec": 118.2,
+"bytes": 591596
 },
 {
 "key": "def",
@@ -3936,7 +3936,7 @@
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
 "sec": 16.5,
-"bytes": 82916
+"bytes": 83036
 },
 {
 "key": "cli",
@@ -3949,8 +3949,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 43.6,
-"bytes": 218756
+"sec": 43.7,
+"bytes": 219116
 },
 {
 "key": "exp",
@@ -3963,8 +3963,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 121.3,
-"bytes": 606956
+"sec": 124.0,
+"bytes": 620516
 },
 {
 "key": "sui",
@@ -3988,8 +3988,8 @@
 "bytes": 146756
 }
 ],
-"sec": 620.8,
-"bytes": 3111664
+"sec": 622.2,
+"bytes": 3118864
 },
 "38": {
 "name": "Paludisme et grossesse",
