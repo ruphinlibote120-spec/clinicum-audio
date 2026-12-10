@@ -7559,7 +7559,7 @@
 "name": "Infections sexuellement transmissibles",
 "hash": "04349d0cd90e",
 "h2": "6a206721",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -7572,8 +7572,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 93.3,
-"bytes": 467156
+"sec": 93.2,
+"bytes": 466796
 },
 {
 "key": "def",
@@ -7593,8 +7593,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 40.9,
-"bytes": 205196
+"sec": 43.2,
+"bytes": 216356
 },
 {
 "key": "phy",
@@ -7607,8 +7607,8 @@
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 17.9,
-"bytes": 89996
+"sec": 18.1,
+"bytes": 90836
 },
 {
 "key": "cli",
@@ -7635,8 +7635,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 149.1,
-"bytes": 746156
+"sec": 150.8,
+"bytes": 754316
 },
 {
 "key": "sui",
@@ -7660,8 +7660,8 @@
 "bytes": 144956
 }
 ],
-"sec": 710.3,
-"bytes": 3559624
+"sec": 714.4,
+"bytes": 3579424
 },
 "72": {
 "name": "Cancer du col de l’utérus",
