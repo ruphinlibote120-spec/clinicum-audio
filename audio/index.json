@@ -3,7 +3,7 @@
 "name": "Paludisme grave",
 "hash": "9811155bfd4a",
 "h2": "8f60e416",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -16,36 +16,36 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 93.4,
-"bytes": 467636
+"sec": 93.6,
+"bytes": 468476
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 52.5,
-"bytes": 263276
+"sec": 54.6,
+"bytes": 273476
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
 "sec": 47.0,
-"bytes": 235316
+"bytes": 235436
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 40.9,
-"bytes": 205196
+"sec": 41.4,
+"bytes": 207356
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
 "sec": 60.0,
-"bytes": 300356
+"bytes": 300236
 },
 {
 "key": "ana",
@@ -58,8 +58,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 133.1,
-"bytes": 666236
+"sec": 133.2,
+"bytes": 666596
 },
 {
 "key": "dia",
@@ -79,8 +79,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 237.1,
-"bytes": 1185836
+"sec": 238.9,
+"bytes": 1195196
 },
 {
 "key": "sui",
@@ -94,18 +94,18 @@
 "title": "Prévention",
 "file": "12-pre.mp3",
 "sec": 46.4,
-"bytes": 232316
+"bytes": 232676
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 23.6,
-"bytes": 118316
+"sec": 23.8,
+"bytes": 119636
 }
 ],
-"sec": 979.7,
-"bytes": 4904824
+"sec": 984.6,
+"bytes": 4929424
 },
 "1": {
 "name": "Paludisme simple",
