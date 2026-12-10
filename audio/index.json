@@ -12738,5 +12738,113 @@
 ],
 "sec": 794.8,
 "bytes": 3981064
+},
+"119": {
+"name": "Rage humaine",
+"hash": "91d0c9f16ff6",
+"h2": "48d2cf36",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 31.7,
+"bytes": 159116
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 82.7,
+"bytes": 413996
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 25.0,
+"bytes": 125516
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 58.2,
+"bytes": 291476
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 49.2,
+"bytes": 246716
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 44.9,
+"bytes": 224756
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 25.1,
+"bytes": 126116
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 86.3,
+"bytes": 431756
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 52.8,
+"bytes": 264596
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 38.8,
+"bytes": 194756
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 186.4,
+"bytes": 932516
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 46.4,
+"bytes": 232796
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 54.8,
+"bytes": 274676
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 30.9,
+"bytes": 155036
+}
+],
+"sec": 813.2,
+"bytes": 4073824
 }
 }
