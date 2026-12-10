@@ -17814,5 +17814,113 @@
 ],
 "sec": 304.2,
 "bytes": 1528984
+},
+"166": {
+"name": "Bronchectasies",
+"hash": "4adef2d917a4",
+"h2": "ce427595",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 31.5,
+"bytes": 158276
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 74.6,
+"bytes": 373676
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 13.1,
+"bytes": 66236
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 13.4,
+"bytes": 67316
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 16.0,
+"bytes": 80276
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 12.0,
+"bytes": 60716
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 9.3,
+"bytes": 47156
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 33.1,
+"bytes": 166196
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 18.5,
+"bytes": 93116
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 8.7,
+"bytes": 44276
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 44.9,
+"bytes": 224996
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 17.0,
+"bytes": 85676
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 15.0,
+"bytes": 75716
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 12.6,
+"bytes": 63836
+}
+],
+"sec": 319.7,
+"bytes": 1607464
 }
 }
