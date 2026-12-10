@@ -14682,5 +14682,113 @@
 ],
 "sec": 328.4,
 "bytes": 1649584
+},
+"137": {
+"name": "Diphtérie",
+"hash": "44d6b02297c8",
+"h2": "aa2c3d46",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 30.2,
+"bytes": 151436
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 73.1,
+"bytes": 365996
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 14.3,
+"bytes": 71876
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 19.6,
+"bytes": 98636
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 9.9,
+"bytes": 50036
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 15.4,
+"bytes": 77276
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 10.0,
+"bytes": 50396
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 32.3,
+"bytes": 161876
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 14.1,
+"bytes": 70916
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 8.2,
+"bytes": 41516
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 47.8,
+"bytes": 239276
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 15.1,
+"bytes": 75836
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 12.4,
+"bytes": 62516
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 14.3,
+"bytes": 71756
+}
+],
+"sec": 316.7,
+"bytes": 1589344
 }
 }
