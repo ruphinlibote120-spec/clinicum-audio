@@ -13386,5 +13386,113 @@
 ],
 "sec": 386.2,
 "bytes": 1938664
+},
+"125": {
+"name": "Leptospirose",
+"hash": "e5317a4b0954",
+"h2": "8c9ad7b0",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 33.2,
+"bytes": 166316
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 86.7,
+"bytes": 433916
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 16.6,
+"bytes": 83756
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 23.5,
+"bytes": 118196
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 17.1,
+"bytes": 85796
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 17.8,
+"bytes": 89636
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 12.2,
+"bytes": 61796
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 42.5,
+"bytes": 213236
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 28.9,
+"bytes": 145196
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 9.9,
+"bytes": 50276
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 44.5,
+"bytes": 222956
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 24.5,
+"bytes": 123116
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 16.6,
+"bytes": 83516
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 16.6,
+"bytes": 83396
+}
+],
+"sec": 390.6,
+"bytes": 1961104
 }
 }
