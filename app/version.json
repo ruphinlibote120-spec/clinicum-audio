@@ -1,9 +1,9 @@
 {
- "versionCode": 566,
- "versionName": "1.566",
+ "versionCode": 567,
+ "versionName": "1.567",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17391738,
- "sha256": "2f714f58247b493196ebf093fff3a50e8a757bb872c42528fc27af6a74647d69",
- "notes": "ECG : nouveau chapitre « Troubles du rythme » (11 tracés dessinés : fibrillation atriale, flutter, TSV, WPW, TV, torsades, FV).",
+ "size": 17400681,
+ "sha256": "d999efbda965065f44f740424fef6a83ce13615e5e14e63e9e5ff336f3c8ef65",
+ "notes": "ECG : nouveau chapitre « Blocs et conduction » (dysfonction sinusale, blocs auriculo-ventriculaires, blocs de branche, hémiblocs, avec 15 tracés dessinés).",
  "date": "2026-12-10"
 }
