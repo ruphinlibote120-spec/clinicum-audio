@@ -242,6 +242,66 @@
    "d": 13,
    "s": "faite",
    "n": "Fracture du cubitus avec luxation de la tête radiale ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a214",
+   "t": "Fracture de Bennett",
+   "r": "Membres",
+   "f": "a214.mp4",
+   "b": 405700,
+   "d": 13,
+   "s": "faite",
+   "n": "Fracture-luxation de la base du 1er métacarpien ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a215",
+   "t": "Fracture du boxeur",
+   "r": "Membres",
+   "f": "a215.mp4",
+   "b": 390754,
+   "d": 13,
+   "s": "faite",
+   "n": "Col du 5e métacarpien, bascule palmaire ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a216",
+   "t": "Fracture de Pott",
+   "r": "Membres",
+   "f": "a216.mp4",
+   "b": 417993,
+   "d": 13,
+   "s": "faite",
+   "n": "Bimalléolaire par abduction ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a217",
+   "t": "Fracture de Maisonneuve",
+   "r": "Membres",
+   "f": "a217.mp4",
+   "b": 466641,
+   "d": 13,
+   "s": "faite",
+   "n": "Fracture haute du péroné avec rupture de la syndesmose ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a218",
+   "t": "Fracture du col du fémur",
+   "r": "Membres",
+   "f": "a218.mp4",
+   "b": 418397,
+   "d": 13,
+   "s": "faite",
+   "n": "Déplacement de la tête, raccourcissement du col ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a219",
+   "t": "Fracture supracondylienne de l’humérus",
+   "r": "Membres",
+   "f": "a219.mp4",
+   "b": 459339,
+   "d": 13,
+   "s": "faite",
+   "n": "Bascule postérieure, artère humérale menacée ; validée par l’auteur ; à valider médicalement"
   }
  ]
 }
