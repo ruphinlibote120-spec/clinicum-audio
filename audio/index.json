@@ -2267,21 +2267,21 @@
 "name": "Rougeole",
 "hash": "9cf1bd15a546",
 "h2": "5cf8fa49",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 33.3,
-"bytes": 166796
+"sec": 33.2,
+"bytes": 166436
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 88.5,
-"bytes": 443156
+"sec": 88.9,
+"bytes": 444956
 },
 {
 "key": "def",
@@ -2322,8 +2322,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 76.2,
-"bytes": 381596
+"sec": 77.2,
+"bytes": 386276
 },
 {
 "key": "dia",
@@ -2343,8 +2343,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 86.7,
-"bytes": 434276
+"sec": 87.0,
+"bytes": 435476
 },
 {
 "key": "sui",
@@ -2368,8 +2368,8 @@
 "bytes": 120596
 }
 ],
-"sec": 557.0,
-"bytes": 2792584
+"sec": 558.6,
+"bytes": 2799904
 },
 "23": {
 "name": "Syndrome coronarien aigu",
