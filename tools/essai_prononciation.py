@@ -5,14 +5,8 @@ import edge_tts
 VC = json.load(open("tools/voice.json")) if os.path.exists("tools/voice.json") else {}
 VOICE = VC.get("voice") or "fr-CH-ArianeNeural"
 RATE = VC.get("rate") or "+0%"
-TESTS = {
- "plus": ["plus", "pluss", "plusse", "pluce"],
- "dose": ["dose", "doze", "dôze", "dauze"],
-}
-PHR = {
- "plus": ["Ceftriaxone {w} métronidazole pendant sept jours.", "Chez l'enfant de cinq ans ou {w}, et en {w} de la fièvre."],
- "dose": ["La {w} est de vingt milligrammes par kilo, en une {w} par jour.", "En cas de sur{w}, surveiller; les {w}s sont espacées."],
-}
+TESTS = {"cushing": ["Couching", "Couchigne", "Couchine", "Couchingue"]}
+PHR = {"cushing": ["Le syndrome de {w} est dû à un excès de cortisol.", "La maladie de {w} vient d'un adénome de l'hypophyse."]}
 async def main():
     os.makedirs("essai", exist_ok=True)
     for nom, variantes in TESTS.items():
