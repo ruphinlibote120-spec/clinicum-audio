@@ -13170,5 +13170,113 @@
 ],
 "sec": 410.0,
 "bytes": 2057824
+},
+"123": {
+"name": "Peste",
+"hash": "66515c3ff03f",
+"h2": "06ecad5e",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 34.1,
+"bytes": 171116
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 87.5,
+"bytes": 438116
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 14.2,
+"bytes": 71516
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 25.5,
+"bytes": 127796
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 12.4,
+"bytes": 62756
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 18.2,
+"bytes": 91436
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 11.0,
+"bytes": 55676
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 42.9,
+"bytes": 215156
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 23.5,
+"bytes": 117956
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 8.7,
+"bytes": 44276
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 63.1,
+"bytes": 316196
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 19.8,
+"bytes": 99596
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 15.3,
+"bytes": 77036
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 16.5,
+"bytes": 83036
+}
+],
+"sec": 392.7,
+"bytes": 1971664
 }
 }
