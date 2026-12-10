@@ -647,21 +647,21 @@
 "name": "Diabète de type 2 et ses complications",
 "hash": "c8d645ade316",
 "h2": "0dc9b6d3",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 39.9,
-"bytes": 200156
+"sec": 40.8,
+"bytes": 204356
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 122.4,
-"bytes": 612596
+"sec": 128.6,
+"bytes": 643316
 },
 {
 "key": "def",
@@ -674,22 +674,22 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 52.5,
-"bytes": 262796
+"sec": 52.2,
+"bytes": 261476
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 22.6,
-"bytes": 113756
+"sec": 22.7,
+"bytes": 114236
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 24.6,
-"bytes": 123356
+"sec": 24.5,
+"bytes": 122996
 },
 {
 "key": "ana",
@@ -702,36 +702,36 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 73.1,
-"bytes": 366236
+"sec": 73.3,
+"bytes": 367076
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 44.0,
-"bytes": 220316
+"sec": 43.9,
+"bytes": 219956
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 20.5,
-"bytes": 102956
+"sec": 20.6,
+"bytes": 103796
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 160.4,
-"bytes": 802556
+"sec": 165.8,
+"bytes": 829436
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 35.2,
-"bytes": 176636
+"sec": 35.4,
+"bytes": 177596
 },
 {
 "key": "pre",
@@ -748,8 +748,8 @@
 "bytes": 141716
 }
 ],
-"sec": 690.7,
-"bytes": 3461344
+"sec": 703.3,
+"bytes": 3524224
 },
 "8": {
 "name": "Acidocétose diabétique",
