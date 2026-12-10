@@ -7019,28 +7019,28 @@
 "name": "Retard de croissance de l’enfant",
 "hash": "bdf672de8472",
 "h2": "b8e2d9dd",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
 "sec": 34.5,
-"bytes": 173276
+"bytes": 173156
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 128.3,
-"bytes": 641996
+"sec": 127.8,
+"bytes": 639476
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 19.7,
-"bytes": 98996
+"sec": 19.5,
+"bytes": 98156
 },
 {
 "key": "epi",
@@ -7053,8 +7053,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 21.9,
-"bytes": 110036
+"sec": 21.6,
+"bytes": 108716
 },
 {
 "key": "phy",
@@ -7074,8 +7074,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 49.9,
-"bytes": 249836
+"sec": 50.1,
+"bytes": 251156
 },
 {
 "key": "dia",
@@ -7089,14 +7089,14 @@
 "title": "Explorations",
 "file": "09-exp.mp3",
 "sec": 11.5,
-"bytes": 57956
+"bytes": 57836
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 85.3,
-"bytes": 427076
+"sec": 85.1,
+"bytes": 426236
 },
 {
 "key": "sui",
@@ -7116,12 +7116,12 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 23.9,
-"bytes": 119996
+"sec": 24.0,
+"bytes": 120356
 }
 ],
-"sec": 526.4,
-"bytes": 2639464
+"sec": 525.5,
+"bytes": 2635384
 },
 "67": {
 "name": "Anémie de la grossesse",
