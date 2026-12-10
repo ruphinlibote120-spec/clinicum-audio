@@ -1,9 +1,9 @@
 {
- "versionCode": 552,
- "versionName": "1.552",
+ "versionCode": 553,
+ "versionName": "1.553",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17215680,
- "sha256": "99808d1087e3689f3060227a9f404fa706a07c57c5a000fef0df5b6b58c2e0f3",
- "notes": "Six animations de fractures de plus : décollement épiphysaire, fatigue, pathologique, Pouteau-Colles, Goyrand-Smith, Monteggia.",
+ "size": 17216593,
+ "sha256": "20e580c8ffc769210933d39b71d2877262310913151e3f6c23df8fdf765d21ca",
+ "notes": "Six animations de fractures de plus : Bennett, boxeur, Pott, Maisonneuve, col du fémur, supracondylienne de l’humérus.",
  "date": "2026-12-10"
 }
