@@ -9071,7 +9071,7 @@
 "name": "Mycoses cutanées",
 "hash": "c5da388bcb73",
 "h2": "e8d3a98b",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -9084,8 +9084,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 98.4,
-"bytes": 492236
+"sec": 100.3,
+"bytes": 502076
 },
 {
 "key": "def",
@@ -9098,8 +9098,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 33.2,
-"bytes": 166436
+"sec": 33.3,
+"bytes": 166796
 },
 {
 "key": "cau",
@@ -9172,8 +9172,8 @@
 "bytes": 102836
 }
 ],
-"sec": 464.4,
-"bytes": 2329264
+"sec": 466.4,
+"bytes": 2339464
 },
 "86": {
 "name": "Zona",
