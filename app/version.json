@@ -1,9 +1,9 @@
 {
- "versionCode": 564,
- "versionName": "1.564",
+ "versionCode": 565,
+ "versionName": "1.565",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17377511,
- "sha256": "71619bc8d970158f4290820933d75edae7a65cc8ece1f80340b42b93f7c43176",
- "notes": "Deux nouvelles rubriques dans le menu : « ECG — lire et interpréter » (méthode de lecture en 8 étapes avec tracés dessinés) et « Sémiologie et propédeutique » (examen de l’abdomen avec manœuvres).",
+ "size": 17387085,
+ "sha256": "1223d92ec1054cd6565e5ac151cee54489edf164bc7c5da80761dd59bdcc6173",
+ "notes": "ECG : chapitre « Bases de l’électrocardiogramme » complet (conduction, ondes, 12 dérivations, pose des électrodes, ECG normal, artefacts).",
  "date": "2026-12-10"
 }
