@@ -5183,21 +5183,21 @@
 "name": "Thrombose veineuse profonde et embolie pulmonaire",
 "hash": "3f120147bd9d",
 "h2": "9f898013",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 37.5,
-"bytes": 188156
+"sec": 37.8,
+"bytes": 189476
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 114.9,
-"bytes": 575156
+"sec": 114.1,
+"bytes": 570836
 },
 {
 "key": "def",
@@ -5238,15 +5238,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 48.7,
-"bytes": 243956
+"sec": 48.8,
+"bytes": 244436
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 41.5,
-"bytes": 207956
+"sec": 41.7,
+"bytes": 209276
 },
 {
 "key": "exp",
@@ -5259,8 +5259,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 98.4,
-"bytes": 492356
+"sec": 98.2,
+"bytes": 491516
 },
 {
 "key": "sui",
@@ -5284,8 +5284,8 @@
 "bytes": 107276
 }
 ],
-"sec": 531.8,
-"bytes": 2666464
+"sec": 531.4,
+"bytes": 2664424
 },
 "51": {
 "name": "Insuffisance hépatique aiguë",
