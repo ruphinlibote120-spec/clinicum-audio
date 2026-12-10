@@ -9287,7 +9287,7 @@
 "name": "Sarcome de Kaposi",
 "hash": "852eaa6cd7f4",
 "h2": "e628be22",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -9300,22 +9300,22 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 116.5,
-"bytes": 583196
+"sec": 116.2,
+"bytes": 581516
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 18.8,
-"bytes": 94316
+"sec": 18.7,
+"bytes": 93836
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 40.2,
-"bytes": 201596
+"sec": 40.1,
+"bytes": 201116
 },
 {
 "key": "cau",
@@ -9363,8 +9363,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 97.8,
-"bytes": 489716
+"sec": 98.6,
+"bytes": 493556
 },
 {
 "key": "sui",
@@ -9388,8 +9388,8 @@
 "bytes": 110636
 }
 ],
-"sec": 532.9,
-"bytes": 2671144
+"sec": 533.2,
+"bytes": 2672344
 },
 "88": {
 "name": "Ulcère de Buruli",
