@@ -10367,7 +10367,7 @@
 "name": "Cancer primitif du foie (carcinome hépatocellulaire)",
 "hash": "420745982337",
 "h2": "8ff5d22a",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -10423,7 +10423,7 @@
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
 "sec": 48.4,
-"bytes": 242276
+"bytes": 242756
 },
 {
 "key": "dia",
@@ -10457,8 +10457,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 21.7,
-"bytes": 108956
+"sec": 21.8,
+"bytes": 109436
 },
 {
 "key": "ref",
@@ -10468,8 +10468,8 @@
 "bytes": 107876
 }
 ],
-"sec": 510.6,
-"bytes": 2559664
+"sec": 510.7,
+"bytes": 2560624
 },
 "98": {
 "name": "Cancer du sein",
