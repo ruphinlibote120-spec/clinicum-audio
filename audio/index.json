@@ -4103,7 +4103,7 @@
 "name": "Convulsion fébrile du nourrisson et de l’enfant",
 "hash": "a699bdc618c0",
 "h2": "69c1401a",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -4116,8 +4116,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 95.2,
-"bytes": 476516
+"sec": 95.8,
+"bytes": 479516
 },
 {
 "key": "def",
@@ -4130,8 +4130,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 34.8,
-"bytes": 174716
+"sec": 35.1,
+"bytes": 175916
 },
 {
 "key": "cau",
@@ -4144,8 +4144,8 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 17.3,
-"bytes": 87116
+"sec": 17.4,
+"bytes": 87596
 },
 {
 "key": "ana",
@@ -4179,8 +4179,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 100.6,
-"bytes": 503516
+"sec": 101.4,
+"bytes": 507716
 },
 {
 "key": "sui",
@@ -4204,8 +4204,8 @@
 "bytes": 127436
 }
 ],
-"sec": 488.1,
-"bytes": 2448064
+"sec": 489.9,
+"bytes": 2456944
 },
 "34": {
 "name": "Goutte",
