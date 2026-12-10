@@ -11658,5 +11658,113 @@
 ],
 "sec": 476.6,
 "bytes": 2390464
+},
+"109": {
+"name": "Endocardite infectieuse",
+"hash": "b28db2c94590",
+"h2": "54cb1b35",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 35.8,
+"bytes": 179636
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 115.9,
+"bytes": 580076
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 86.8,
+"bytes": 434636
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 108.9,
+"bytes": 545276
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 147.6,
+"bytes": 738356
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 107.4,
+"bytes": 537716
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 58.5,
+"bytes": 293036
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 134.2,
+"bytes": 671756
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 205.3,
+"bytes": 1027196
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 175.1,
+"bytes": 875876
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 500.7,
+"bytes": 2503916
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 73.7,
+"bytes": 368876
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 113.3,
+"bytes": 567236
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 29.9,
+"bytes": 149996
+}
+],
+"sec": 1893.1,
+"bytes": 9473584
 }
 }
