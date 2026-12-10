@@ -182,6 +182,66 @@
    "d": 13,
    "s": "faite",
    "n": "Fragment osseux arraché par un tendon ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a208",
+   "t": "Décollement épiphysaire",
+   "r": "Membres",
+   "f": "a208.mp4",
+   "b": 391103,
+   "d": 13,
+   "s": "faite",
+   "n": "Salter-Harris II : cisaillement de la plaque de croissance ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a209",
+   "t": "Fracture de fatigue",
+   "r": "Membres",
+   "f": "a209.mp4",
+   "b": 386397,
+   "d": 13,
+   "s": "faite",
+   "n": "Microfissures par impacts répétés ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a210",
+   "t": "Fracture pathologique",
+   "r": "Membres",
+   "f": "a210.mp4",
+   "b": 454807,
+   "d": 13,
+   "s": "faite",
+   "n": "Rupture d’un os fragilisé par une lésion ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a211",
+   "t": "Fracture de Pouteau-Colles",
+   "r": "Membres",
+   "f": "a211.mp4",
+   "b": 419702,
+   "d": 13,
+   "s": "faite",
+   "n": "Chute sur la paume, bascule dorsale du radius distal ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a212",
+   "t": "Fracture de Smith",
+   "r": "Membres",
+   "f": "a212.mp4",
+   "b": 425850,
+   "d": 13,
+   "s": "faite",
+   "n": "Goyrand-Smith : bascule palmaire du radius distal ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a213",
+   "t": "Fracture de Monteggia",
+   "r": "Membres",
+   "f": "a213.mp4",
+   "b": 456927,
+   "d": 13,
+   "s": "faite",
+   "n": "Fracture du cubitus avec luxation de la tête radiale ; validée par l’auteur ; à valider médicalement"
   }
  ]
 }
