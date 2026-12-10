@@ -1295,7 +1295,7 @@
 "name": "Hépatites virales",
 "hash": "a203b23ca36d",
 "h2": "5c108573",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -1308,8 +1308,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 85.3,
-"bytes": 426836
+"sec": 85.7,
+"bytes": 428876
 },
 {
 "key": "def",
@@ -1322,8 +1322,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 50.0,
-"bytes": 250676
+"sec": 49.9,
+"bytes": 249836
 },
 {
 "key": "cau",
@@ -1337,14 +1337,14 @@
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
 "sec": 40.1,
-"bytes": 200876
+"bytes": 201236
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
 "sec": 21.4,
-"bytes": 107276
+"bytes": 107396
 },
 {
 "key": "cli",
@@ -1386,18 +1386,18 @@
 "title": "Prévention",
 "file": "12-pre.mp3",
 "sec": 41.1,
-"bytes": 206276
+"bytes": 205916
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
 "sec": 29.8,
-"bytes": 149276
+"bytes": 149396
 }
 ],
-"sec": 754.6,
-"bytes": 3780304
+"sec": 754.9,
+"bytes": 3781744
 },
 "14": {
 "name": "Anémies",
