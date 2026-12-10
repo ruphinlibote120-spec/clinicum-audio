@@ -14142,5 +14142,113 @@
 ],
 "sec": 337.7,
 "bytes": 1696504
+},
+"132": {
+"name": "Érysipèle et cellulite",
+"hash": "27dcadfaa6d0",
+"h2": "f0b6d59e",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 32.3,
+"bytes": 162116
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 77.4,
+"bytes": 387356
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 13.9,
+"bytes": 69956
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 16.2,
+"bytes": 81596
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 11.9,
+"bytes": 60116
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 12.9,
+"bytes": 65036
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 11.0,
+"bytes": 55796
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 33.7,
+"bytes": 168956
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 14.2,
+"bytes": 71636
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 10.1,
+"bytes": 50876
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 46.2,
+"bytes": 231596
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 20.0,
+"bytes": 100556
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 13.4,
+"bytes": 67556
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 15.2,
+"bytes": 76556
+}
+],
+"sec": 328.4,
+"bytes": 1649704
 }
 }
