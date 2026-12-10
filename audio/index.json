@@ -8639,7 +8639,7 @@
 "name": "Maladie de Parkinson",
 "hash": "da9b852b17fc",
 "h2": "8251ec11",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -8652,8 +8652,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 98.7,
-"bytes": 494036
+"sec": 98.9,
+"bytes": 494756
 },
 {
 "key": "def",
@@ -8680,8 +8680,8 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 21.7,
-"bytes": 108836
+"sec": 21.8,
+"bytes": 109676
 },
 {
 "key": "ana",
@@ -8701,8 +8701,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 20.5,
-"bytes": 103196
+"sec": 20.6,
+"bytes": 103556
 },
 {
 "key": "exp",
@@ -8715,8 +8715,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 84.8,
-"bytes": 424316
+"sec": 85.0,
+"bytes": 425636
 },
 {
 "key": "sui",
@@ -8740,8 +8740,8 @@
 "bytes": 114116
 }
 ],
-"sec": 494.5,
-"bytes": 2480224
+"sec": 495.1,
+"bytes": 2483464
 },
 "82": {
 "name": "Neuropathies périphériques",
