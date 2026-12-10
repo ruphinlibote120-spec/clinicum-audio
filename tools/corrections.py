@@ -17,7 +17,8 @@ CODES = {
  'ChAd3': 'c h a d trois', 'Ty21a': 't y vingt et un a', 'VAR2CSA': 'v a r deux c s a', 'Xq27': 'x q vingt-sept', 'Xq28': 'x q vingt-huit',
  'ZnT8': 'z n t huit', 'cVDPV2': 'poliovirus circulant dérivé d’une souche vaccinale de type deux', 'mAb114': 'ansuvimab',
  'S1Q3T3': 's un q trois t trois', 'SNNOOP10': 's n n o o p dix', 'PARAMEDIC2': 'paramédic deux', 'PLA2R': 'p l a deux r',
- '4AT': 'test des quatre a', 'Rota1': 'rota un', 'Rota2': 'rota deux', '0by25': 'zéro d’ici vingt-cinq',
+ '4AT': 'test des quatre a', 'del(17p)': 'délétion dix-sept p', '17p': 'dix-sept p', '4H/4T': 'les quatre h et les quatre t',
+ 'βhCG': 'bêta h c g', '2RHZ(E)': 'deux mois de rifampicine, d’isoniazide, de pyrazinamide et éventuellement d’éthambutol', 'Rota1': 'rota un', 'Rota2': 'rota deux', '0by25': 'zéro d’ici vingt-cinq',
  # schémas antituberculeux (chiffre = mois ; R rifampicine, H isoniazide, Z pyrazinamide, E éthambutol, P rifapentine, M moxifloxacine)
  '1HP': 'un mois d’isoniazide et de rifapentine', '3HP': 'trois mois d’isoniazide et de rifapentine',
  '2HPM': 'deux mois d’isoniazide, de rifapentine et de moxifloxacine',
@@ -50,9 +51,17 @@ _G = {'A':{'albopictus':'Aedes'},
  'V':{'cholerae':'Vibrio'}, 'W':{'bancrofti':'Wuchereria'}}
 _GENUS_RX = re.compile(r'\b([A-Z])\. ([a-z]{3,})\b')
 
+_TB_SEQ = re.compile(r'(?<![A-Za-z0-9])(\d(?:RHZ\(E\)|RHZE|RHZ|HRZ|HR|HPMZ|HPM))\s?/\s?(\d(?:RH|HPM|HR))(?![A-Za-z0-9])')
+_EN = [(r'20-minute whole blood clotting test,?\s*', ''), (r'Helping Babies Breathe', 'Aider les bébés à respirer'),
+       (r'nodding syndrome', 'syndrome du hochement de tête'), (r'\bmonitoring\b', 'monitorage'), (r'\bMonitoring\b', 'Monitorage'),
+       (r'\bcraving\b', 'envie irrépressible')]
 def pre(t):
-    """Avant les règles d'unités : les codes lettres-chiffres sont lus selon leur sens."""
-    return _CODES_RX.sub(lambda m: CODES[m.group(1)], t)
+    """Avant les règles d'unités : codes lettres-chiffres lus selon leur sens, lettres grecques et termes anglais en français."""
+    t = _TB_SEQ.sub(r'\1 puis \2', t)
+    t = _CODES_RX.sub(lambda m: CODES[m.group(1)], t)
+    t = t.replace('β', 'bêta').replace('α', 'alpha').replace('γ', 'gamma')
+    for rx, r in _EN: t = re.sub(rx, r, t)
+    return t
 
 def eq(t):
     """« = » : « signifie » devant un mot (« p s a supérieur à 100 = métastases »), « égale » devant un chiffre."""
@@ -67,6 +76,23 @@ def _plus_fin(m):
     return m.group(0) if _NEG.search(t[max(0, m.start() - 70):m.start()]) else PLUS
 
 def post(t):
+    # tirets longs, décimales, abréviations à point
+    t = re.sub(r'(?<!\w)[–—](?=\d)', 'moins ', t)
+    t = re.sub(r'(?<=\S)[–—](?=\S)', ' et ', t); t = re.sub(r'\s[–—]\s', ', ', t)
+    t = re.sub(r'(?<=\d)\.(?=\d)', ' point ', t)
+    t = re.sub(r'\bSt\.', 'Saint', t); t = re.sub(r'\béd\.', 'édition', t)
+    t = re.sub(r'\bet ou ou\b', 'et ou', t)
+    # barres obliques restantes
+    t = re.sub(r'\b((?:19|20)\d\d)/((?:19|20)\d\d)\b', r'\1 à \2', t)
+    t = re.sub(r'\b((?:19|20)\d\d)/(?=[A-Za-zÀ-ÿ])', r'\1 et ', t)
+    t = re.sub(r'\bjour (\d+)/jour (\d+)', r'jour \1 et jour \2', t)
+    t = t.replace('oxygène/fraction', 'oxygène sur fraction').replace('trois/t quatre', 'trois et t quatre').replace('c trois/c quatre', 'c trois et c quatre')
+    t = re.sub(r'(\d)\s?/\s?patient-année', r'\1 par patient-année', t)
+    t = re.sub(r'(?<![\w/])(\d+)/(\d+(?: \d{3})*)(?![\w/])', r'\1 sur \2', t)
+    t = re.sub(r'(?<=[\wÀ-ÿ)])\s?/\s?(?=[\wÀ-ÿ(])', ' ou ', t)
+    t = t.replace('/', ' ou ')
+    t = re.sub(r'\.\s?([;,:])', r'\1', t)
+    t = re.sub(r'\bCushing\b', 'Couching', t)
     # symboles dits en entier
     t = t.replace('µW ou cm²/nm', 'microwatts par centimètre carré par nanomètre')
     t = re.sub(r'mètre²\s?/\s?j\b', 'mètre carré par jour', t)
@@ -87,3 +113,48 @@ def post(t):
     # « dose » avec z (dose, doses, surdose, acidose, candidose…)
     t = re.sub(r'\b(\w*[dD])ose(s?)\b', r'\1oze\2', t)
     return t
+
+
+# --- phrases trop longues : coupées aux « ; » (hors parenthèses) en phrases plus courtes ---
+def _split_semicolons(s):
+    segs, cur, depth = [], '', 0
+    for i, ch in enumerate(s):
+        if ch == '(': depth += 1
+        elif ch == ')': depth = max(0, depth - 1)
+        if ch == ';' and depth == 0 and i + 1 < len(s) and s[i + 1] == ' ':
+            segs.append(cur.strip()); cur = ''
+        else: cur += ch
+    segs.append(cur.strip())
+    return [x for x in segs if x]
+
+def _split_on(s, sep):
+    segs, cur, depth = [], '', 0
+    for i, ch in enumerate(s):
+        if ch == '(': depth += 1
+        elif ch == ')': depth = max(0, depth - 1)
+        if ch == sep and depth == 0 and i + 1 < len(s) and s[i + 1] == ' ':
+            segs.append(cur.strip() + sep); cur = ''
+        else: cur += ch
+    segs.append(cur.strip())
+    return [x for x in segs if x]
+
+def split_long(t, limit=380, target=230):
+    out = []
+    for sent in re.split(r'(?<=[.!?])\s+', t):
+        if len(sent) <= limit: out.append(sent); continue
+        cur = ''
+        for sg in _split_semicolons(sent):
+            if cur and len(cur) + len(sg) + 2 > target:
+                out.append(cur.rstrip(' ;,') + '.'); cur = sg
+            else: cur = (cur + '; ' + sg) if cur else sg
+        if cur: out.append(cur)
+    res = []
+    for sent in out:   # reste trop long : dernier recours, coupe aux virgules (hors parenthèses)
+        if len(sent) <= limit: res.append(sent); continue
+        cur = ''
+        for sg in _split_on(sent, ','):
+            if cur and len(cur) + len(sg) + 1 > 260:
+                res.append(cur.rstrip(' ;,') + '.'); cur = sg
+            else: cur = (cur + ' ' + sg) if cur else sg
+        if cur: res.append(cur)
+    return ' '.join(res)

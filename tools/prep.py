@@ -303,7 +303,7 @@ def build():
         body = s[4]
         chapters = []
         intro = f"Voici la fiche : {clean_text(name)}. Spécialiter : {SPEC[spec] if spec < len(SPEC) else ''}. {clean_text(short)} Contenu indicatif, à vérifier."
-        chapters.append({'key': 'intro', 'title': 'Introduction', 'text': intro})
+        chapters.append({'key': 'intro', 'title': 'Introduction', 'text': CX.split_long(intro)})
         for key, title in SJL:
             items = body.get(key, [])
             if not items: continue
@@ -315,7 +315,7 @@ def build():
                     c = clean_text(x)
                     if c and c[-1] not in '.!?': c += '.'
                     paras.append(c)
-            chapters.append({'key': key, 'title': title, 'text': SPOKEN[key] + ' ' + ' '.join(paras)})
+            chapters.append({'key': key, 'title': title, 'text': CX.split_long(SPOKEN[key] + ' ' + ' '.join(paras))})
         h = hashlib.sha256(json.dumps(s[:5], ensure_ascii=False, sort_keys=True).encode()).hexdigest()[:12]
         rec = {'id': i, 'name': name, 'hash': h, 'chapters': chapters}
         json.dump(rec, open(f'out/{i:03d}.json', 'w'), ensure_ascii=False)
