@@ -4967,14 +4967,14 @@
 "name": "Polyarthrite rhumatoïde",
 "hash": "f647e810a75d",
 "h2": "07e68c8c",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
 "sec": 31.5,
-"bytes": 158276
+"bytes": 157796
 },
 {
 "key": "pts",
@@ -5043,8 +5043,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 91.3,
-"bytes": 457076
+"sec": 91.1,
+"bytes": 455876
 },
 {
 "key": "sui",
@@ -5068,8 +5068,8 @@
 "bytes": 108596
 }
 ],
-"sec": 490.1,
-"bytes": 2458264
+"sec": 489.9,
+"bytes": 2456584
 },
 "49": {
 "name": "Lupus érythémateux systémique",
