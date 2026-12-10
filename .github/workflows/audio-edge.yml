@@ -28,7 +28,7 @@ jobs:
           if ! git diff --cached --quiet; then git commit -m "Audios Ariane (lot)"; git pull --rebase -q origin main; git push origin HEAD:main; fi
   suite:
     needs: gen
-    if: always() && hashFiles('tools/lot_suite.json') != ''
+    if: always()
     runs-on: ubuntu-latest
     timeout-minutes: 340
     steps:
