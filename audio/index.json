@@ -9501,7 +9501,7 @@
 },
 "89": {
 "name": "Onchocercose",
-"hash": "e0705b8ea895",
+"hash": "5f2305e8416c",
 "h2": "0d1ce4bb",
 "v": "ariane3-c2",
 "chapters": [
@@ -9544,8 +9544,8 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 44.0,
-"bytes": 220556
+"sec": 44.9,
+"bytes": 225236
 },
 {
 "key": "ana",
@@ -9579,8 +9579,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 140.9,
-"bytes": 705236
+"sec": 141.0,
+"bytes": 705716
 },
 {
 "key": "sui",
@@ -9604,8 +9604,8 @@
 "bytes": 117356
 }
 ],
-"sec": 723.1,
-"bytes": 3623104
+"sec": 724.1,
+"bytes": 3628264
 },
 "90": {
 "name": "Filarioses lymphatiques et loase",
