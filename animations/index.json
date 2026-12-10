@@ -302,6 +302,66 @@
    "d": 13,
    "s": "faite",
    "n": "Bascule postérieure, artère humérale menacée ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a220",
+   "t": "Fracture de Chance",
+   "r": "Membres",
+   "f": "a220.mp4",
+   "b": 422790,
+   "d": 13,
+   "s": "faite",
+   "n": "Flexion-distraction du rachis dorso-lombaire ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a221",
+   "t": "Fracture de Jefferson",
+   "r": "Membres",
+   "f": "a221.mp4",
+   "b": 426197,
+   "d": 13,
+   "s": "faite",
+   "n": "Éclatement de l’anneau de l’atlas ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a222",
+   "t": "Fracture de l’odontoïde",
+   "r": "Membres",
+   "f": "a222.mp4",
+   "b": 421898,
+   "d": 13,
+   "s": "faite",
+   "n": "Rupture de la base de la dent de l’axis (type II) ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a223",
+   "t": "Luxation de l’épaule",
+   "r": "Membres",
+   "f": "a223.mp4",
+   "b": 466972,
+   "d": 13,
+   "s": "faite",
+   "n": "Luxation antéro-interne ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a224",
+   "t": "Luxation postérieure de hanche",
+   "r": "Membres",
+   "f": "a224.mp4",
+   "b": 464288,
+   "d": 13,
+   "s": "faite",
+   "n": "Choc sur le genou, tête fémorale en arrière ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a225",
+   "t": "Syndrome des loges",
+   "r": "Membres",
+   "f": "a225.mp4",
+   "b": 559371,
+   "d": 13,
+   "s": "faite",
+   "n": "Pression croissante dans la loge, ischémie ; validée par l’auteur ; à valider médicalement"
   }
  ]
 }
