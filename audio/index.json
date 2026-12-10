@@ -9611,7 +9611,7 @@
 "name": "Filarioses lymphatiques et loase",
 "hash": "0cd4e90ed5e8",
 "h2": "08ef5aea",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -9660,7 +9660,7 @@
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
 "sec": 33.0,
-"bytes": 165356
+"bytes": 165716
 },
 {
 "key": "cli",
@@ -9687,8 +9687,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 178.2,
-"bytes": 891356
+"sec": 179.8,
+"bytes": 899396
 },
 {
 "key": "sui",
@@ -9708,12 +9708,12 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 26.8,
-"bytes": 134756
+"sec": 26.9,
+"bytes": 135236
 }
 ],
-"sec": 806.8,
-"bytes": 4041064
+"sec": 808.5,
+"bytes": 4049944
 },
 "91": {
 "name": "Ostéomyélite",
