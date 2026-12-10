@@ -15546,5 +15546,113 @@
 ],
 "sec": 315.5,
 "bytes": 1585144
+},
+"145": {
+"name": "Travail prématuré",
+"hash": "079becf03e1e",
+"h2": "9b98ea42",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 35.7,
+"bytes": 179156
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 78.9,
+"bytes": 395036
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 12.4,
+"bytes": 62756
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 12.2,
+"bytes": 61556
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 18.5,
+"bytes": 93236
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 10.8,
+"bytes": 54356
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 7.8,
+"bytes": 39716
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 23.3,
+"bytes": 117236
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 18.3,
+"bytes": 92036
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 7.7,
+"bytes": 38876
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 42.1,
+"bytes": 210836
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 17.7,
+"bytes": 88796
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 16.2,
+"bytes": 81476
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 14.1,
+"bytes": 71156
+}
+],
+"sec": 315.7,
+"bytes": 1586224
 }
 }
