@@ -16194,5 +16194,113 @@
 ],
 "sec": 343.7,
 "bytes": 1726504
+},
+"151": {
+"name": "Cardiomyopathies",
+"hash": "8c9018f9de4a",
+"h2": "1daf9b9b",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 35.5,
+"bytes": 177956
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 98.3,
+"bytes": 492236
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 18.9,
+"bytes": 95156
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 21.9,
+"bytes": 110276
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 17.7,
+"bytes": 88796
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 14.5,
+"bytes": 72956
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 9.8,
+"bytes": 49316
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 33.6,
+"bytes": 168716
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 24.0,
+"bytes": 120596
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 9.3,
+"bytes": 47156
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 56.9,
+"bytes": 284756
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 23.8,
+"bytes": 119396
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 15.5,
+"bytes": 77876
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 15.2,
+"bytes": 76556
+}
+],
+"sec": 394.9,
+"bytes": 1981744
 }
 }
