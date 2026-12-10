@@ -18030,5 +18030,113 @@
 ],
 "sec": 347.3,
 "bytes": 1744504
+},
+"168": {
+"name": "Purpura thrombopénique immunologique",
+"hash": "b42362ffb567",
+"h2": "ef9ef873",
+"v": "ariane3",
+"chapters": [
+{
+"key": "intro",
+"title": "Introduction",
+"file": "00-intro.mp3",
+"sec": 35.6,
+"bytes": 178316
+},
+{
+"key": "pts",
+"title": "Points clés",
+"file": "01-pts.mp3",
+"sec": 85.5,
+"bytes": 428276
+},
+{
+"key": "def",
+"title": "Définition",
+"file": "02-def.mp3",
+"sec": 15.8,
+"bytes": 79556
+},
+{
+"key": "epi",
+"title": "Épidémiologie",
+"file": "03-epi.mp3",
+"sec": 14.8,
+"bytes": 74756
+},
+{
+"key": "cau",
+"title": "Causes et facteurs de risque",
+"file": "04-cau.mp3",
+"sec": 14.0,
+"bytes": 70796
+},
+{
+"key": "phy",
+"title": "Physiopathologie",
+"file": "05-phy.mp3",
+"sec": 14.2,
+"bytes": 71636
+},
+{
+"key": "ana",
+"title": "Anatomopathologie",
+"file": "06-ana.mp3",
+"sec": 8.3,
+"bytes": 41876
+},
+{
+"key": "cli",
+"title": "Symptomatologie",
+"file": "07-cli.mp3",
+"sec": 27.4,
+"bytes": 137756
+},
+{
+"key": "dia",
+"title": "Diagnostic",
+"file": "08-dia.mp3",
+"sec": 29.5,
+"bytes": 147836
+},
+{
+"key": "exp",
+"title": "Explorations",
+"file": "09-exp.mp3",
+"sec": 8.1,
+"bytes": 41156
+},
+{
+"key": "tt",
+"title": "Traitement",
+"file": "10-tt.mp3",
+"sec": 53.7,
+"bytes": 269276
+},
+{
+"key": "sui",
+"title": "Suivi et pronostic",
+"file": "11-sui.mp3",
+"sec": 18.5,
+"bytes": 93116
+},
+{
+"key": "pre",
+"title": "Prévention",
+"file": "12-pre.mp3",
+"sec": 12.3,
+"bytes": 62156
+},
+{
+"key": "ref",
+"title": "Quand référer ou hospitaliser",
+"file": "13-ref.mp3",
+"sec": 12.2,
+"bytes": 61676
+}
+],
+"sec": 349.9,
+"bytes": 1758184
 }
 }
