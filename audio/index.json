@@ -5075,7 +5075,7 @@
 "name": "Lupus érythémateux systémique",
 "hash": "d5ad649c8024",
 "h2": "d325c600",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -5088,8 +5088,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 118.1,
-"bytes": 591236
+"sec": 117.8,
+"bytes": 589556
 },
 {
 "key": "def",
@@ -5137,8 +5137,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 41.4,
-"bytes": 207476
+"sec": 41.8,
+"bytes": 209636
 },
 {
 "key": "exp",
@@ -5151,8 +5151,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 87.7,
-"bytes": 438836
+"sec": 86.7,
+"bytes": 434156
 },
 {
 "key": "sui",
@@ -5165,8 +5165,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 17.6,
-"bytes": 88556
+"sec": 17.5,
+"bytes": 88196
 },
 {
 "key": "ref",
@@ -5176,8 +5176,8 @@
 "bytes": 109676
 }
 ],
-"sec": 537.2,
-"bytes": 2693584
+"sec": 536.2,
+"bytes": 2689024
 },
 "50": {
 "name": "Thrombose veineuse profonde et embolie pulmonaire",
