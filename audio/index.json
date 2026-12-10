@@ -4643,7 +4643,7 @@
 "name": "Glomérulonéphrite aiguë (syndrome néphritique)",
 "hash": "c8ea621ebc4a",
 "h2": "33780f5e",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -4719,8 +4719,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 72.3,
-"bytes": 361796
+"sec": 72.4,
+"bytes": 362396
 },
 {
 "key": "sui",
@@ -4740,12 +4740,12 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 22.9,
-"bytes": 115196
+"sec": 22.8,
+"bytes": 114356
 }
 ],
 "sec": 516.4,
-"bytes": 2589064
+"bytes": 2588824
 },
 "46": {
 "name": "Pancréatite aiguë",
