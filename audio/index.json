@@ -8855,7 +8855,7 @@
 "name": "Trypanosomiase humaine africaine",
 "hash": "64b9ba4d93e6",
 "h2": "d685d24e",
-"v": "ariane3",
+"v": "ariane3-c2",
 "chapters": [
 {
 "key": "intro",
@@ -8882,8 +8882,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 57.9,
-"bytes": 290276
+"sec": 57.8,
+"bytes": 289316
 },
 {
 "key": "cau",
@@ -8910,15 +8910,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 96.6,
-"bytes": 483476
+"sec": 96.4,
+"bytes": 482636
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 77.3,
-"bytes": 386876
+"sec": 77.9,
+"bytes": 389876
 },
 {
 "key": "exp",
@@ -8931,8 +8931,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 155.7,
-"bytes": 779156
+"sec": 156.2,
+"bytes": 781316
 },
 {
 "key": "sui",
@@ -8956,8 +8956,8 @@
 "bytes": 146756
 }
 ],
-"sec": 795.5,
-"bytes": 3985384
+"sec": 796.3,
+"bytes": 3988744
 },
 "84": {
 "name": "Gale",
