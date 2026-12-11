@@ -1,9 +1,9 @@
 {
- "versionCode": 569,
- "versionName": "1.569",
+ "versionCode": 570,
+ "versionName": "1.570",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17448586,
- "sha256": "6f4542e004fdd9ed93b7953d128b4a4b74ffd0e3cbd43b359dd1dc98412a67ec",
- "notes": "ECG : 6 nouveaux chapitres dont un quiz de lecture de tracés (hypertrophies, ioniques/EP/péricardite/QT, cardiomyopathies et valvulopathies, mort subite et syncope, variantes normales et stimulateurs), 18 tracés dessinés ; dictionnaire : 223 termes d’ECG avec définition et « à retenir ».",
- "date": "2026-12-10"
+ "size": 18096607,
+ "sha256": "f2e9dfbd7a5287d75fc5221218ed23b888e0bbd4703fc2fbf90456f71bc0035d",
+ "notes": "Nouvelle animation d’ouverture de Clinicum : 3 secondes avec son, jouée une seule fois à chaque ouverture, pendant que l’application se prépare.",
+ "date": "2026-12-11"
 }
