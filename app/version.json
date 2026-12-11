@@ -1,9 +1,9 @@
 {
- "versionCode": 572,
- "versionName": "1.572",
+ "versionCode": 573,
+ "versionName": "1.573",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17074590,
- "sha256": "c3aae0abba00b519cc9e1e3ed5bbf2447752637afbf15bc2eeb10f06bf42e163",
- "notes": "Ouverture plus propre : plus d’écran sombre ni d’écran à moitié construit au lancement. Un écran clair avec le logo Clinicum s’affiche tout de suite, dans votre thème, puis l’application apparaît prête.",
+ "size": 17076152,
+ "sha256": "33e5ea4a3e2d183f56dbfaaf0285d44c9f8c126a7247443b3dd11f964b810d64",
+ "notes": "Nouveau : dans un sujet médical, glissez le doigt de droite à gauche pour passer au sujet suivant (de gauche à droite pour revenir au précédent).",
  "date": "2026-12-11"
 }
