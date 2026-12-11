@@ -1,9 +1,9 @@
 {
- "versionCode": 573,
- "versionName": "1.573",
+ "versionCode": 574,
+ "versionName": "1.574",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17076152,
- "sha256": "33e5ea4a3e2d183f56dbfaaf0285d44c9f8c126a7247443b3dd11f964b810d64",
+ "size": 17076146,
+ "sha256": "83ce0bf1ecc06344d20b494834e72469905a06d17641d565b04fe82bca5f7850",
  "notes": "Nouveau : dans un sujet médical, glissez le doigt de droite à gauche pour passer au sujet suivant (de gauche à droite pour revenir au précédent).",
  "date": "2026-12-11"
 }
