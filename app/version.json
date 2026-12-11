@@ -1,9 +1,9 @@
 {
- "versionCode": 570,
- "versionName": "1.570",
+ "versionCode": 571,
+ "versionName": "1.571",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 18096607,
- "sha256": "f2e9dfbd7a5287d75fc5221218ed23b888e0bbd4703fc2fbf90456f71bc0035d",
- "notes": "Nouvelle animation d’ouverture de Clinicum : 3 secondes avec son, jouée une seule fois à chaque ouverture, pendant que l’application se prépare.",
+ "size": 17038719,
+ "sha256": "baf12ad1aa35ee2478c09883c03480e6453fa824e14933556916e0fb56b1e9d6",
+ "notes": "Nouvelle animation d’ouverture de Clinicum, plus courte (2 secondes) et plus légère : cercle, battement de cœur, croix lumineuse et signature. Elle ne se joue qu’au premier lancement après chaque mise à jour ; ensuite l’application s’ouvre directement.",
  "date": "2026-12-11"
 }
