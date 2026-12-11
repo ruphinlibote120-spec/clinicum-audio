@@ -1,9 +1,9 @@
 {
- "versionCode": 574,
- "versionName": "1.574",
+ "versionCode": 575,
+ "versionName": "1.575",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17076146,
- "sha256": "83ce0bf1ecc06344d20b494834e72469905a06d17641d565b04fe82bca5f7850",
- "notes": "Nouveau : dans un sujet médical, glissez le doigt de droite à gauche pour passer au sujet suivant (de gauche à droite pour revenir au précédent).",
+ "size": 17078154,
+ "sha256": "900de8c51e437fb46db2d18555fd4e7292cd596f761348fcc7b638960581e8a9",
+ "notes": "Rufus parle maintenant avec la voix d’Ariane (avec Internet) ; sans Internet, il garde la voix d’Android.",
  "date": "2026-12-11"
 }
