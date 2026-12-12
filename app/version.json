@@ -1,9 +1,9 @@
 {
- "versionCode": 581,
- "versionName": "1.581",
+ "versionCode": 582,
+ "versionName": "1.582",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17088012,
- "sha256": "8c2b5fba30aeabcddd68805cc03cf1de0b407953a01050d149af16f1873aa7d7",
- "notes": "Barre de lecture audio : détection du pont Android renforcée, et la ligne « Barre de notification » du lecteur est toujours visible avec la cause exacte si la barre ne peut pas s’afficher.",
+ "size": 17252699,
+ "sha256": "9ab0836b67a470fb385a25fae165a0d075029e11387a7bcbefba8cfabf9e1803",
+ "notes": "Barre de lecture audio : logo Clinicum à gauche du titre, boutons précédent, reculer 10 s, lecture, avancer 10 s, suivant, et une petite carte « Lecture continue » et « Réglages » (vitesse, répétition, minuterie de sommeil).",
  "date": "2026-12-12"
 }
