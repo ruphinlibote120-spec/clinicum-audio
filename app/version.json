@@ -1,9 +1,9 @@
 {
- "versionCode": 576,
- "versionName": "1.576",
+ "versionCode": 577,
+ "versionName": "1.577",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17081677,
- "sha256": "d0edba35373bffd59f4d417858e2694a58aa87e61eaad4df30685102d6489ce2",
- "notes": "Le message du jour est plus beau, et chaque partie (signe ou syndrome, triade, mot médical) se partage en image sur WhatsApp.",
+ "size": 17083783,
+ "sha256": "10c636e5f42b6b51d948ac2806d2ef689129ee0f862435709052dca6ac8dd19f",
+ "notes": "Mode sombre plus soigné, sujets médicaux présentés par grandes cartes de spécialités, et mêmes couleurs et arrondis partout dans l’application.",
  "date": "2026-12-12"
 }
