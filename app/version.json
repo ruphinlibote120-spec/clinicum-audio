@@ -1,9 +1,9 @@
 {
- "versionCode": 580,
- "versionName": "1.580",
+ "versionCode": 581,
+ "versionName": "1.581",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17087404,
- "sha256": "59da0ee9aa9c3894ac2ae1473063b81eb9585ac280e9e462a29bbbdfd57ccca0",
- "notes": "Barre de lecture audio : l’autorisation « Notifications » est demandée au premier lancement et, si elle a été refusée, le bouton « Barre de notification » ouvre directement les réglages de Clinicum.",
+ "size": 17088012,
+ "sha256": "8c2b5fba30aeabcddd68805cc03cf1de0b407953a01050d149af16f1873aa7d7",
+ "notes": "Barre de lecture audio : détection du pont Android renforcée, et la ligne « Barre de notification » du lecteur est toujours visible avec la cause exacte si la barre ne peut pas s’afficher.",
  "date": "2026-12-12"
 }
