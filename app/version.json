@@ -1,9 +1,9 @@
 {
- "versionCode": 578,
- "versionName": "1.578",
+ "versionCode": 579,
+ "versionName": "1.579",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17084792,
- "sha256": "d3a1f1f5bc80f495531100da43c77938ef4b400b8bd633595684faf758e07b4a",
- "notes": "Sujets médicaux : liste des spécialités plus sobre, une seule couleur, classée par ordre alphabétique par défaut (ou par domaines au choix).",
+ "size": 17086698,
+ "sha256": "f5c85ec8d284b8509b1b88e1a91ee8f24c8097af1090b44024fd8d14710a073d",
+ "notes": "Recherche plus intelligente : suggestions dès les premières lettres, correction des fautes de frappe, mots courants reconnus, recherches récentes.",
  "date": "2026-12-12"
 }
