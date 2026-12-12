@@ -1,9 +1,9 @@
 {
- "versionCode": 575,
- "versionName": "1.575",
+ "versionCode": 576,
+ "versionName": "1.576",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17078154,
- "sha256": "900de8c51e437fb46db2d18555fd4e7292cd596f761348fcc7b638960581e8a9",
- "notes": "Rufus parle maintenant avec la voix d’Ariane (avec Internet) ; sans Internet, il garde la voix d’Android.",
- "date": "2026-12-11"
+ "size": 17081677,
+ "sha256": "d0edba35373bffd59f4d417858e2694a58aa87e61eaad4df30685102d6489ce2",
+ "notes": "Le message du jour est plus beau, et chaque partie (signe ou syndrome, triade, mot médical) se partage en image sur WhatsApp.",
+ "date": "2026-12-12"
 }
