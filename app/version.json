@@ -1,9 +1,9 @@
 {
- "versionCode": 579,
- "versionName": "1.579",
+ "versionCode": 580,
+ "versionName": "1.580",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17086698,
- "sha256": "f5c85ec8d284b8509b1b88e1a91ee8f24c8097af1090b44024fd8d14710a073d",
- "notes": "Recherche plus intelligente : suggestions dès les premières lettres, correction des fautes de frappe, mots courants reconnus, recherches récentes.",
+ "size": 17087404,
+ "sha256": "59da0ee9aa9c3894ac2ae1473063b81eb9585ac280e9e462a29bbbdfd57ccca0",
+ "notes": "Barre de lecture audio : l’autorisation « Notifications » est demandée au premier lancement et, si elle a été refusée, le bouton « Barre de notification » ouvre directement les réglages de Clinicum.",
  "date": "2026-12-12"
 }
