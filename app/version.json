@@ -1,9 +1,9 @@
 {
- "versionCode": 594,
- "versionName": "1.594",
+ "versionCode": 595,
+ "versionName": "1.595",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17291923,
- "sha256": "a089c858b95d51f0eb9538778fda15b5c565e29459fc0ca58a6f33c0e2a71781",
- "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (travail prématuré, rétinoblastome, intoxication au méthanol, constipation, pneumopathie d’inhalation, poliomyélite et paralysie flasque aiguë, infection puerpérale, hyperthermie maligne) : signes, examens, doses et conduite à tenir.",
+ "size": 17294779,
+ "sha256": "0e38ee658d5484a7a9d93e4f0e971686a8347b973f0ddb4ba554a8264ef76d96",
+ "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (ostéoporose, conjonctivite, dermatite atopique, insuffisance respiratoire chronique, torsion testiculaire, prostatite aiguë, strabisme et amblyopie, urticaire) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
