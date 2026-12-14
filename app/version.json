@@ -1,9 +1,9 @@
 {
- "versionCode": 598,
- "versionName": "1.598",
+ "versionCode": 599,
+ "versionName": "1.599",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17306464,
- "sha256": "a8445c57ba969bc916869116a4c9e4d8333a062b03ef6a51d91f37ca127b5de0",
- "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (induction à séquence rapide et intubation difficile, sinusite, suicide et tentative de suicide, rupture utérine, cancer de la vessie, otite moyenne chronique, troubles du sommeil, dyspnée aiguë) : signes, examens, doses et conduite à tenir.",
+ "size": 17310707,
+ "sha256": "ef79ba634098594c01cc44ad919e321b1fec806c5c4bcca2fae2b18359783495",
+ "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (abdomen aigu chirurgical, troubles liés aux substances, soins palliatifs, hypertension rénovasculaire, tumeurs cérébrales, traumatisme oculaire, grossesse gémellaire, épistaxis) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
