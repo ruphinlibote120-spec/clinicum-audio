@@ -1,9 +1,9 @@
 {
- "versionCode": 601,
- "versionName": "1.601",
+ "versionCode": 602,
+ "versionName": "1.602",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17317522,
- "sha256": "6ad36f7111f355fd422cd12f6fcba555ac17229eb2342a8ef25ce29e74a084e2",
- "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (cardiopathies congénitales, gangrène et fasciite nécrosante, bronchectasies, noma, nutrition en phase critique, hyperparathyroïdie, douleur cancéreuse et opioïdes, trichomonose et candidose vaginale) : signes, examens, doses et conduite à tenir.",
+ "size": 17320058,
+ "sha256": "9883d8d88d3271b73552732bb71357f654ff480f6aea797f44b61d020c9eba41",
+ "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (fracture supracondylienne et Volkmann, soins palliatifs, prise en charge de la douleur, consultation prénatale, érysipèle et cellulite, coqueluche, hyperprolactinémie, toxoplasmose cérébrale) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
