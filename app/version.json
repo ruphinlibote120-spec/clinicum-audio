@@ -1,9 +1,9 @@
 {
- "versionCode": 595,
- "versionName": "1.595",
+ "versionCode": 596,
+ "versionName": "1.596",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17294779,
- "sha256": "0e38ee658d5484a7a9d93e4f0e971686a8347b973f0ddb4ba554a8264ef76d96",
- "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (ostéoporose, conjonctivite, dermatite atopique, insuffisance respiratoire chronique, torsion testiculaire, prostatite aiguë, strabisme et amblyopie, urticaire) : signes, examens, doses et conduite à tenir.",
+ "size": 17298345,
+ "sha256": "10835ea5946c104a85f815491463d6402a6b6e43267e0eae946dee27e7b4da0e",
+ "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (choc hypovolémique, hémoptysie, douleur et nausées postopératoires, abcès cutanés et impétigo, cancer de la cavité buccale, phimosis et circoncision, lymphome de Hodgkin, polytraumatisé) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
