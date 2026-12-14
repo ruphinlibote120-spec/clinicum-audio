@@ -1,9 +1,9 @@
 {
- "versionCode": 605,
- "versionName": "1.605",
+ "versionCode": 606,
+ "versionName": "1.606",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17332405,
- "sha256": "72a619b0381f301e11ceb59731c2d43e84c3ad207c9e77b9ca223569a32f58ad",
- "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (traumatismes abdominaux, contraception, rhinite allergique, cancer du testicule, diabète de type 1, coup de chaleur et hypothermie, cancer du rein, maladies inflammatoires de l’intestin) : signes, examens, doses et conduite à tenir.",
+ "size": 17337482,
+ "sha256": "3d15560726cf57c0b8f1125f3b7a67de3160501b21a1d13fea30a6bc10a2269a",
+ "notes": "Sujets médicaux : textes approfondis pour 8 fiches (cardiomyopathie du péripartum, rachianesthésie, brûlures, prévention des infections et hygiène hospitalière, péricardite et tamponnade, thalassémies, hernies) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
