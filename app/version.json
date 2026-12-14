@@ -1,9 +1,9 @@
 {
- "versionCode": 590,
- "versionName": "1.590",
+ "versionCode": 591,
+ "versionName": "1.591",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17282598,
- "sha256": "72a17fa26d628a7a10cc86ea529c1ed5e532e7606decfbb07df1bd4437073ee4",
- "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (rachitisme, gingivite et parodontite, scorpion, entorse de la cheville, trachome, néphroblastome, chutes du sujet âgé, hémorragie digestive basse) : signes, examens, doses et conduite à tenir.",
+ "size": 17285329,
+ "sha256": "d9c7e77e380340d0a0078c668f2bb13a451ee30deecef4e4c2267e563a72efac",
+ "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (phéochromocytome, spondylarthrite, cataracte, psoriasis, incontinence urinaire, cancer de l’ovaire, lymphomes non hodgkiniens, névralgie du trijumeau) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
