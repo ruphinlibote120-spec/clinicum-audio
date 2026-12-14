@@ -1,9 +1,9 @@
 {
- "versionCode": 582,
- "versionName": "1.582",
+ "versionCode": 583,
+ "versionName": "1.583",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17252699,
- "sha256": "9ab0836b67a470fb385a25fae165a0d075029e11387a7bcbefba8cfabf9e1803",
- "notes": "Barre de lecture audio : logo Clinicum à gauche du titre, boutons précédent, reculer 10 s, lecture, avancer 10 s, suivant, et une petite carte « Lecture continue » et « Réglages » (vitesse, répétition, minuterie de sommeil).",
- "date": "2026-12-12"
+ "size": 17253118,
+ "sha256": "2ad092f30ac50276aa63e9ae8e402241c2c1117dea0fe7db7dc03bb9af6d6cfa",
+ "notes": "Sujets médicaux : la liste de A à Z s’ouvre par défaut, avec un bouton « Par spécialité » à côté. Barre de lecture audio : logo Clinicum à gauche du titre, boutons précédent, reculer 10 s, lecture, avancer 10 s, suivant, et une petite carte « Lecture continue » et « Réglages » (vitesse, répétition, minuterie de sommeil).",
+ "date": "2026-12-14"
 }
