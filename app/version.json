@@ -1,9 +1,9 @@
 {
- "versionCode": 611,
- "versionName": "1.611",
+ "versionCode": 612,
+ "versionName": "1.612",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17355778,
- "sha256": "f0892734abce64173cbc88f54c136ba1c91092b1d5d955229ab24c7f2d8146f1",
- "notes": "Sujets médicaux : textes approfondis pour 8 fiches (plaies et tétanos, appendicite, pneumoconioses, laryngites de l’enfant, kwashiorkor et malnutrition modérée, COVID-19, rétinopathie diabétique et hypertensive, peste) : signes, examens, doses et conduite à tenir.",
+ "size": 17359670,
+ "sha256": "be62e91af45c2865bc3b4609925f8baf5b24f836478724719fea64910edc0f55",
+ "notes": "Sujets médicaux : textes approfondis pour 8 fiches (cancer du pancréas, baisse brutale de la vision, tuberculose multirésistante, leptospirose, charbon, rickettsioses, fièvre récurrente, maladie à virus Marburg) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
