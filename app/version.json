@@ -1,9 +1,9 @@
 {
- "versionCode": 607,
- "versionName": "1.607",
+ "versionCode": 608,
+ "versionName": "1.608",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17342156,
- "sha256": "7c6a7f50953f8310ffafd841b47e231c9e3949b1e648d7191643c99143f3cbb3",
- "notes": "Sujets médicaux : textes approfondis pour 8 fiches (valvulopathies, pneumocystose, ménopause, mal de Pott, suivi du nourrisson et PEV, béribéri et pellagre, dystocie et dystocie des épaules, évaluation préopératoire) : signes, examens, doses et conduite à tenir.",
+ "size": 17346055,
+ "sha256": "3aa73f190f38cf012ce72bdbdedbb9d5216e3af7186e150c6fd43731c4b35d24",
+ "notes": "Sujets médicaux : textes approfondis pour 8 fiches (Konzo, surveillance épidémiologique et riposte, infection du site opératoire, abcès péri-amygdalien, fracture de la diaphyse fémorale, carences en micronutriments, dénutrition de l’adulte et du sujet âgé, cancer du nasopharynx) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
