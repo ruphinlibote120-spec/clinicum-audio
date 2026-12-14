@@ -1,9 +1,9 @@
 {
- "versionCode": 591,
- "versionName": "1.591",
+ "versionCode": 592,
+ "versionName": "1.592",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17285329,
- "sha256": "d9c7e77e380340d0a0078c668f2bb13a451ee30deecef4e4c2267e563a72efac",
- "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (phéochromocytome, spondylarthrite, cataracte, psoriasis, incontinence urinaire, cancer de l’ovaire, lymphomes non hodgkiniens, névralgie du trijumeau) : signes, examens, doses et conduite à tenir.",
+ "size": 17287247,
+ "sha256": "5349f0b6a7ff6cf1125ce30be2ca93acd7481480b223e1d5cb95f8764a66684b",
+ "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (bronchite aiguë, syndrome des loges, arthrose, escarres, stomatites et candidose buccale, noyade, abcès et fistule anale, apnées du sommeil) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
