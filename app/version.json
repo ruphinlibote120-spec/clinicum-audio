@@ -1,9 +1,9 @@
 {
- "versionCode": 588,
- "versionName": "1.588",
+ "versionCode": 589,
+ "versionName": "1.589",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17274145,
- "sha256": "9a09a65380feef19c97867ecae08f82628c55bcdd1099aca505091a9ac99bf9b",
- "notes": "Sujets médicaux : textes approfondis pour 10 nouvelles fiches (lavage gastrique et antidotes, cricothyroïdotomie, garrot et hémostase, luxations, drainage d’abcès, tests rapides VIH-syphilis-hépatite B, dépistage de la malnutrition, ictère du nouveau-né, dépistage du cancer du col, plâtres et attelles).",
+ "size": 17279393,
+ "sha256": "435c346497d4e47e30233e46de6bd404c3ca1d344e43a209bafda4a90dfe4015",
+ "notes": "Sujets médicaux : textes approfondis pour 8 pathologies chirurgicales et orthopédiques de l’enfant (hernie inguinale, spina bifida, pied bot, cryptorchidie, sténose du pylore, prolapsus rectal, invagination intestinale, malformations anorectales) : épidémiologie, causes, physiopathologie, clinique, diagnostic, traitement et suivi.",
  "date": "2026-12-14"
 }
