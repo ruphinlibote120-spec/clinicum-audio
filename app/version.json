@@ -1,9 +1,9 @@
 {
- "versionCode": 599,
- "versionName": "1.599",
+ "versionCode": 600,
+ "versionName": "1.600",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17310707,
- "sha256": "ef79ba634098594c01cc44ad919e321b1fec806c5c4bcca2fae2b18359783495",
- "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (abdomen aigu chirurgical, troubles liés aux substances, soins palliatifs, hypertension rénovasculaire, tumeurs cérébrales, traumatisme oculaire, grossesse gémellaire, épistaxis) : signes, examens, doses et conduite à tenir.",
+ "size": 17314559,
+ "sha256": "424cd3e1fd72779c381354114d9e51d91b454c71ff28164b0e9b658c4a10bb66",
+ "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (PTME du VIH, fibrose pulmonaire, CIVD, fractures courantes, glaucome, violences sexuelles et prophylaxie, sclérose en plaques, constat de décès) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
