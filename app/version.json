@@ -1,9 +1,9 @@
 {
- "versionCode": 584,
- "versionName": "1.584",
+ "versionCode": 585,
+ "versionName": "1.585",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17256256,
- "sha256": "c92c5db08c3bed016eeb79cae5d7cb566cb43eb0abdb74d044535a368dfcde88",
- "notes": "Sujets médicaux : textes approfondis pour 5 fiches (ponction lombaire, drainage thoracique, transfusion sanguine, algorithme de la fièvre de l’enfant, algorithme de l’état de choc) avec technique détaillée, interprétation, doses, complications et conduite à tenir.",
+ "size": 17256778,
+ "sha256": "c97819768d462d136a9d5d6e3bab0ef84efef0976becda95a9d01eea71cdd6a6",
+ "notes": "Dictionnaire : ajout des syndromes de Marchiafava-Bignami et de Marchiafava-Micheli (hémoglobinurie paroxystique nocturne). Sujets médicaux : textes approfondis pour 5 fiches (ponction lombaire, drainage thoracique, transfusion sanguine, algorithmes fièvre de l’enfant et état de choc).",
  "date": "2026-12-14"
 }
