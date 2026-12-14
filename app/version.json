@@ -1,9 +1,9 @@
 {
- "versionCode": 592,
- "versionName": "1.592",
+ "versionCode": 593,
+ "versionName": "1.593",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17287247,
- "sha256": "5349f0b6a7ff6cf1125ce30be2ca93acd7481480b223e1d5cb95f8764a66684b",
- "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (bronchite aiguë, syndrome des loges, arthrose, escarres, stomatites et candidose buccale, noyade, abcès et fistule anale, apnées du sommeil) : signes, examens, doses et conduite à tenir.",
+ "size": 17289262,
+ "sha256": "ecd00f8687a4dcfcdc24209405198a377ceb67ba8a490c75b549ed264ea9926a",
+ "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (rétention aiguë d’urine, myasthénie, hémorroïdes et fissure anale, dyslipidémies, cancer de l’endomètre, intoxication aux benzodiazépines, fracture ouverte, hypertrophie bénigne de la prostate) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
