@@ -1,9 +1,9 @@
 {
- "versionCode": 608,
- "versionName": "1.608",
+ "versionCode": 609,
+ "versionName": "1.609",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17346055,
- "sha256": "3aa73f190f38cf012ce72bdbdedbb9d5216e3af7186e150c6fd43731c4b35d24",
- "notes": "Sujets médicaux : textes approfondis pour 8 fiches (Konzo, surveillance épidémiologique et riposte, infection du site opératoire, abcès péri-amygdalien, fracture de la diaphyse fémorale, carences en micronutriments, dénutrition de l’adulte et du sujet âgé, cancer du nasopharynx) : signes, examens, doses et conduite à tenir.",
+ "size": 17349455,
+ "sha256": "713c9561f09502ac730a7d296e1109a6def6b7d06dbdd3e20692d15e6167efbf",
+ "notes": "Sujets médicaux : textes approfondis pour 8 fiches (uvéites, affections du scrotum, asphyxie périnatale, sarcoïdose, cryptococcose, œil rouge, kératite et ulcère de cornée, prématurité et faible poids de naissance) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
