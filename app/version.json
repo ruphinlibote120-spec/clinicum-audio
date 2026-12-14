@@ -1,9 +1,9 @@
 {
- "versionCode": 593,
- "versionName": "1.593",
+ "versionCode": 594,
+ "versionName": "1.594",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17289262,
- "sha256": "ecd00f8687a4dcfcdc24209405198a377ceb67ba8a490c75b549ed264ea9926a",
- "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (rétention aiguë d’urine, myasthénie, hémorroïdes et fissure anale, dyslipidémies, cancer de l’endomètre, intoxication aux benzodiazépines, fracture ouverte, hypertrophie bénigne de la prostate) : signes, examens, doses et conduite à tenir.",
+ "size": 17291923,
+ "sha256": "a089c858b95d51f0eb9538778fda15b5c565e29459fc0ca58a6f33c0e2a71781",
+ "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (travail prématuré, rétinoblastome, intoxication au méthanol, constipation, pneumopathie d’inhalation, poliomyélite et paralysie flasque aiguë, infection puerpérale, hyperthermie maligne) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
