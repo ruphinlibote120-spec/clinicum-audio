@@ -1,9 +1,9 @@
 {
- "versionCode": 600,
- "versionName": "1.600",
+ "versionCode": 601,
+ "versionName": "1.601",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17314559,
- "sha256": "424cd3e1fd72779c381354114d9e51d91b454c71ff28164b0e9b658c4a10bb66",
- "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (PTME du VIH, fibrose pulmonaire, CIVD, fractures courantes, glaucome, violences sexuelles et prophylaxie, sclérose en plaques, constat de décès) : signes, examens, doses et conduite à tenir.",
+ "size": 17317522,
+ "sha256": "6ad36f7111f355fd422cd12f6fcba555ac17229eb2342a8ef25ce29e74a084e2",
+ "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (cardiopathies congénitales, gangrène et fasciite nécrosante, bronchectasies, noma, nutrition en phase critique, hyperparathyroïdie, douleur cancéreuse et opioïdes, trichomonose et candidose vaginale) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
