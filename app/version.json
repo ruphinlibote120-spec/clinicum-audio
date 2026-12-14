@@ -1,9 +1,9 @@
 {
- "versionCode": 586,
- "versionName": "1.586",
+ "versionCode": 587,
+ "versionName": "1.587",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17265333,
- "sha256": "8326f34db74a9a8c152f345e5a108a4ddc625916327f30f52a6b2ce84b962795",
- "notes": "Sujets médicaux : textes approfondis pour 12 nouvelles fiches (convulsions, déshydratation, coma, douleur thoracique, céphalée, anémie, douleur abdominale, fièvre de l’adulte, oxygénothérapie, voie intra-osseuse, sondage vésical, injections) : doses, détails de technique, pièges, suivi et prévention. Dictionnaire : syndromes de Marchiafava-Bignami et de Marchiafava-Micheli.",
+ "size": 17271635,
+ "sha256": "b299fa2f2ac05fdad282755e3177512a244ad14d264bfdbf8cdd08228ce28f47",
+ "notes": "Sujets médicaux : textes approfondis pour 14 nouvelles fiches (sonde nasogastrique, paraphimosis, glycémie et TDR, suture des plaies, ponctions pleurale, d’ascite, artérielle et articulaire, épistaxis, escarres, circoncision, nébulisation, dystocie des épaules, hémorragie du post-partum, cardiotocographie) avec seuils, doses, pièges et conduite à tenir.",
  "date": "2026-12-14"
 }
