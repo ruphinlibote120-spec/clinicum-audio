@@ -1,9 +1,9 @@
 {
- "versionCode": 587,
- "versionName": "1.587",
+ "versionCode": 588,
+ "versionName": "1.588",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17271635,
- "sha256": "b299fa2f2ac05fdad282755e3177512a244ad14d264bfdbf8cdd08228ce28f47",
- "notes": "Sujets médicaux : textes approfondis pour 14 nouvelles fiches (sonde nasogastrique, paraphimosis, glycémie et TDR, suture des plaies, ponctions pleurale, d’ascite, artérielle et articulaire, épistaxis, escarres, circoncision, nébulisation, dystocie des épaules, hémorragie du post-partum, cardiotocographie) avec seuils, doses, pièges et conduite à tenir.",
+ "size": 17274145,
+ "sha256": "9a09a65380feef19c97867ecae08f82628c55bcdd1099aca505091a9ac99bf9b",
+ "notes": "Sujets médicaux : textes approfondis pour 10 nouvelles fiches (lavage gastrique et antidotes, cricothyroïdotomie, garrot et hémostase, luxations, drainage d’abcès, tests rapides VIH-syphilis-hépatite B, dépistage de la malnutrition, ictère du nouveau-né, dépistage du cancer du col, plâtres et attelles).",
  "date": "2026-12-14"
 }
