@@ -1,9 +1,9 @@
 {
- "versionCode": 606,
- "versionName": "1.606",
+ "versionCode": 607,
+ "versionName": "1.607",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17337482,
- "sha256": "3d15560726cf57c0b8f1125f3b7a67de3160501b21a1d13fea30a6bc10a2269a",
- "notes": "Sujets médicaux : textes approfondis pour 8 fiches (cardiomyopathie du péripartum, rachianesthésie, brûlures, prévention des infections et hygiène hospitalière, péricardite et tamponnade, thalassémies, hernies) : signes, examens, doses et conduite à tenir.",
+ "size": 17342156,
+ "sha256": "7c6a7f50953f8310ffafd841b47e231c9e3949b1e648d7191643c99143f3cbb3",
+ "notes": "Sujets médicaux : textes approfondis pour 8 fiches (valvulopathies, pneumocystose, ménopause, mal de Pott, suivi du nourrisson et PEV, béribéri et pellagre, dystocie et dystocie des épaules, évaluation préopératoire) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
