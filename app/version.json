@@ -1,9 +1,9 @@
 {
- "versionCode": 604,
- "versionName": "1.604",
+ "versionCode": 605,
+ "versionName": "1.605",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17327264,
- "sha256": "cf90a5595a327e5f38bc16d4551e21e568963bad4e1e64901b87dd09f7b796f5",
- "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (méningo-encéphalites, traumatisme du rachis, volet costal, vaccination, certificat médical, douleur neuropathique, dialyse, fistule obstétricale) : signes, examens, doses et conduite à tenir.",
+ "size": 17332405,
+ "sha256": "72a619b0381f301e11ceb59731c2d43e84c3ad207c9e77b9ca223569a32f58ad",
+ "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (traumatismes abdominaux, contraception, rhinite allergique, cancer du testicule, diabète de type 1, coup de chaleur et hypothermie, cancer du rein, maladies inflammatoires de l’intestin) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
