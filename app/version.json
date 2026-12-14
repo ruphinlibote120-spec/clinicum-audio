@@ -1,9 +1,9 @@
 {
- "versionCode": 610,
- "versionName": "1.610",
+ "versionCode": 611,
+ "versionName": "1.611",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17352303,
- "sha256": "31b53ead2bcdfa7144ddc331a8beb3a02dac92634efa0d9ef469140fa8e3bf55",
- "notes": "Sujets médicaux : textes approfondis pour 8 fiches (hématomes extradural et sous-dural, cardiomyopathies, paralysie faciale périphérique, corps étrangers, intoxication par le mercure et les métaux lourds, occlusion intestinale, carence en vitamine A, luxations) : signes, examens, doses et conduite à tenir.",
+ "size": 17355778,
+ "sha256": "f0892734abce64173cbc88f54c136ba1c91092b1d5d955229ab24c7f2d8146f1",
+ "notes": "Sujets médicaux : textes approfondis pour 8 fiches (plaies et tétanos, appendicite, pneumoconioses, laryngites de l’enfant, kwashiorkor et malnutrition modérée, COVID-19, rétinopathie diabétique et hypertensive, peste) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
