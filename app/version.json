@@ -1,9 +1,9 @@
 {
- "versionCode": 602,
- "versionName": "1.602",
+ "versionCode": 603,
+ "versionName": "1.603",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17320058,
- "sha256": "9883d8d88d3271b73552732bb71357f654ff480f6aea797f44b61d020c9eba41",
- "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (fracture supracondylienne et Volkmann, soins palliatifs, prise en charge de la douleur, consultation prénatale, érysipèle et cellulite, coqueluche, hyperprolactinémie, toxoplasmose cérébrale) : signes, examens, doses et conduite à tenir.",
+ "size": 17323326,
+ "sha256": "5bb51eeb9d3b671ae055ec184e313b737738d8ba0f51d1197413b34d90749dcf",
+ "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (cancer colorectal, allaitement et alimentation complémentaire, choc cardiogénique et OAP, gériatrie et chutes, purpura thrombopénique immunologique, déficit en G6PD, reflux gastro-œsophagien, cancer bronchique) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
