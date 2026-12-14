@@ -1,9 +1,9 @@
 {
- "versionCode": 596,
- "versionName": "1.596",
+ "versionCode": 597,
+ "versionName": "1.597",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17298345,
- "sha256": "10835ea5946c104a85f815491463d6402a6b6e43267e0eae946dee27e7b4da0e",
- "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (choc hypovolémique, hémoptysie, douleur et nausées postopératoires, abcès cutanés et impétigo, cancer de la cavité buccale, phimosis et circoncision, lymphome de Hodgkin, polytraumatisé) : signes, examens, doses et conduite à tenir.",
+ "size": 17302393,
+ "sha256": "d705060e8c41900e99d4df4719aae5f2e3df2749b6fa9fa7d353e2dbf8d307b8",
+ "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (carie et infections dentaires, cancer gastrique, diphtérie, crises psychogènes non épileptiques, toxicité des anesthésiques locaux, fracture de Pouteau-Colles, hypertension pulmonaire, abcès amibien du foie) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
