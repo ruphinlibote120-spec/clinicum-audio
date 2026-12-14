@@ -1,9 +1,9 @@
 {
- "versionCode": 589,
- "versionName": "1.589",
+ "versionCode": 590,
+ "versionName": "1.590",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17279393,
- "sha256": "435c346497d4e47e30233e46de6bd404c3ca1d344e43a209bafda4a90dfe4015",
- "notes": "Sujets médicaux : textes approfondis pour 8 pathologies chirurgicales et orthopédiques de l’enfant (hernie inguinale, spina bifida, pied bot, cryptorchidie, sténose du pylore, prolapsus rectal, invagination intestinale, malformations anorectales) : épidémiologie, causes, physiopathologie, clinique, diagnostic, traitement et suivi.",
+ "size": 17282598,
+ "sha256": "72a17fa26d628a7a10cc86ea529c1ed5e532e7606decfbb07df1bd4437073ee4",
+ "notes": "Sujets médicaux : textes approfondis pour 8 pathologies (rachitisme, gingivite et parodontite, scorpion, entorse de la cheville, trachome, néphroblastome, chutes du sujet âgé, hémorragie digestive basse) : signes, examens, doses et conduite à tenir.",
  "date": "2026-12-14"
 }
