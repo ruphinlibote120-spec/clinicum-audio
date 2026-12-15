@@ -2590,7 +2590,7 @@
 "25": {
 "name": "Épilepsie et état de mal épileptique",
 "hash": "357f32476e75",
-"h2": "5df6f45a",
+"h2": "a0dccd19",
 "v": "ariane3",
 "chapters": [
 {
@@ -2698,7 +2698,7 @@
 "26": {
 "name": "Pré-éclampsie et éclampsie",
 "hash": "220877ed8691",
-"h2": "79e1eb29",
+"h2": "67dc8ad5",
 "v": "ariane3",
 "chapters": [
 {
@@ -2806,7 +2806,7 @@
 "27": {
 "name": "Malnutrition aiguë sévère de l’enfant",
 "hash": "ca37154842b2",
-"h2": "6b53f2ac",
+"h2": "b5252015",
 "v": "ariane3",
 "chapters": [
 {
@@ -3022,7 +3022,7 @@
 "29": {
 "name": "Hémorragie du post-partum",
 "hash": "113e5a436990",
-"h2": "9dc29d4f",
+"h2": "017abe38",
 "v": "ariane3",
 "chapters": [
 {
@@ -3130,7 +3130,7 @@
 "30": {
 "name": "Diarrhée aiguë de l’enfant",
 "hash": "b7e90e34c2df",
-"h2": "eb20f2b3",
+"h2": "83608672",
 "v": "ariane3",
 "chapters": [
 {
@@ -3238,7 +3238,7 @@
 "31": {
 "name": "Envenimation par morsure de serpent",
 "hash": "cefc7c3f7069",
-"h2": "2442faee",
+"h2": "fccf0fc2",
 "v": "ariane3",
 "chapters": [
 {
@@ -3670,7 +3670,7 @@
 "39": {
 "name": "Schistosomiase (bilharziose)",
 "hash": "1c526a96fcc1",
-"h2": "278597d0",
+"h2": "d4d8757f",
 "v": "ariane3",
 "chapters": [
 {
@@ -3778,7 +3778,7 @@
 "41": {
 "name": "Lèpre",
 "hash": "e8755a6ff6b9",
-"h2": "b6866997",
+"h2": "c0cd53dd",
 "v": "ariane3",
 "chapters": [
 {
@@ -3886,7 +3886,7 @@
 "42": {
 "name": "Rhumatisme articulaire aigu et cardiopathie rhumatismale",
 "hash": "c83ad88adee2",
-"h2": "b63686a6",
+"h2": "eaea0554",
 "v": "ariane3",
 "chapters": [
 {
@@ -5830,7 +5830,7 @@
 "55": {
 "name": "Dengue",
 "hash": "f1dc9e199b0b",
-"h2": "d6285114",
+"h2": "f3a37bcc",
 "v": "ariane3",
 "chapters": [
 {
@@ -6154,7 +6154,7 @@
 "58": {
 "name": "Fièvre de Lassa",
 "hash": "3473d814e153",
-"h2": "db243763",
+"h2": "c7c2d992",
 "v": "ariane3",
 "chapters": [
 {
@@ -6262,7 +6262,7 @@
 "59": {
 "name": "Infection néonatale",
 "hash": "d0c2f35bca5d",
-"h2": "0813a4aa",
+"h2": "df49a488",
 "v": "ariane3",
 "chapters": [
 {
@@ -7558,7 +7558,7 @@
 "71": {
 "name": "Infections sexuellement transmissibles",
 "hash": "04349d0cd90e",
-"h2": "6a206721",
+"h2": "269b9a7b",
 "v": "ariane3",
 "chapters": [
 {
@@ -8854,7 +8854,7 @@
 "83": {
 "name": "Trypanosomiase humaine africaine",
 "hash": "64b9ba4d93e6",
-"h2": "d685d24e",
+"h2": "79f7a158",
 "v": "ariane3-c2",
 "chapters": [
 {
@@ -9502,7 +9502,7 @@
 "89": {
 "name": "Onchocercose",
 "hash": "5f2305e8416c",
-"h2": "0d1ce4bb",
+"h2": "308b38ce",
 "v": "ariane3-c2",
 "chapters": [
 {
@@ -9610,7 +9610,7 @@
 "90": {
 "name": "Filarioses lymphatiques et loase",
 "hash": "0cd4e90ed5e8",
-"h2": "08ef5aea",
+"h2": "c26b1c17",
 "v": "ariane3",
 "chapters": [
 {
