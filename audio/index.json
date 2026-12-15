@@ -1401,23 +1401,23 @@
 },
 "14": {
 "name": "Anémies",
-"hash": "6d0bfb4f62b7",
+"hash": "beee4eb08795",
 "h2": "c7f88700",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 36.6,
-"bytes": 183476
+"sec": 36.4,
+"bytes": 182636
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 119.7,
-"bytes": 599036
+"sec": 149.2,
+"bytes": 746516
 },
 {
 "key": "def",
@@ -1451,8 +1451,8 @@
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 15.9,
-"bytes": 80036
+"sec": 15.7,
+"bytes": 79196
 },
 {
 "key": "cli",
@@ -1479,8 +1479,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 116.0,
-"bytes": 580796
+"sec": 130.4,
+"bytes": 652316
 },
 {
 "key": "sui",
@@ -1504,8 +1504,8 @@
 "bytes": 118436
 }
 ],
-"sec": 593.0,
-"bytes": 2972584
+"sec": 636.5,
+"bytes": 3189904
 },
 "15": {
 "name": "Fièvre typhoïde",
