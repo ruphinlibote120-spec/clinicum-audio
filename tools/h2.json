@@ -33,7 +33,7 @@
 },
 "8": {
 "name": "Acidocétose diabétique",
-"h2": "9e01e1c2"
+"h2": "f9cdc79d"
 },
 "9": {
 "name": "Insuffisance rénale aiguë",
@@ -137,7 +137,7 @@
 },
 "34": {
 "name": "Goutte",
-"h2": "be84c041"
+"h2": "f8d9e4c2"
 },
 "35": {
 "name": "Fibrillation atriale",
@@ -177,11 +177,11 @@
 },
 "44": {
 "name": "Hypothyroïdie",
-"h2": "b6df85c6"
+"h2": "9534307b"
 },
 "45": {
 "name": "Glomérulonéphrite aiguë (syndrome néphritique)",
-"h2": "33780f5e"
+"h2": "11507529"
 },
 "46": {
 "name": "Pancréatite aiguë",
@@ -197,11 +197,11 @@
 },
 "49": {
 "name": "Lupus érythémateux systémique",
-"h2": "d325c600"
+"h2": "ee9eb0e8"
 },
 "50": {
 "name": "Thrombose veineuse profonde et embolie pulmonaire",
-"h2": "9f898013"
+"h2": "a502bbd8"
 },
 "51": {
 "name": "Insuffisance hépatique aiguë",
@@ -213,7 +213,7 @@
 },
 "53": {
 "name": "Choc anaphylactique",
-"h2": "a15e8aef"
+"h2": "6a9c7be6"
 },
 "54": {
 "name": "Arrêt cardiaque et réanimation cardiopulmonaire",
@@ -301,7 +301,7 @@
 },
 "75": {
 "name": "Dépression",
-"h2": "3bfc529b"
+"h2": "f72e5381"
 },
 "76": {
 "name": "Schizophrénie et troubles psychotiques",
@@ -313,7 +313,7 @@
 },
 "78": {
 "name": "Délirium (état confusionnel aigu)",
-"h2": "8fd7cdea"
+"h2": "ae44ef17"
 },
 "79": {
 "name": "Démence",
@@ -325,11 +325,11 @@
 },
 "81": {
 "name": "Maladie de Parkinson",
-"h2": "8251ec11"
+"h2": "7b029d82"
 },
 "82": {
 "name": "Neuropathies périphériques",
-"h2": "0ed6587a"
+"h2": "44544028"
 },
 "83": {
 "name": "Trypanosomiase humaine africaine",
@@ -349,7 +349,7 @@
 },
 "87": {
 "name": "Sarcome de Kaposi",
-"h2": "e628be22"
+"h2": "ba3814cd"
 },
 "88": {
 "name": "Ulcère de Buruli",
@@ -373,7 +373,7 @@
 },
 "93": {
 "name": "Lombalgie",
-"h2": "8a8f2553"
+"h2": "8e46c181"
 },
 "94": {
 "name": "Lymphome de Burkitt",
@@ -409,7 +409,7 @@
 },
 "102": {
 "name": "Syndrome de Cushing",
-"h2": "ccdc6eba"
+"h2": "b84a57a7"
 },
 "103": {
 "name": "Goitre et pathologies thyroïdiennes nodulaires",

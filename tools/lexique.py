@@ -84,7 +84,7 @@ WORD = {
  'ROTEM':'rotème','FINEARTS':'fine arts','ODYSSEY':'odyssée','CEPHEUS':'céphéus','KEYNOTE':'kinote','REDCARD':'red card',
  'ANSWER':'anseur','PRECIOSA':'préciosa','ASPECT':'aspecte','ASPECTS':'aspectse','RESCUE':'resquiou','EXTEND':'extende','MAGPIE':'magpaï',
  'BOREAS':'boréas','APACHE':'apache','SLEDAI':'slédaï','NOHARM':'no harm','ORACLE':'oracle','HIMALAYA':'himalaya','CHAARTED':'tcharted',
- 'STAMPEDE':'stampide','ARASENS':'arasens','SURMOUNT':'surmount','SELECT':'sélecte','SUSPEND':'suspende','FEAST':'fiste','TAVI':'tavi','REBOA':'réboa','TRISS':'trisse','ILCOR':'ilcor','AMPLE':'ample','MAMA':'mama','SPILF':'spilf',
+ 'STAMPEDE':'stampide','ARASENS':'arasens','SURMOUNT':'surmount','SELECT':'sélecte','SUSPEND':'suspende','FEAST':'fiste','TAVI':'tavi','REBOA':'réboa','TRISS':'trisse','ILCOR':'ilcor','AMPLE':'ample','MAMA':'mama','SPILF':'spilf','DELIRIUMS':'délirioumz','CATALYST':'catalist',
 }
 
 # --- Mots courants écrits en capitales ---
