@@ -3021,23 +3021,23 @@
 },
 "29": {
 "name": "Hémorragie du post-partum",
-"hash": "113e5a436990",
+"hash": "8dfd8841bef1",
 "h2": "017abe38",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 36.8,
-"bytes": 184316
+"sec": 36.7,
+"bytes": 183956
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 107.7,
-"bytes": 539276
+"sec": 129.3,
+"bytes": 646796
 },
 {
 "key": "def",
@@ -3050,8 +3050,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 44.1,
-"bytes": 220916
+"sec": 45.7,
+"bytes": 229076
 },
 {
 "key": "cau",
@@ -3099,8 +3099,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 142.5,
-"bytes": 712916
+"sec": 167.0,
+"bytes": 835436
 },
 {
 "key": "sui",
@@ -3124,8 +3124,8 @@
 "bytes": 115676
 }
 ],
-"sec": 642.9,
-"bytes": 3222424
+"sec": 690.5,
+"bytes": 3460264
 },
 "30": {
 "name": "Diarrhée aiguë de l’enfant",
