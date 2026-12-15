@@ -1617,9 +1617,9 @@
 },
 "16": {
 "name": "Méningites",
-"hash": "74cacf6374f1",
+"hash": "6b920c8fbbe1",
 "h2": "a76868d6",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -1632,29 +1632,29 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 107.3,
-"bytes": 537116
+"sec": 134.6,
+"bytes": 673436
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 37.1,
-"bytes": 185876
+"sec": 37.3,
+"bytes": 187196
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 60.2,
-"bytes": 301436
+"sec": 61.3,
+"bytes": 306956
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 62.5,
-"bytes": 313076
+"sec": 62.8,
+"bytes": 314756
 },
 {
 "key": "phy",
@@ -1681,8 +1681,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 79.1,
-"bytes": 395996
+"sec": 79.5,
+"bytes": 398156
 },
 {
 "key": "exp",
@@ -1695,8 +1695,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 195.0,
-"bytes": 975476
+"sec": 215.9,
+"bytes": 1079876
 },
 {
 "key": "sui",
@@ -1709,19 +1709,19 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 56.6,
-"bytes": 283676
+"sec": 56.5,
+"bytes": 282836
 },
 {
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
 "sec": 24.5,
-"bytes": 122996
+"bytes": 123116
 }
 ],
-"sec": 916.9,
-"bytes": 4591624
+"sec": 967.0,
+"bytes": 4842304
 },
 "17": {
 "name": "Accident vasculaire cérébral",
