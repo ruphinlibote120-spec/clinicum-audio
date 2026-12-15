@@ -1,9 +1,9 @@
 {
- "versionCode": 615,
- "versionName": "1.615",
+ "versionCode": 616,
+ "versionName": "1.616",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17378703,
- "sha256": "0ecac21fc9968bd2f7c30977af4055dc0fd443986da97d1c4bfc60274847b511",
- "notes": "Sujets médicaux : 16 pathologies courtes approfondies en français simple (péritonite, fracture du col du fémur, cancer de la thyroïde, grippe, vertiges, tuberculose de l’enfant, détresse respiratoire aiguë (SDRA), fractures du bassin, intoxication au paracétamol, pneumonie de l’enfant, arthrite septique, intoxication aux organophosphorés, migraine, mycoses de la peau, grossesse extra-utérine, pied diabétique), avec un encadré « En mots simples » et 17 corrections.",
+ "size": 17404839,
+ "sha256": "1ac3d8394087a7749d3b0defb1d355a8fb4fb5482a00e8d3fcc171582d38a157",
+ "notes": "Quiz : nouveau thème « Cas cliniques complexes (niveau moyen à expert) » avec 21 observations détaillées (médecine tropicale, infectiologie, VIH, cardiologie, obstétrique, pédiatrie, endocrinologie, neurologie, toxicologie, chirurgie). Vous choisissez le diagnostic, puis l’application explique en détail pourquoi votre choix est vrai ou faux, pourquoi chacune des autres propositions est écartée, et rappelle ce qu’il faut retenir et la conduite à tenir. Ces cas sont aussi mélangés à ceux du thème « Cas cliniques ».",
  "date": "2026-12-15"
 }
