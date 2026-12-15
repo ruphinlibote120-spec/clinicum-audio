@@ -122,7 +122,7 @@ SYM_FIX = [
  (r'×', ' fois '), (r'−', ' moins '), (r'‰', ' pour mille '), (r'«', ''), (r'»', ''), (r'…', '.'),
 ]
 
-NUM = r'(\d+(?:[.,]\d+)?)'
+NUM = r'(\d{1,3}(?:[ \u00a0\u202f]\d{3})+(?:[.,]\d+)?|\d+(?:[.,]\d+)?)'
 BASE = {'mg':('milligramme','milligrammes'),'µg':('microgramme','microgrammes'),'g':('gramme','grammes'),'kg':('kilo','kilos'),
         'mL':('millilitre','millilitres'),'dL':('décilitre','décilitres'),'L':('litre','litres'),'mmol':('millimole','millimoles'),
         'mEq':('milliéquivalent','milliéquivalents'),'UI':('unité internationale','unités internationales'),
@@ -177,7 +177,7 @@ def spell(tok):
 
 def num_is_plural(n):
     try:
-        return float(n.replace(',', '.')) >= 2
+        return float(re.sub(r'[ \u00a0\u202f]', '', n).replace(',', '.')) >= 2
     except Exception:
         return True
 
@@ -279,7 +279,7 @@ def clean_text(t):
         if tok in LEX: return LEX[tok]
         if tok == 'UNIQUEMENT': return 'uniquement'
         mm = re.fullmatch(r'([A-Z]{1,4})(\d+[A-Za-z]*\d*[A-Za-z]*)', tok)   # CD36, CCR5, P2Y12, H1N1 : lettres épelées + chiffres
-        if mm and tok not in unmapped:
+        if mm:
             unmapped[tok] += 1
             return ' '.join(LETTERS.get(ch, ch) for ch in mm.group(1)) + ' ' + re.sub(r'([A-Za-z])', lambda x: ' ' + LETTERS.get(x.group(1).upper(), x.group(1)) + ' ', mm.group(2)).strip()
         unmapped[tok] += 1

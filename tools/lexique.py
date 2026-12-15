@@ -59,6 +59,16 @@ EXPAND = {
  'SpO2':'saturation en oxygène','PaO2':'pression artérielle en oxygène','PaCO2':'pression artérielle en gaz carbonique','FiO2':'fraction inspirée en oxygène','O2':'oxygène','CO2':'gaz carbonique',
  'IL':'interleukine','HBsAg':'antigène ache bé esse','HBs':'ache bé esse','HBeAg':'antigène ache bé e','HBc':'ache bé cé',
  'HLA':'h l a','BCG':'bé cé gé','HRP2':'h r p deux',
+ # 15 déc. 2026 (fiches enrichies) : dits par leur sens
+ 'HTIC':'hypertension intracrânienne','CGR':'concentré de globules rouges','PTI':'purpura thrombopénique immunologique',
+ 'SHU':'syndrome hémolytique et urémique','RCIU':'retard de croissance intra-utérin','HVG':'hypertrophie ventriculaire gauche',
+ 'HVD':'hypertrophie ventriculaire droite','USI':'unité de soins intensifs','VCI':'veine cave inférieure',
+ 'DEA':'défibrillateur automatisé externe','CPN':'consultation prénatale','IDR':'intradermoréaction','TMP':'triméthoprime',
+ 'SMX':'sulfaméthoxazole','IRSN':'inhibiteurs de la recapture de la sérotonine et de la noradrénaline',
+ 'PAPm':'pression artérielle pulmonaire moyenne','PAPs':'pression artérielle pulmonaire systolique',
+ 'DLBCL':'lymphome diffus à grandes cellules B','HNF':'héparine non fractionnée','BGN':'bacilles à Gram négatif',
+ 'RHD':'cardiopathie rhumatismale','CCMH':'concentration corpusculaire moyenne en hémoglobine','GPIb':'glycoprotéine un b',
+ 'DXd':'déruxtécan','SDHx':'gènes s d h',
 }
 
 # --- Sigles dits comme des mots (écriture phonétique : le français uniquement) ---
@@ -70,6 +80,8 @@ WORD = {
  'McRoberts':'mac robertse','McDonald':'mac donald','McIsaac':'mac aïzak','ReSoMal':'ré so mal','JAK':'jak','MYC':'myc','KRAS':'k ras','BRAF':'b raf',
  'ZEBOV':'zébov','ATRA':'atra','NAPQI':'napqi','VATS':'vats','TRAb':'t r a b','MenAfriVac':'mène africa vac','ZMapp':'zi map',
  'GeneXpert':'gène expert','FibroScan':'fibro scane','LoaScope':'loa scope','CheckMate':'tchèque mate','PrEP':'prépe',
+ 'CAPOX':'capox','FLOT':'flot','FOLFIRI':'folfiri','BEACOPP':'béacop','REBIRTH':'rébirthe','REMEDY':'rémédi','GIST':'giste',
+ 'ROTEM':'rotème','FEAST':'fiste','TAVI':'tavi','REBOA':'réboa','TRISS':'trisse','ILCOR':'ilcor','AMPLE':'ample','MAMA':'mama','SPILF':'spilf',
 }
 
 # --- Mots courants écrits en capitales ---
@@ -97,7 +109,7 @@ CTX = [
  (r'écart|-3|-2|poids/taille|P/T', {'ET':'écarts-types'}),
 ]
 # Lectures par défaut quand aucun contexte ne s'applique (sens le plus fréquent dans l'app)
-DEFAULT = {'CO':'monoxyde de carbone','PB':'périmètre brachial',
+DEFAULT = {'CO':'monoxyde de carbone','PB':'périmètre brachial','OG':'oreillette gauche','PF':'planification familiale','PAP':'pression artérielle pulmonaire',
            'IC':'insuffisance cardiaque','EP':'embolie pulmonaire','TCA':'temps de céphaline activée','MB':'m b','ET':'et',
            'MR':'libération modifiée','VI':'six','VII':'sept','VIII':'huit','IX':'neuf','II':'deux','III':'trois'}
 

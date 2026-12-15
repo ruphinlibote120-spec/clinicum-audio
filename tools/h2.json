@@ -365,7 +365,7 @@
 },
 "91": {
 "name": "Ostéomyélite",
-"h2": "a29d027f"
+"h2": "8537d918"
 },
 "92": {
 "name": "Arthrite septique",
@@ -393,7 +393,7 @@
 },
 "98": {
 "name": "Cancer du sein",
-"h2": "ee56e058"
+"h2": "81b9ebcf"
 },
 "99": {
 "name": "Cancer de l’œsophage",
@@ -457,7 +457,7 @@
 },
 "114": {
 "name": "Traumatisme crânien",
-"h2": "490dc08d"
+"h2": "ab5e9062"
 },
 "115": {
 "name": "Lithiase urinaire et colique néphrétique",
@@ -489,27 +489,27 @@
 },
 "122": {
 "name": "Maladie à virus Marburg",
-"h2": "7e4c4392"
+"h2": "b3f83754"
 },
 "123": {
 "name": "Peste",
-"h2": "06ecad5e"
+"h2": "16742a18"
 },
 "124": {
 "name": "Charbon (anthrax)",
-"h2": "e45ae314"
+"h2": "b5fff7cd"
 },
 "125": {
 "name": "Leptospirose",
-"h2": "8c9ad7b0"
+"h2": "d1f8bcbc"
 },
 "126": {
 "name": "Rickettsioses",
-"h2": "ad88e6b1"
+"h2": "fd927771"
 },
 "127": {
 "name": "Fièvre récurrente (borréliose)",
-"h2": "e5ab5158"
+"h2": "d20da8d4"
 },
 "128": {
 "name": "Grippe",
@@ -517,219 +517,219 @@
 },
 "129": {
 "name": "COVID-19",
-"h2": "99dfaa7c"
+"h2": "2d916d1d"
 },
 "130": {
 "name": "Cryptococcose",
-"h2": "754d3281"
+"h2": "368e3631"
 },
 "131": {
 "name": "Toxoplasmose cérébrale",
-"h2": "b6270f6d"
+"h2": "ffcdcf36"
 },
 "132": {
 "name": "Érysipèle et cellulite",
-"h2": "f0b6d59e"
+"h2": "b9c43141"
 },
 "133": {
 "name": "Abcès cutanés et impétigo",
-"h2": "bef4a656"
+"h2": "061c98ed"
 },
 "134": {
 "name": "Trichomonose et candidose vaginale",
-"h2": "9d463fd9"
+"h2": "25374082"
 },
 "135": {
 "name": "Abcès amibien du foie",
-"h2": "d1a52a93"
+"h2": "e4db972c"
 },
 "136": {
 "name": "Coqueluche",
-"h2": "246abb28"
+"h2": "e1e08d80"
 },
 "137": {
 "name": "Diphtérie",
-"h2": "aa2c3d46"
+"h2": "1b1b0fc9"
 },
 "138": {
 "name": "Poliomyélite et paralysie flasque aiguë",
-"h2": "e8d14c6f"
+"h2": "54361d5a"
 },
 "139": {
 "name": "Prématurité et faible poids de naissance",
-"h2": "c1c63055"
+"h2": "1ef2b37f"
 },
 "140": {
 "name": "Asphyxie périnatale",
-"h2": "7bd3f68c"
+"h2": "c6a7f615"
 },
 "141": {
 "name": "Kwashiorkor et malnutrition aiguë modérée",
-"h2": "5f1d0d21"
+"h2": "3c0952d2"
 },
 "142": {
 "name": "Suivi du nourrisson et vaccination (PEV)",
-"h2": "bb4fb87d"
+"h2": "8ccb95d3"
 },
 "143": {
 "name": "Dystocie et dystocie des épaules",
-"h2": "cfd22aa8"
+"h2": "a0b1d18d"
 },
 "144": {
 "name": "Rupture utérine",
-"h2": "834c5de7"
+"h2": "5bd8599c"
 },
 "145": {
 "name": "Travail prématuré",
-"h2": "9b98ea42"
+"h2": "d7169b1f"
 },
 "146": {
 "name": "Grossesse gémellaire",
-"h2": "c30ee35a"
+"h2": "c05fc768"
 },
 "147": {
 "name": "Infection puerpérale",
-"h2": "292a333b"
+"h2": "1f29f5cc"
 },
 "148": {
 "name": "Contraception et planification familiale",
-"h2": "e49174b1"
+"h2": "61057f67"
 },
 "149": {
 "name": "Fistule obstétricale",
-"h2": "7fa7bf3c"
+"h2": "8e72fdac"
 },
 "150": {
 "name": "Ménopause",
-"h2": "38d8a26f"
+"h2": "23fbf49c"
 },
 "151": {
 "name": "Cardiomyopathies",
-"h2": "1daf9b9b"
+"h2": "287d6e95"
 },
 "152": {
 "name": "Cardiomyopathie du péripartum",
-"h2": "d6c296dd"
+"h2": "7601a1cc"
 },
 "153": {
 "name": "Péricardite et tamponnade",
-"h2": "305b1381"
+"h2": "ee43d3c8"
 },
 "154": {
 "name": "Valvulopathies",
-"h2": "b1081b30"
+"h2": "ef0f8f3e"
 },
 "155": {
 "name": "Hypertension pulmonaire",
-"h2": "77708d19"
+"h2": "27ba345f"
 },
 "156": {
 "name": "Cardiopathies congénitales",
-"h2": "666c6c2e"
+"h2": "25b7010a"
 },
 "157": {
 "name": "Choc cardiogénique et œdème aigu du poumon",
-"h2": "5b12939f"
+"h2": "1c732ffd"
 },
 "158": {
 "name": "Brûlures",
-"h2": "3b47674f"
+"h2": "b6d5578e"
 },
 "159": {
 "name": "Polytraumatisé et choc hémorragique",
-"h2": "72a1684c"
+"h2": "fcd6d6d0"
 },
 "160": {
 "name": "Noyade",
-"h2": "f27369ef"
+"h2": "9ba832e0"
 },
 "161": {
 "name": "Coup de chaleur et hypothermie",
-"h2": "53bc007e"
+"h2": "44dc56c0"
 },
 "162": {
 "name": "Abdomen aigu chirurgical",
-"h2": "ecc1c22c"
+"h2": "02fb29dd"
 },
 "163": {
 "name": "Choc hypovolémique",
-"h2": "e972ca13"
+"h2": "f286dd76"
 },
 "164": {
 "name": "Cancer bronchique",
-"h2": "6f1c029b"
+"h2": "0c735f8e"
 },
 "165": {
 "name": "Pneumopathie d’inhalation",
-"h2": "151b45aa"
+"h2": "335205f9"
 },
 "166": {
 "name": "Bronchectasies",
-"h2": "ce427595"
+"h2": "67401274"
 },
 "167": {
 "name": "Thalassémies",
-"h2": "78777401"
+"h2": "6f8e3af1"
 },
 "168": {
 "name": "Purpura thrombopénique immunologique",
-"h2": "ef9ef873"
+"h2": "ad506ee3"
 },
 "169": {
 "name": "Coagulation intravasculaire disséminée",
-"h2": "eb806fdf"
+"h2": "f390df11"
 },
 "170": {
 "name": "Lymphome de Hodgkin",
-"h2": "b32b91d1"
+"h2": "74caf532"
 },
 "171": {
 "name": "Lymphomes non hodgkiniens",
-"h2": "9fe54a7c"
+"h2": "23f5cb7f"
 },
 "172": {
 "name": "Déficit en G6PD",
-"h2": "05191911"
+"h2": "e4f96626"
 },
 "173": {
 "name": "Reflux gastro-œsophagien",
-"h2": "0240f397"
+"h2": "0b215400"
 },
 "174": {
 "name": "Maladie de Crohn et rectocolite hémorragique",
-"h2": "750777ba"
+"h2": "8772e5f8"
 },
 "175": {
 "name": "Constipation",
-"h2": "bcddf8a7"
+"h2": "087be42d"
 },
 "176": {
 "name": "Hémorragie digestive basse",
-"h2": "fe447f22"
+"h2": "09c1938b"
 },
 "177": {
 "name": "Occlusion intestinale",
-"h2": "46968d80"
+"h2": "c3484607"
 },
 "178": {
 "name": "Hémorroïdes et fissure anale",
-"h2": "03bdcfe1"
+"h2": "d2e5eee4"
 },
 "179": {
 "name": "Cancer colorectal",
-"h2": "17a9782c"
+"h2": "a750af85"
 },
 "180": {
 "name": "Cancer gastrique",
-"h2": "e69acf2e"
+"h2": "dc7be816"
 },
 "181": {
 "name": "Diabète de type 1",
-"h2": "22225057"
+"h2": "79b73544"
 },
 "182": {
 "name": "Phéochromocytome",
-"h2": "2b28b7fb"
+"h2": "fc5cafe1"
 },
 "183": {
 "name": "Hyperparathyroïdie",

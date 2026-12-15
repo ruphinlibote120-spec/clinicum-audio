@@ -27,6 +27,9 @@ CODES = {
  '2RHZ': 'deux mois de rifampicine, d’isoniazide et de pyrazinamide',
  '2RHZE': 'deux mois de rifampicine, d’isoniazide, de pyrazinamide et d’éthambutol',
  '4RH': 'quatre mois de rifampicine et d’isoniazide',
+ # 15 déc. 2026 (audios des fiches enrichies)
+ 'anti-H2': 'antihistaminique H deux', '5-FU': 'cinq-fluorouracile', 'G-CSF': 'facteur de croissance des granulocytes',
+ 'GPIIb/IIIa': 'glycoprotéine deux b trois a', 'MIS-C': 'syndrome inflammatoire multisystémique de l’enfant',
 }
 _CODES_RX = re.compile(r'(?<![A-Za-z0-9])(' + '|'.join(sorted(map(re.escape, CODES), key=len, reverse=True)) + r')(?![A-Za-z0-9])')
 
@@ -54,7 +57,7 @@ _GENUS_RX = re.compile(r'\b([A-Z])\. ([a-z]{3,})\b')
 _TB_SEQ = re.compile(r'(?<![A-Za-z0-9])(\d(?:RHZ\(E\)|RHZE|RHZ|HRZ|HR|HPMZ|HPM))\s?/\s?(\d(?:RH|HPM|HR))(?![A-Za-z0-9])')
 _EN = [(r'20-minute whole blood clotting test,?\s*', ''), (r'Helping Babies Breathe', 'Aider les bébés à respirer'),
        (r'nodding syndrome', 'syndrome du hochement de tête'), (r'\bmonitoring\b', 'monitorage'), (r'\bMonitoring\b', 'Monitorage'),
-       (r'\bcraving\b', 'envie irrépressible')]
+       (r'\bcraving\b', 'envie irrépressible'), (r'Life for a Child', 'programme d’aide « une vie pour un enfant »')]
 def pre(t):
     """Avant les règles d'unités : codes lettres-chiffres lus selon leur sens, lettres grecques et termes anglais en français."""
     t = _TB_SEQ.sub(r'\1 puis \2', t)
@@ -148,8 +151,14 @@ def split_long(t, limit=380, target=230):
                 out.append(cur.rstrip(' ;,') + '.'); cur = sg
             else: cur = (cur + '; ' + sg) if cur else sg
         if cur: out.append(cur)
+    out2 = []
+    for sent in out:   # reste trop long : coupe d'abord aux deux-points (hors parenthèses)
+        if len(sent) <= limit: out2.append(sent); continue
+        sg = _split_on(sent, ':')
+        if len(sg) > 1: out2 += [x.rstrip(':') + '.' if i < len(sg) - 1 else x for i, x in enumerate(sg)]
+        else: out2.append(sent)
     res = []
-    for sent in out:   # reste trop long : dernier recours, coupe aux virgules (hors parenthèses)
+    for sent in out2:   # reste trop long : dernier recours, coupe aux virgules (hors parenthèses)
         if len(sent) <= limit: res.append(sent); continue
         cur = ''
         for sg in _split_on(sent, ','):
