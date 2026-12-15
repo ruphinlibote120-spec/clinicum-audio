@@ -5613,9 +5613,9 @@
 },
 "53": {
 "name": "Choc anaphylactique",
-"hash": "162bb06f0151",
+"hash": "06b4f205a2a2",
 "h2": "6a9c7be6",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -5628,8 +5628,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 97.2,
-"bytes": 486596
+"sec": 127.8,
+"bytes": 639476
 },
 {
 "key": "def",
@@ -5691,8 +5691,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 113.6,
-"bytes": 568796
+"sec": 130.6,
+"bytes": 653276
 },
 {
 "key": "sui",
@@ -5712,12 +5712,12 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 18.8,
-"bytes": 94556
+"sec": 18.9,
+"bytes": 94916
 }
 ],
-"sec": 519.5,
-"bytes": 2605504
+"sec": 567.2,
+"bytes": 2843224
 },
 "54": {
 "name": "Arrêt cardiaque et réanimation cardiopulmonaire",
