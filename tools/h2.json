@@ -141,15 +141,15 @@
 },
 "35": {
 "name": "Fibrillation atriale",
-"h2": "f209e593"
+"h2": "40edc581"
 },
 "36": {
 "name": "Convulsion fébrile du nourrisson et de l’enfant",
-"h2": "69c1401a"
+"h2": "03e8fcef"
 },
 "37": {
 "name": "Hypoglycémie",
-"h2": "064a6912"
+"h2": "fcdc0f87"
 },
 "38": {
 "name": "Paludisme et grossesse",
@@ -193,7 +193,7 @@
 },
 "48": {
 "name": "Polyarthrite rhumatoïde",
-"h2": "07e68c8c"
+"h2": "076fbd7b"
 },
 "49": {
 "name": "Lupus érythémateux systémique",
@@ -261,7 +261,7 @@
 },
 "65": {
 "name": "Anémie du nourrisson et de l’enfant",
-"h2": "e3fc2ff8"
+"h2": "e7d1f578"
 },
 "66": {
 "name": "Retard de croissance de l’enfant",
@@ -269,11 +269,11 @@
 },
 "67": {
 "name": "Anémie de la grossesse",
-"h2": "d0fee418"
+"h2": "bee5bb24"
 },
 "68": {
 "name": "Diabète gestationnel",
-"h2": "fb161152"
+"h2": "92cb7750"
 },
 "69": {
 "name": "Grossesse extra-utérine",
@@ -293,7 +293,7 @@
 },
 "73": {
 "name": "Rupture prématurée des membranes",
-"h2": "34359f3c"
+"h2": "087001d1"
 },
 "74": {
 "name": "Placenta prævia et hématome rétroplacentaire",
@@ -309,7 +309,7 @@
 },
 "77": {
 "name": "Troubles anxieux",
-"h2": "32ae07ed"
+"h2": "80916e6c"
 },
 "78": {
 "name": "Délirium (état confusionnel aigu)",
@@ -337,7 +337,7 @@
 },
 "84": {
 "name": "Gale",
-"h2": "a074e6c1"
+"h2": "a97bb12c"
 },
 "85": {
 "name": "Mycoses cutanées",
@@ -345,7 +345,7 @@
 },
 "86": {
 "name": "Zona",
-"h2": "a6614ec9"
+"h2": "5f825704"
 },
 "87": {
 "name": "Sarcome de Kaposi",
@@ -389,7 +389,7 @@
 },
 "97": {
 "name": "Cancer primitif du foie (carcinome hépatocellulaire)",
-"h2": "8ff5d22a"
+"h2": "ab4f8761"
 },
 "98": {
 "name": "Cancer du sein",
@@ -417,7 +417,7 @@
 },
 "104": {
 "name": "Obésité",
-"h2": "df832715"
+"h2": "07f21fd9"
 },
 "105": {
 "name": "Intoxication au paracétamol",
@@ -425,15 +425,15 @@
 },
 "106": {
 "name": "Intoxication au monoxyde de carbone",
-"h2": "224873ff"
+"h2": "2616a72e"
 },
 "107": {
 "name": "Intoxication alcoolique aiguë et sevrage",
-"h2": "50b15710"
+"h2": "edb2b0ca"
 },
 "108": {
 "name": "Intoxications par les plantes et champignons",
-"h2": "77b8040c"
+"h2": "de0eb034"
 },
 "109": {
 "name": "Endocardite infectieuse",

@@ -165,6 +165,20 @@ def rfix(t):
         return r.capitalize() if w[0].isupper() else r
     return re.sub(r"\b[A-Za-zÀ-ÿ]+er\b", rep, t)
 
+# --- Lieux de la RDC : le « u » se dit « ou » (Ituri -> Itouri, Kivu -> Kivou), règle du 15 déc. 2026 ---
+LIEUX_RDC = {
+ 'Ituri':'Itouri','Kivu':'Kivou','Bandundu':'Bandoundou','Lualaba':'Loualaba','Sankuru':'Sankourou','Tshuapa':'Tshouapa',
+ 'Kwilu':'Kwilou','Uélé':'Ouélé','Uele':'Ouélé','Ubangi':'Oubangui','Bukavu':'Boukavou','Lubumbashi':'Louboumbashi',
+ 'Mbuji-Mayi':'Mbouji-Mayi','Butembo':'Boutembo','Bunia':'Bounia','Uvira':'Ouvira','Kindu':'Kindou','Aru':'Arou',
+ 'Durba':'Dourba','Bulape':'Boulapé','Yambuku':'Yamboukou','Lubero':'Loubéro','Rutshuru':'Routshourou','Djugu':'Djougou',
+ 'Kamituga':'Kamitouga','Mwene-Ditu':'Mwéné-Ditou','Muanda':'Mouanda','Bumba':'Boumba','Lusambo':'Lousambo',
+ 'Lubutu':'Louboutou','Kahuzi':'Kahouzi','Lukula':'Loukoula','Tshumbe':'Tshoumbé','Luozi':'Louozi','Kalehe':'Kaléhé',
+ 'Bundibugyo':'Boundibougyo','Nyiragongo':'Nyiragongo','Mulenge':'Moulengé','Mutwanga':'Moutwanga',
+}
+LIEUX_RX = re.compile(r'(?<![A-Za-zÀ-ÿ])(' + '|'.join(sorted(map(re.escape, LIEUX_RDC), key=len, reverse=True)) + r')(?![A-Za-zÀ-ÿ])')
+def lieux_rdc(t):
+    return LIEUX_RX.sub(lambda m: LIEUX_RDC[m.group(1)], t)
+
 unmapped = collections.Counter()
 
 def spell(tok):
@@ -207,6 +221,7 @@ def clean_text(t):
     t = ZW_RX.sub('', t)
     t = CX.pre(t)
     t = t.replace('’', "'").replace('Kisangani','Kissangani')
+    t = lieux_rdc(t)
     t = re.sub(r'^\s*•\s*', '', t)
     t = re.sub(r'^(\d+)\)\s*', lambda m: 'Numéro ' + DIG.get(m.group(1), m.group(1)) + ' : ', t)
     # composés et doubles sens réglés avant la lecture des sigles

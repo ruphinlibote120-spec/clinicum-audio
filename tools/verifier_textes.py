@@ -15,6 +15,7 @@ CHK = [
  ("« plus » sans s prononcé", re.compile(r"(?:(?<!plus )\b(?:ou|en|de|et)\s+plus\b(?!\s+(?:en plus|tôt|de|d’|d'|que|en|grand|petit|souvent|tard|fréquent|loin|haut|bas|fort|rapide)))|(?:\d\s+plus\s+\d)"), True),
  ("Cushing non respelé", re.compile(r"\bCushing\b"), True),
  ("nombre au singulier", re.compile(r"(?<![\d,])\b(?:[2-9]|\d{2,}|\d{1,3}(?: \d{3})+) (?:milligramme|gramme|kilo|millilitre|litre|heure|jour|comprimé|minute)\b"), True),
+ ("lieu de la RDC lu avec « u »", re.compile(r"\b(?:Ituri|Kivu|Bandundu|Lualaba|Sankuru|Tshuapa|Kwilu|Uélé|Uele|Ubangi|Bukavu|Lubumbashi|Mbuji|Butembo|Bunia|Uvira|Kindu|Aru|Durba|Bulape|Yambuku|Lubero|Rutshuru|Djugu|Kamituga|Muanda|Bumba|Bundibugyo)\b"), True),
  ("« par H »", re.compile(r"\bpar [Hh]\b(?! [a-z]{1,2}\b)"), True),
  ("mot anglais", re.compile(r"\b(?:and|the|with|of|for|without|score of|level|follow-up|screening)\b"), False),
 ]
