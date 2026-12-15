@@ -57,7 +57,7 @@ _GENUS_RX = re.compile(r'\b([A-Z])\. ([a-z]{3,})\b')
 _TB_SEQ = re.compile(r'(?<![A-Za-z0-9])(\d(?:RHZ\(E\)|RHZE|RHZ|HRZ|HR|HPMZ|HPM))\s?/\s?(\d(?:RH|HPM|HR))(?![A-Za-z0-9])')
 _EN = [(r'20-minute whole blood clotting test,?\s*', ''), (r'Helping Babies Breathe', 'Aider les bébés à respirer'),
        (r'nodding syndrome', 'syndrome du hochement de tête'), (r'\bmonitoring\b', 'monitorage'), (r'\bMonitoring\b', 'Monitorage'),
-       (r'\bcraving\b', 'envie irrépressible'), (r'Life for a Child', 'programme d’aide « une vie pour un enfant »')]
+       (r'\bcraving\b', 'envie irrépressible'), (r'screen and treat', 'dépister et traiter'), (r'watch and wait', 'surveillance simple'), (r'Life for a Child', 'programme d’aide « une vie pour un enfant »')]
 def pre(t):
     """Avant les règles d'unités : codes lettres-chiffres lus selon leur sens, lettres grecques et termes anglais en français."""
     t = _TB_SEQ.sub(r'\1 puis \2', t)

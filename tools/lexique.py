@@ -81,7 +81,10 @@ WORD = {
  'ZEBOV':'zébov','ATRA':'atra','NAPQI':'napqi','VATS':'vats','TRAb':'t r a b','MenAfriVac':'mène africa vac','ZMapp':'zi map',
  'GeneXpert':'gène expert','FibroScan':'fibro scane','LoaScope':'loa scope','CheckMate':'tchèque mate','PrEP':'prépe',
  'CAPOX':'capox','FLOT':'flot','FOLFIRI':'folfiri','BEACOPP':'béacop','REBIRTH':'rébirthe','REMEDY':'rémédi','GIST':'giste',
- 'ROTEM':'rotème','FEAST':'fiste','TAVI':'tavi','REBOA':'réboa','TRISS':'trisse','ILCOR':'ilcor','AMPLE':'ample','MAMA':'mama','SPILF':'spilf',
+ 'ROTEM':'rotème','FINEARTS':'fine arts','ODYSSEY':'odyssée','CEPHEUS':'céphéus','KEYNOTE':'kinote','REDCARD':'red card',
+ 'ANSWER':'anseur','PRECIOSA':'préciosa','ASPECT':'aspecte','ASPECTS':'aspectse','RESCUE':'resquiou','EXTEND':'extende','MAGPIE':'magpaï',
+ 'BOREAS':'boréas','APACHE':'apache','SLEDAI':'slédaï','NOHARM':'no harm','ORACLE':'oracle','HIMALAYA':'himalaya','CHAARTED':'tcharted',
+ 'STAMPEDE':'stampide','ARASENS':'arasens','SURMOUNT':'surmount','SELECT':'sélecte','SUSPEND':'suspende','FEAST':'fiste','TAVI':'tavi','REBOA':'réboa','TRISS':'trisse','ILCOR':'ilcor','AMPLE':'ample','MAMA':'mama','SPILF':'spilf',
 }
 
 # --- Mots courants écrits en capitales ---
