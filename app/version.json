@@ -1,9 +1,9 @@
 {
- "versionCode": 614,
- "versionName": "1.614",
+ "versionCode": 615,
+ "versionName": "1.615",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17374929,
- "sha256": "96b04d6189503729f79fd2cd3d41f5c5582f5dc11a761d763f52ff3cf92e0072",
- "notes": "Sujets médicaux : 16 pathologies courtes approfondies en français simple (cancer de l’endomètre, spondylarthrite, tumeur de Wilms, apnées du sommeil, abcès et fistule de l’anus, noyade, cataracte, cancer de l’ovaire, intoxication aux calmants (benzodiazépines), lymphomes non hodgkiniens, escarres, spina bifida, phéochromocytome, arthrose, intoxication au méthanol, grosse prostate (HBP)), avec un encadré « En mots simples » et 25 corrections.",
+ "size": 17378703,
+ "sha256": "0ecac21fc9968bd2f7c30977af4055dc0fd443986da97d1c4bfc60274847b511",
+ "notes": "Sujets médicaux : 16 pathologies courtes approfondies en français simple (péritonite, fracture du col du fémur, cancer de la thyroïde, grippe, vertiges, tuberculose de l’enfant, détresse respiratoire aiguë (SDRA), fractures du bassin, intoxication au paracétamol, pneumonie de l’enfant, arthrite septique, intoxication aux organophosphorés, migraine, mycoses de la peau, grossesse extra-utérine, pied diabétique), avec un encadré « En mots simples » et 17 corrections.",
  "date": "2026-12-15"
 }
