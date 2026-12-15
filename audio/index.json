@@ -2051,7 +2051,7 @@
 "name": "Maladie à virus Ebola",
 "hash": "9a41849cb069",
 "h2": "245e2975",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -2071,15 +2071,15 @@
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 23.4,
-"bytes": 117596
+"sec": 23.5,
+"bytes": 117956
 },
 {
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 76.6,
-"bytes": 383516
+"sec": 77.3,
+"bytes": 386996
 },
 {
 "key": "cau",
@@ -2127,8 +2127,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 141.1,
-"bytes": 706316
+"sec": 143.3,
+"bytes": 716996
 },
 {
 "key": "sui",
@@ -2149,11 +2149,11 @@
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
 "sec": 30.4,
-"bytes": 152276
+"bytes": 152756
 }
 ],
-"sec": 816.7,
-"bytes": 4091944
+"sec": 819.7,
+"bytes": 4106944
 },
 "21": {
 "name": "Choléra",
