@@ -2481,9 +2481,9 @@
 },
 "24": {
 "name": "Asthme",
-"hash": "3ccb608a5abf",
+"hash": "df32df06d5ea",
 "h2": "2731eb14",
-"v": "ariane3-c2",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -2496,8 +2496,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 133.6,
-"bytes": 668636
+"sec": 158.7,
+"bytes": 794276
 },
 {
 "key": "def",
@@ -2545,8 +2545,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 37.0,
-"bytes": 185516
+"sec": 37.1,
+"bytes": 185996
 },
 {
 "key": "exp",
@@ -2559,8 +2559,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 133.4,
-"bytes": 667556
+"sec": 145.2,
+"bytes": 726356
 },
 {
 "key": "sui",
@@ -2584,8 +2584,8 @@
 "bytes": 117836
 }
 ],
-"sec": 599.7,
-"bytes": 3005344
+"sec": 636.7,
+"bytes": 3190264
 },
 "25": {
 "name": "Épilepsie et état de mal épileptique",
