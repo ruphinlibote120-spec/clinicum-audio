@@ -110,7 +110,7 @@
 "1": {
 "name": "Paludisme simple",
 "hash": "f0809bc2685c",
-"h2": "f0383276",
+"h2": "b35cf9b4",
 "v": "ariane3",
 "chapters": [
 {
@@ -190,7 +190,7 @@
 "2": {
 "name": "Drépanocytose",
 "hash": "19b65a1fb48f",
-"h2": "a2f589b0",
+"h2": "1d87ffab",
 "v": "ariane3",
 "chapters": [
 {
@@ -270,7 +270,7 @@
 "3": {
 "name": "Infection par le VIH et infections opportunistes",
 "hash": "a8325c62dba4",
-"h2": "cd7cd19d",
+"h2": "f59c31e5",
 "v": "ariane3",
 "chapters": [
 {
@@ -350,7 +350,7 @@
 "4": {
 "name": "Tuberculose",
 "hash": "7815c97d0d76",
-"h2": "37ba73fd",
+"h2": "2afc0966",
 "v": "ariane3",
 "chapters": [
 {
@@ -430,7 +430,7 @@
 "5": {
 "name": "Hypertension artérielle",
 "hash": "ab0ef751f0da",
-"h2": "f67a3c87",
+"h2": "b039be5a",
 "v": "ariane3",
 "chapters": [
 {
@@ -538,7 +538,7 @@
 "6": {
 "name": "Insuffisance cardiaque",
 "hash": "972767c3f769",
-"h2": "7cfdc591",
+"h2": "e3a3fb53",
 "v": "ariane3",
 "chapters": [
 {
@@ -646,7 +646,7 @@
 "7": {
 "name": "Diabète de type 2 et ses complications",
 "hash": "c8d645ade316",
-"h2": "0dc9b6d3",
+"h2": "eeff37b2",
 "v": "ariane3",
 "chapters": [
 {
@@ -1186,7 +1186,7 @@
 "12": {
 "name": "Cirrhose et ses complications",
 "hash": "e829fc7f62e6",
-"h2": "0085f931",
+"h2": "d67c0b63",
 "v": "ariane3",
 "chapters": [
 {
@@ -1294,7 +1294,7 @@
 "13": {
 "name": "Hépatites virales",
 "hash": "a203b23ca36d",
-"h2": "5c108573",
+"h2": "dc781eec",
 "v": "ariane3",
 "chapters": [
 {
@@ -1510,7 +1510,7 @@
 "15": {
 "name": "Fièvre typhoïde",
 "hash": "b895f4d9e8bd",
-"h2": "4452fe57",
+"h2": "dfa3bd4f",
 "v": "ariane3",
 "chapters": [
 {
@@ -1618,7 +1618,7 @@
 "16": {
 "name": "Méningites",
 "hash": "74cacf6374f1",
-"h2": "09731078",
+"h2": "a76868d6",
 "v": "ariane3",
 "chapters": [
 {
@@ -1726,7 +1726,7 @@
 "17": {
 "name": "Accident vasculaire cérébral",
 "hash": "6e6a2d1635d0",
-"h2": "bdfacb58",
+"h2": "b4041178",
 "v": "ariane3",
 "chapters": [
 {
@@ -1834,7 +1834,7 @@
 "18": {
 "name": "Pneumonie communautaire",
 "hash": "ed8e114ed51c",
-"h2": "67bc9f9d",
+"h2": "12f32b8d",
 "v": "ariane3",
 "chapters": [
 {
@@ -1942,7 +1942,7 @@
 "19": {
 "name": "Sepsis et choc septique",
 "hash": "ca730a48822c",
-"h2": "cb4b9114",
+"h2": "309efd06",
 "v": "ariane3",
 "chapters": [
 {
@@ -2374,7 +2374,7 @@
 "23": {
 "name": "Syndrome coronarien aigu",
 "hash": "ba78bd3dd23e",
-"h2": "686771e4",
+"h2": "87ea5fa2",
 "v": "ariane3",
 "chapters": [
 {
@@ -2482,7 +2482,7 @@
 "24": {
 "name": "Asthme",
 "hash": "3ccb608a5abf",
-"h2": "1211e4ca",
+"h2": "2731eb14",
 "v": "ariane3-c2",
 "chapters": [
 {
