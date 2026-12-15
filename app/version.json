@@ -1,9 +1,9 @@
 {
- "versionCode": 616,
- "versionName": "1.616",
+ "versionCode": 617,
+ "versionName": "1.617",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17404839,
- "sha256": "1ac3d8394087a7749d3b0defb1d355a8fb4fb5482a00e8d3fcc171582d38a157",
- "notes": "Quiz : nouveau thème « Cas cliniques complexes (niveau moyen à expert) » avec 21 observations détaillées (médecine tropicale, infectiologie, VIH, cardiologie, obstétrique, pédiatrie, endocrinologie, neurologie, toxicologie, chirurgie). Vous choisissez le diagnostic, puis l’application explique en détail pourquoi votre choix est vrai ou faux, pourquoi chacune des autres propositions est écartée, et rappelle ce qu’il faut retenir et la conduite à tenir. Ces cas sont aussi mélangés à ceux du thème « Cas cliniques ».",
+ "size": 17407894,
+ "sha256": "1c9e6c8e3535c0b5739122f02adc0e2619280a99688c2c9fd4893766ea3ed56e",
+ "notes": "Lot 31 : 16 fiches courtes approfondies (monoxyde de carbone, anémies, hypoglycémie, gale, zona, alcool…) et 30 corrections.",
  "date": "2026-12-15"
 }
