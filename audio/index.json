@@ -3993,30 +3993,30 @@
 },
 "38": {
 "name": "Paludisme et grossesse",
-"hash": "97cd9657b2cf",
+"hash": "84d04c130370",
 "h2": "ef06ca06",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 41.0,
-"bytes": 205676
+"sec": 41.1,
+"bytes": 206156
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 103.5,
-"bytes": 518276
+"sec": 142.1,
+"bytes": 710876
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 21.4,
-"bytes": 107756
+"sec": 21.5,
+"bytes": 108116
 },
 {
 "key": "epi",
@@ -4029,15 +4029,15 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 28.3,
-"bytes": 141836
+"sec": 28.6,
+"bytes": 143516
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 27.9,
-"bytes": 140276
+"sec": 28.5,
+"bytes": 142796
 },
 {
 "key": "ana",
@@ -4071,8 +4071,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 118.0,
-"bytes": 590516
+"sec": 141.4,
+"bytes": 707396
 },
 {
 "key": "sui",
@@ -4096,8 +4096,8 @@
 "bytes": 133076
 }
 ],
-"sec": 575.6,
-"bytes": 2885224
+"sec": 638.7,
+"bytes": 3199744
 },
 "36": {
 "name": "Convulsion fébrile du nourrisson et de l’enfant",
