@@ -113,7 +113,7 @@
 },
 "28": {
 "name": "Bronchopneumopathie chronique obstructive (BPCO)",
-"h2": "7ee79590"
+"h2": "54db7326"
 },
 "29": {
 "name": "Hémorragie du post-partum",
@@ -189,7 +189,7 @@
 },
 "47": {
 "name": "Ulcère gastroduodénal et Helicobacter pylori",
-"h2": "55d505a4"
+"h2": "39856308"
 },
 "48": {
 "name": "Polyarthrite rhumatoïde",
@@ -245,7 +245,7 @@
 },
 "61": {
 "name": "Détresse respiratoire du nouveau-né",
-"h2": "c09f324e"
+"h2": "865540f5"
 },
 "62": {
 "name": "Bronchiolite du nourrisson",
@@ -257,7 +257,7 @@
 },
 "64": {
 "name": "Infection à VIH de l’enfant",
-"h2": "e868f562"
+"h2": "72b51ae6"
 },
 "65": {
 "name": "Anémie du nourrisson et de l’enfant",
@@ -281,7 +281,7 @@
 },
 "70": {
 "name": "Avortement spontané et avortement septique",
-"h2": "7e66bcdf"
+"h2": "12e0d883"
 },
 "71": {
 "name": "Infections sexuellement transmissibles",
@@ -289,7 +289,7 @@
 },
 "72": {
 "name": "Cancer du col de l’utérus",
-"h2": "2e04f238"
+"h2": "d83743a0"
 },
 "73": {
 "name": "Rupture prématurée des membranes",
@@ -297,7 +297,7 @@
 },
 "74": {
 "name": "Placenta prævia et hématome rétroplacentaire",
-"h2": "98a46998"
+"h2": "fd026c61"
 },
 "75": {
 "name": "Dépression",
@@ -305,7 +305,7 @@
 },
 "76": {
 "name": "Schizophrénie et troubles psychotiques",
-"h2": "8080be2b"
+"h2": "196e8053"
 },
 "77": {
 "name": "Troubles anxieux",
@@ -317,7 +317,7 @@
 },
 "79": {
 "name": "Démence",
-"h2": "b666e095"
+"h2": "78744b91"
 },
 "80": {
 "name": "Migraine",
@@ -365,7 +365,7 @@
 },
 "91": {
 "name": "Ostéomyélite",
-"h2": "8537d918"
+"h2": "b969878f"
 },
 "92": {
 "name": "Arthrite septique",
@@ -377,7 +377,7 @@
 },
 "94": {
 "name": "Lymphome de Burkitt",
-"h2": "0b1a4290"
+"h2": "7af7a12a"
 },
 "95": {
 "name": "Leucémies aiguës et chroniques",
@@ -385,7 +385,7 @@
 },
 "96": {
 "name": "Myélome multiple",
-"h2": "2332b2ab"
+"h2": "27ff5627"
 },
 "97": {
 "name": "Cancer primitif du foie (carcinome hépatocellulaire)",
@@ -397,7 +397,7 @@
 },
 "99": {
 "name": "Cancer de l’œsophage",
-"h2": "cba12950"
+"h2": "7121a95f"
 },
 "100": {
 "name": "Cancer de la prostate",
@@ -405,7 +405,7 @@
 },
 "101": {
 "name": "Insuffisance surrénalienne",
-"h2": "a6210168"
+"h2": "856cde46"
 },
 "102": {
 "name": "Syndrome de Cushing",
@@ -413,7 +413,7 @@
 },
 "103": {
 "name": "Goitre et pathologies thyroïdiennes nodulaires",
-"h2": "22582440"
+"h2": "7d9be0c4"
 },
 "104": {
 "name": "Obésité",
