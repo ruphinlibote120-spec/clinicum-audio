@@ -4425,9 +4425,9 @@
 },
 "37": {
 "name": "Hypoglycémie",
-"hash": "e3f46b457d60",
+"hash": "5d6896b242d0",
 "h2": "fcdc0f87",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -4440,8 +4440,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 94.8,
-"bytes": 474716
+"sec": 129.2,
+"bytes": 646556
 },
 {
 "key": "def",
@@ -4454,8 +4454,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 27.2,
-"bytes": 136436
+"sec": 27.3,
+"bytes": 136916
 },
 {
 "key": "cau",
@@ -4503,15 +4503,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 85.7,
-"bytes": 428996
+"sec": 100.9,
+"bytes": 504836
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 24.7,
-"bytes": 123956
+"sec": 24.6,
+"bytes": 123596
 },
 {
 "key": "pre",
@@ -4528,8 +4528,8 @@
 "bytes": 98276
 }
 ],
-"sec": 491.7,
-"bytes": 2466064
+"sec": 541.3,
+"bytes": 2713864
 },
 "44": {
 "name": "Hypothyroïdie",
