@@ -1,9 +1,9 @@
 {
- "versionCode": 612,
- "versionName": "1.612",
+ "versionCode": 613,
+ "versionName": "1.613",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17359670,
- "sha256": "be62e91af45c2865bc3b4609925f8baf5b24f836478724719fea64910edc0f55",
- "notes": "Sujets médicaux : textes approfondis pour 8 fiches (cancer du pancréas, baisse brutale de la vision, tuberculose multirésistante, leptospirose, charbon, rickettsioses, fièvre récurrente, maladie à virus Marburg) : signes, examens, doses et conduite à tenir.",
- "date": "2026-12-14"
+ "size": 17370744,
+ "sha256": "d1cfaa75a20c15f8ddb971c2d79f74671a886f007532de2b2ed6cab4e8829761",
+ "notes": "Sujets médicaux : 16 pathologies courtes approfondies en français simple (invagination intestinale, hernie inguinale de l’enfant, testicule non descendu, pied bot, chutes du sujet âgé, malformations de l’anus, trachome, prolapsus rectal, sténose du pylore, bronchite aiguë, psoriasis, entorse de la cheville, gingivite et noma, piqûre de scorpion, hémorroïdes et fissure, aphtes et muguet). Chaque fiche a un encadré « En mots simples », des conseils pratiques et des doses vérifiées ; 29 erreurs ou passages dépassés ont été corrigés (dont le trachome en RDC).",
+ "date": "2026-12-15"
 }
