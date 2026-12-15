@@ -1,9 +1,9 @@
 {
- "versionCode": 619,
- "versionName": "1.619",
+ "versionCode": 620,
+ "versionName": "1.620",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17414029,
- "sha256": "8d1da3da329cb8d4b910d41fa0301a467e31d8d2d0331b5a8af95e9627a88cff",
- "notes": "Lot 33 : 16 fiches courtes approfondies (BPCO, cancer du col, VIH de l’enfant, schizophrénie, avortement…) et 27 corrections.",
+ "size": 17429525,
+ "sha256": "41413829e04578aa66d697b610de241a7ced7820f5b54757382a4fa8c4b93a16",
+ "notes": "Rufus parle plus clairement : mêmes règles de prononciation que les audios, débit plus lent et pauses entre les phrases.",
  "date": "2026-12-15"
 }
