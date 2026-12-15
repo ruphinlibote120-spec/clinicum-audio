@@ -109,9 +109,9 @@
 },
 "1": {
 "name": "Paludisme simple",
-"hash": "f0809bc2685c",
+"hash": "45a4e156d4ae",
 "h2": "b35cf9b4",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -124,50 +124,50 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 84.0,
-"bytes": 420356
+"sec": 111.7,
+"bytes": 558836
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 50.8,
-"bytes": 254276
+"sec": 51.5,
+"bytes": 258116
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "03-ana.mp3",
-"sec": 39.2,
-"bytes": 196316
+"sec": 38.6,
+"bytes": 193676
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "04-cli.mp3",
-"sec": 137.5,
-"bytes": 687956
+"sec": 136.6,
+"bytes": 683756
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "05-dia.mp3",
-"sec": 109.2,
-"bytes": 546356
+"sec": 109.5,
+"bytes": 548036
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "06-exp.mp3",
-"sec": 69.6,
-"bytes": 348476
+"sec": 69.9,
+"bytes": 349796
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "07-tt.mp3",
-"sec": 253.0,
-"bytes": 1265396
+"sec": 301.2,
+"bytes": 1506596
 },
 {
 "key": "sui",
@@ -184,8 +184,8 @@
 "bytes": 165476
 }
 ],
-"sec": 864.7,
-"bytes": 4327760
+"sec": 940.4,
+"bytes": 4707440
 },
 "2": {
 "name": "Drépanocytose",
