@@ -1185,9 +1185,9 @@
 },
 "12": {
 "name": "Cirrhose et ses complications",
-"hash": "e829fc7f62e6",
+"hash": "cba81b404de5",
 "h2": "d67c0b63",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -1200,8 +1200,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 108.8,
-"bytes": 544796
+"sec": 135.8,
+"bytes": 679676
 },
 {
 "key": "def",
@@ -1228,8 +1228,8 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 30.7,
-"bytes": 154196
+"sec": 31.8,
+"bytes": 159356
 },
 {
 "key": "ana",
@@ -1250,7 +1250,7 @@
 "title": "Diagnostic",
 "file": "08-dia.mp3",
 "sec": 49.0,
-"bytes": 245756
+"bytes": 245396
 },
 {
 "key": "exp",
@@ -1263,15 +1263,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 117.9,
-"bytes": 590036
+"sec": 139.9,
+"bytes": 700076
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 36.4,
-"bytes": 182396
+"sec": 36.1,
+"bytes": 181196
 },
 {
 "key": "pre",
@@ -1288,8 +1288,8 @@
 "bytes": 116516
 }
 ],
-"sec": 582.6,
-"bytes": 2921224
+"sec": 632.4,
+"bytes": 3169744
 },
 "13": {
 "name": "Hépatites virales",
