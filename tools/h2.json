@@ -501,15 +501,15 @@
 },
 "125": {
 "name": "Leptospirose",
-"h2": "d1f8bcbc"
+"h2": "3f9352b5"
 },
 "126": {
 "name": "Rickettsioses",
-"h2": "fd927771"
+"h2": "eac175c4"
 },
 "127": {
 "name": "Fièvre récurrente (borréliose)",
-"h2": "d20da8d4"
+"h2": "0c1e56a7"
 },
 "128": {
 "name": "Grippe",
@@ -517,55 +517,55 @@
 },
 "129": {
 "name": "COVID-19",
-"h2": "2d916d1d"
+"h2": "36cc0abf"
 },
 "130": {
 "name": "Cryptococcose",
-"h2": "368e3631"
+"h2": "9da1aed3"
 },
 "131": {
 "name": "Toxoplasmose cérébrale",
-"h2": "ffcdcf36"
+"h2": "6ef677ba"
 },
 "132": {
 "name": "Érysipèle et cellulite",
-"h2": "b9c43141"
+"h2": "cb27eb33"
 },
 "133": {
 "name": "Abcès cutanés et impétigo",
-"h2": "061c98ed"
+"h2": "66de3be0"
 },
 "134": {
 "name": "Trichomonose et candidose vaginale",
-"h2": "25374082"
+"h2": "1e33125d"
 },
 "135": {
 "name": "Abcès amibien du foie",
-"h2": "e4db972c"
+"h2": "e6087e22"
 },
 "136": {
 "name": "Coqueluche",
-"h2": "e1e08d80"
+"h2": "13aff6c7"
 },
 "137": {
 "name": "Diphtérie",
-"h2": "1b1b0fc9"
+"h2": "2251ac9f"
 },
 "138": {
 "name": "Poliomyélite et paralysie flasque aiguë",
-"h2": "54361d5a"
+"h2": "372036ac"
 },
 "139": {
 "name": "Prématurité et faible poids de naissance",
-"h2": "1ef2b37f"
+"h2": "1fb4ed1f"
 },
 "140": {
 "name": "Asphyxie périnatale",
-"h2": "c6a7f615"
+"h2": "56d48d05"
 },
 "141": {
 "name": "Kwashiorkor et malnutrition aiguë modérée",
-"h2": "3c0952d2"
+"h2": "184fe1f5"
 },
 "142": {
 "name": "Suivi du nourrisson et vaccination (PEV)",
