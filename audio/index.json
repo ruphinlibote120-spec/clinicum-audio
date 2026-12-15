@@ -269,9 +269,9 @@
 },
 "3": {
 "name": "Infection par le VIH et infections opportunistes",
-"hash": "a8325c62dba4",
+"hash": "7cafce84b81f",
 "h2": "f59c31e5",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -284,50 +284,50 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 96.9,
-"bytes": 485156
+"sec": 132.0,
+"bytes": 660716
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 29.1,
-"bytes": 145916
+"sec": 29.4,
+"bytes": 147596
 },
 {
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "03-ana.mp3",
 "sec": 22.3,
-"bytes": 112196
+"bytes": 111836
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "04-cli.mp3",
-"sec": 108.1,
-"bytes": 540836
+"sec": 109.3,
+"bytes": 547196
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "05-dia.mp3",
-"sec": 77.8,
-"bytes": 389276
+"sec": 79.5,
+"bytes": 398276
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "06-exp.mp3",
-"sec": 32.3,
-"bytes": 161876
+"sec": 33.3,
+"bytes": 167036
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "07-tt.mp3",
-"sec": 184.4,
-"bytes": 922556
+"sec": 195.4,
+"bytes": 977396
 },
 {
 "key": "sui",
@@ -344,8 +344,8 @@
 "bytes": 139676
 }
 ],
-"sec": 655.1,
-"bytes": 3280640
+"sec": 705.4,
+"bytes": 3532880
 },
 "4": {
 "name": "Tuberculose",
