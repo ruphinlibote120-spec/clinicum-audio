@@ -1,9 +1,9 @@
 {
- "versionCode": 620,
- "versionName": "1.620",
+ "versionCode": 621,
+ "versionName": "1.621",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17429525,
- "sha256": "41413829e04578aa66d697b610de241a7ced7820f5b54757382a4fa8c4b93a16",
- "notes": "Rufus parle plus clairement : mêmes règles de prononciation que les audios, débit plus lent et pauses entre les phrases.",
+ "size": 17432964,
+ "sha256": "49e30c57d0f308e1daa79029171ca0198ec5f127f3d1c9ea9f0f1599fd900490",
+ "notes": "Lot 34 : 16 fiches qui portaient « à vérifier » ont été vérifiées et corrigées.",
  "date": "2026-12-15"
 }
