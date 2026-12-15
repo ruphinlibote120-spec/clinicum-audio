@@ -754,7 +754,7 @@
 "8": {
 "name": "Acidocétose diabétique",
 "hash": "b0a1fc44c9bc",
-"h2": "9e01e1c2",
+"h2": "f9cdc79d",
 "v": "ariane3",
 "chapters": [
 {
@@ -2914,7 +2914,7 @@
 "28": {
 "name": "Bronchopneumopathie chronique obstructive (BPCO)",
 "hash": "73dff83a6b0a",
-"h2": "7ee79590",
+"h2": "54db7326",
 "v": "ariane3",
 "chapters": [
 {
@@ -4210,7 +4210,7 @@
 "34": {
 "name": "Goutte",
 "hash": "57018b8df911",
-"h2": "be84c041",
+"h2": "f8d9e4c2",
 "v": "ariane3",
 "chapters": [
 {
@@ -4534,7 +4534,7 @@
 "44": {
 "name": "Hypothyroïdie",
 "hash": "61d1eea0858f",
-"h2": "b6df85c6",
+"h2": "9534307b",
 "v": "ariane3",
 "chapters": [
 {
@@ -4642,7 +4642,7 @@
 "45": {
 "name": "Glomérulonéphrite aiguë (syndrome néphritique)",
 "hash": "c8ea621ebc4a",
-"h2": "33780f5e",
+"h2": "11507529",
 "v": "ariane3",
 "chapters": [
 {
@@ -4858,7 +4858,7 @@
 "47": {
 "name": "Ulcère gastroduodénal et Helicobacter pylori",
 "hash": "b7aa8ef9610e",
-"h2": "55d505a4",
+"h2": "39856308",
 "v": "ariane3",
 "chapters": [
 {
@@ -5074,7 +5074,7 @@
 "49": {
 "name": "Lupus érythémateux systémique",
 "hash": "d5ad649c8024",
-"h2": "d325c600",
+"h2": "ee9eb0e8",
 "v": "ariane3",
 "chapters": [
 {
@@ -5182,7 +5182,7 @@
 "50": {
 "name": "Thrombose veineuse profonde et embolie pulmonaire",
 "hash": "3f120147bd9d",
-"h2": "9f898013",
+"h2": "a502bbd8",
 "v": "ariane3",
 "chapters": [
 {
@@ -5614,7 +5614,7 @@
 "53": {
 "name": "Choc anaphylactique",
 "hash": "162bb06f0151",
-"h2": "a15e8aef",
+"h2": "6a9c7be6",
 "v": "ariane3",
 "chapters": [
 {
@@ -6478,7 +6478,7 @@
 "61": {
 "name": "Détresse respiratoire du nouveau-né",
 "hash": "75232249ad00",
-"h2": "c09f324e",
+"h2": "865540f5",
 "v": "ariane3",
 "chapters": [
 {
@@ -6802,7 +6802,7 @@
 "64": {
 "name": "Infection à VIH de l’enfant",
 "hash": "651d0e5106b0",
-"h2": "e868f562",
+"h2": "72b51ae6",
 "v": "ariane3",
 "chapters": [
 {
@@ -7450,7 +7450,7 @@
 "70": {
 "name": "Avortement spontané et avortement septique",
 "hash": "fad248a41f2e",
-"h2": "7e66bcdf",
+"h2": "12e0d883",
 "v": "ariane3",
 "chapters": [
 {
@@ -7666,7 +7666,7 @@
 "72": {
 "name": "Cancer du col de l’utérus",
 "hash": "d2733d236e11",
-"h2": "2e04f238",
+"h2": "d83743a0",
 "v": "ariane3",
 "chapters": [
 {
@@ -7882,7 +7882,7 @@
 "74": {
 "name": "Placenta prævia et hématome rétroplacentaire",
 "hash": "581262f22776",
-"h2": "98a46998",
+"h2": "fd026c61",
 "v": "ariane3",
 "chapters": [
 {
@@ -7990,7 +7990,7 @@
 "75": {
 "name": "Dépression",
 "hash": "37ac553e1ac7",
-"h2": "3bfc529b",
+"h2": "f72e5381",
 "v": "ariane3",
 "chapters": [
 {
@@ -8098,7 +8098,7 @@
 "76": {
 "name": "Schizophrénie et troubles psychotiques",
 "hash": "5b7ae1961ee5",
-"h2": "8080be2b",
+"h2": "196e8053",
 "v": "ariane3",
 "chapters": [
 {
@@ -8314,7 +8314,7 @@
 "78": {
 "name": "Délirium (état confusionnel aigu)",
 "hash": "f29bafc5f99e",
-"h2": "8fd7cdea",
+"h2": "ae44ef17",
 "v": "ariane3-c2",
 "chapters": [
 {
@@ -8422,7 +8422,7 @@
 "79": {
 "name": "Démence",
 "hash": "0cecabc9948e",
-"h2": "b666e095",
+"h2": "78744b91",
 "v": "ariane3-c2",
 "chapters": [
 {
@@ -8638,7 +8638,7 @@
 "81": {
 "name": "Maladie de Parkinson",
 "hash": "da9b852b17fc",
-"h2": "8251ec11",
+"h2": "7b029d82",
 "v": "ariane3-c2",
 "chapters": [
 {
@@ -8746,7 +8746,7 @@
 "82": {
 "name": "Neuropathies périphériques",
 "hash": "e0e4dcf244ee",
-"h2": "0ed6587a",
+"h2": "44544028",
 "v": "ariane3-c2",
 "chapters": [
 {
@@ -9286,7 +9286,7 @@
 "87": {
 "name": "Sarcome de Kaposi",
 "hash": "852eaa6cd7f4",
-"h2": "e628be22",
+"h2": "ba3814cd",
 "v": "ariane3-c2",
 "chapters": [
 {
@@ -9718,7 +9718,7 @@
 "91": {
 "name": "Ostéomyélite",
 "hash": "47c8c88f3953",
-"h2": "8537d918",
+"h2": "b969878f",
 "v": "ariane3",
 "chapters": [
 {
@@ -9934,7 +9934,7 @@
 "93": {
 "name": "Lombalgie",
 "hash": "1318c97a2bf6",
-"h2": "8a8f2553",
+"h2": "8e46c181",
 "v": "ariane3",
 "chapters": [
 {
@@ -10042,7 +10042,7 @@
 "94": {
 "name": "Lymphome de Burkitt",
 "hash": "ccc2798fb9b5",
-"h2": "0b1a4290",
+"h2": "7af7a12a",
 "v": "ariane3",
 "chapters": [
 {
@@ -10258,7 +10258,7 @@
 "96": {
 "name": "Myélome multiple",
 "hash": "e43e7c7ce2d8",
-"h2": "2332b2ab",
+"h2": "27ff5627",
 "v": "ariane3",
 "chapters": [
 {
@@ -10582,7 +10582,7 @@
 "99": {
 "name": "Cancer de l’œsophage",
 "hash": "d914fa2cd775",
-"h2": "cba12950",
+"h2": "7121a95f",
 "v": "ariane3",
 "chapters": [
 {
@@ -10798,7 +10798,7 @@
 "101": {
 "name": "Insuffisance surrénalienne",
 "hash": "6d3f947cf30e",
-"h2": "a6210168",
+"h2": "856cde46",
 "v": "ariane3",
 "chapters": [
 {
@@ -10906,7 +10906,7 @@
 "102": {
 "name": "Syndrome de Cushing",
 "hash": "5ff053ab8cf3",
-"h2": "ccdc6eba",
+"h2": "b84a57a7",
 "v": "ariane3",
 "chapters": [
 {
@@ -11014,7 +11014,7 @@
 "103": {
 "name": "Goitre et pathologies thyroïdiennes nodulaires",
 "hash": "d3292c75211b",
-"h2": "22582440",
+"h2": "7d9be0c4",
 "v": "ariane3",
 "chapters": [
 {
