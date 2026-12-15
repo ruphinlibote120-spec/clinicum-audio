@@ -3885,23 +3885,23 @@
 },
 "42": {
 "name": "Rhumatisme articulaire aigu et cardiopathie rhumatismale",
-"hash": "c83ad88adee2",
+"hash": "4b977e9aa737",
 "h2": "eaea0554",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 35.1,
-"bytes": 176156
+"sec": 35.0,
+"bytes": 175796
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 119.5,
-"bytes": 598076
+"sec": 151.1,
+"bytes": 755876
 },
 {
 "key": "def",
@@ -3922,7 +3922,7 @@
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
 "sec": 24.0,
-"bytes": 120836
+"bytes": 120716
 },
 {
 "key": "phy",
@@ -3936,7 +3936,7 @@
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
 "sec": 16.5,
-"bytes": 82916
+"bytes": 83036
 },
 {
 "key": "cli",
@@ -3963,8 +3963,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 121.3,
-"bytes": 606956
+"sec": 134.5,
+"bytes": 672956
 },
 {
 "key": "sui",
@@ -3984,12 +3984,12 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 29.2,
+"sec": 29.3,
 "bytes": 146756
 }
 ],
-"sec": 620.8,
-"bytes": 3111664
+"sec": 665.6,
+"bytes": 3335104
 },
 "38": {
 "name": "Paludisme et grossesse",
