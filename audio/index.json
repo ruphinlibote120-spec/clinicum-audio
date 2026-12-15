@@ -753,9 +753,9 @@
 },
 "8": {
 "name": "Acidocétose diabétique",
-"hash": "b0a1fc44c9bc",
+"hash": "2ce3c4041f2f",
 "h2": "f9cdc79d",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -768,15 +768,15 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 96.6,
-"bytes": 483356
+"sec": 133.0,
+"bytes": 665516
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
 "sec": 18.4,
-"bytes": 92636
+"bytes": 92516
 },
 {
 "key": "epi",
@@ -810,15 +810,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 54.2,
-"bytes": 271556
+"sec": 54.5,
+"bytes": 272876
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 35.9,
-"bytes": 179996
+"sec": 36.0,
+"bytes": 180476
 },
 {
 "key": "exp",
@@ -831,8 +831,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 122.0,
-"bytes": 610676
+"sec": 136.6,
+"bytes": 683636
 },
 {
 "key": "sui",
@@ -856,8 +856,8 @@
 "bytes": 112436
 }
 ],
-"sec": 558.3,
-"bytes": 2799664
+"sec": 609.7,
+"bytes": 3056464
 },
 "9": {
 "name": "Insuffisance rénale aiguë",
