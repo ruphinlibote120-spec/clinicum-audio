@@ -1,9 +1,9 @@
 {
- "versionCode": 625,
- "versionName": "1.625",
+ "versionCode": 626,
+ "versionName": "1.626",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17444988,
- "sha256": "4160682b0f81f9f0d0e264323bcf7bacb8abad8e6faa93d915fe4a4f7c12861e",
- "notes": "Lot 37 : 16 fiches qui portaient « à vérifier » ont été vérifiées et corrigées.",
+ "size": 17445865,
+ "sha256": "b5a0bbe7e8b7469e6b6c2d92bc002b730e027c4b5e4ac710a02c588b4c0eea11",
+ "notes": "Ordonnance virtuelle : la drotavérine (No-Spa) est ajoutée, avec ses formes, doses, contre-indications et interactions.",
  "date": "2026-12-15"
 }
