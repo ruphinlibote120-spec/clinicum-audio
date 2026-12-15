@@ -217,9 +217,17 @@ def post_fix(t):
 
 for _w in CX.SPELLED: LEX[_w] = spell(_w)
 
+# « 1 fois/j », « /sem », « m²/j » : la barre devant une durée se lit « par » (15 déc. 2026, signalé par la voix de Rufus)
+_PERW = {'j':'jour','jour':'jour','jours':'jour','h':'heure','heure':'heure','sem':'semaine','semaine':'semaine',
+         'mois':'mois','an':'an','ans':'an','min':'minute'}
+_PER_RX = re.compile(r'(?<=[A-Za-zÀ-ÿ²³)])\s?/\s?(jours|jour|j|heure|h|semaine|sem|mois|ans|an|min)\b(?!\s?/)')
+def per_duree(t):
+    return _PER_RX.sub(lambda m: ' par ' + _PERW[m.group(1)], t)
+
 def clean_text(t):
     t = ZW_RX.sub('', t)
     t = CX.pre(t)
+    t = per_duree(t)
     t = t.replace('’', "'").replace('Kisangani','Kissangani')
     t = lieux_rdc(t)
     t = re.sub(r'^\s*•\s*', '', t)
