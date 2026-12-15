@@ -9718,7 +9718,7 @@
 "91": {
 "name": "Ostéomyélite",
 "hash": "47c8c88f3953",
-"h2": "a29d027f",
+"h2": "8537d918",
 "v": "ariane3",
 "chapters": [
 {
@@ -10474,7 +10474,7 @@
 "98": {
 "name": "Cancer du sein",
 "hash": "fe3799138fcc",
-"h2": "ee56e058",
+"h2": "81b9ebcf",
 "v": "ariane3",
 "chapters": [
 {
@@ -11446,7 +11446,7 @@
 "176": {
 "name": "Hémorragie digestive basse",
 "hash": "51cfc59859cc",
-"h2": "fe447f22",
+"h2": "09c1938b",
 "v": "ariane3",
 "chapters": [
 {
@@ -11554,7 +11554,7 @@
 "177": {
 "name": "Occlusion intestinale",
 "hash": "6d8f05021726",
-"h2": "46968d80",
+"h2": "c3484607",
 "v": "ariane3",
 "chapters": [
 {
@@ -11662,7 +11662,7 @@
 "178": {
 "name": "Hémorroïdes et fissure anale",
 "hash": "8a12273bd15c",
-"h2": "03bdcfe1",
+"h2": "d2e5eee4",
 "v": "ariane3",
 "chapters": [
 {
@@ -11770,7 +11770,7 @@
 "179": {
 "name": "Cancer colorectal",
 "hash": "8f79e26840f7",
-"h2": "17a9782c",
+"h2": "a750af85",
 "v": "ariane3",
 "chapters": [
 {
@@ -11878,7 +11878,7 @@
 "180": {
 "name": "Cancer gastrique",
 "hash": "16e4098f3cd3",
-"h2": "e69acf2e",
+"h2": "dc7be816",
 "v": "ariane3",
 "chapters": [
 {
@@ -11986,7 +11986,7 @@
 "181": {
 "name": "Diabète de type 1",
 "hash": "06240124e609",
-"h2": "22225057",
+"h2": "79b73544",
 "v": "ariane3",
 "chapters": [
 {
@@ -12094,7 +12094,7 @@
 "182": {
 "name": "Phéochromocytome",
 "hash": "eb5546a968ea",
-"h2": "2b28b7fb",
+"h2": "fc5cafe1",
 "v": "ariane3",
 "chapters": [
 {
@@ -12958,7 +12958,7 @@
 "114": {
 "name": "Traumatisme crânien",
 "hash": "5b93f561084e",
-"h2": "490dc08d",
+"h2": "ab5e9062",
 "v": "ariane3",
 "chapters": [
 {
@@ -13822,7 +13822,7 @@
 "122": {
 "name": "Maladie à virus Marburg",
 "hash": "ac01f19a666a",
-"h2": "7e4c4392",
+"h2": "b3f83754",
 "v": "ariane3",
 "chapters": [
 {
@@ -13930,7 +13930,7 @@
 "123": {
 "name": "Peste",
 "hash": "66515c3ff03f",
-"h2": "06ecad5e",
+"h2": "16742a18",
 "v": "ariane3",
 "chapters": [
 {
@@ -14038,7 +14038,7 @@
 "124": {
 "name": "Charbon (anthrax)",
 "hash": "3926338433fc",
-"h2": "e45ae314",
+"h2": "b5fff7cd",
 "v": "ariane3",
 "chapters": [
 {
@@ -14146,7 +14146,7 @@
 "125": {
 "name": "Leptospirose",
 "hash": "e5317a4b0954",
-"h2": "8c9ad7b0",
+"h2": "d1f8bcbc",
 "v": "ariane3",
 "chapters": [
 {
@@ -14254,7 +14254,7 @@
 "126": {
 "name": "Rickettsioses",
 "hash": "82e3db475359",
-"h2": "ad88e6b1",
+"h2": "fd927771",
 "v": "ariane3",
 "chapters": [
 {
@@ -14362,7 +14362,7 @@
 "127": {
 "name": "Fièvre récurrente (borréliose)",
 "hash": "24f30c031cdc",
-"h2": "e5ab5158",
+"h2": "d20da8d4",
 "v": "ariane3",
 "chapters": [
 {
@@ -14578,7 +14578,7 @@
 "129": {
 "name": "COVID-19",
 "hash": "03ccf18b807e",
-"h2": "99dfaa7c",
+"h2": "2d916d1d",
 "v": "ariane3",
 "chapters": [
 {
@@ -14686,7 +14686,7 @@
 "130": {
 "name": "Cryptococcose",
 "hash": "d5b9189c3b12",
-"h2": "754d3281",
+"h2": "368e3631",
 "v": "ariane3",
 "chapters": [
 {
@@ -14794,7 +14794,7 @@
 "131": {
 "name": "Toxoplasmose cérébrale",
 "hash": "3bd39a66eec1",
-"h2": "b6270f6d",
+"h2": "ffcdcf36",
 "v": "ariane3",
 "chapters": [
 {
@@ -14902,7 +14902,7 @@
 "132": {
 "name": "Érysipèle et cellulite",
 "hash": "27dcadfaa6d0",
-"h2": "f0b6d59e",
+"h2": "b9c43141",
 "v": "ariane3",
 "chapters": [
 {
@@ -15010,7 +15010,7 @@
 "133": {
 "name": "Abcès cutanés et impétigo",
 "hash": "becbf231981d",
-"h2": "bef4a656",
+"h2": "061c98ed",
 "v": "ariane3",
 "chapters": [
 {
@@ -15118,7 +15118,7 @@
 "134": {
 "name": "Trichomonose et candidose vaginale",
 "hash": "eed5e3ac5174",
-"h2": "9d463fd9",
+"h2": "25374082",
 "v": "ariane3",
 "chapters": [
 {
@@ -15226,7 +15226,7 @@
 "135": {
 "name": "Abcès amibien du foie",
 "hash": "fb65b2d0e1c9",
-"h2": "d1a52a93",
+"h2": "e4db972c",
 "v": "ariane3",
 "chapters": [
 {
@@ -15334,7 +15334,7 @@
 "136": {
 "name": "Coqueluche",
 "hash": "65289fe7abea",
-"h2": "246abb28",
+"h2": "e1e08d80",
 "v": "ariane3",
 "chapters": [
 {
@@ -15442,7 +15442,7 @@
 "137": {
 "name": "Diphtérie",
 "hash": "44d6b02297c8",
-"h2": "aa2c3d46",
+"h2": "1b1b0fc9",
 "v": "ariane3",
 "chapters": [
 {
@@ -15550,7 +15550,7 @@
 "138": {
 "name": "Poliomyélite et paralysie flasque aiguë",
 "hash": "9a68c41b8817",
-"h2": "e8d14c6f",
+"h2": "54361d5a",
 "v": "ariane3",
 "chapters": [
 {
@@ -15658,7 +15658,7 @@
 "139": {
 "name": "Prématurité et faible poids de naissance",
 "hash": "e180270bca73",
-"h2": "c1c63055",
+"h2": "1ef2b37f",
 "v": "ariane3",
 "chapters": [
 {
@@ -15766,7 +15766,7 @@
 "140": {
 "name": "Asphyxie périnatale",
 "hash": "320d4e7a6a3e",
-"h2": "7bd3f68c",
+"h2": "c6a7f615",
 "v": "ariane3",
 "chapters": [
 {
@@ -15874,7 +15874,7 @@
 "141": {
 "name": "Kwashiorkor et malnutrition aiguë modérée",
 "hash": "ea1adcbf26cd",
-"h2": "5f1d0d21",
+"h2": "3c0952d2",
 "v": "ariane3",
 "chapters": [
 {
@@ -15982,7 +15982,7 @@
 "142": {
 "name": "Suivi du nourrisson et vaccination (PEV)",
 "hash": "79929b7c7cee",
-"h2": "bb4fb87d",
+"h2": "8ccb95d3",
 "v": "ariane3",
 "chapters": [
 {
@@ -16090,7 +16090,7 @@
 "143": {
 "name": "Dystocie et dystocie des épaules",
 "hash": "fc5731eb1897",
-"h2": "cfd22aa8",
+"h2": "a0b1d18d",
 "v": "ariane3",
 "chapters": [
 {
@@ -16198,7 +16198,7 @@
 "144": {
 "name": "Rupture utérine",
 "hash": "3bb879bddaa3",
-"h2": "834c5de7",
+"h2": "5bd8599c",
 "v": "ariane3",
 "chapters": [
 {
@@ -16306,7 +16306,7 @@
 "145": {
 "name": "Travail prématuré",
 "hash": "079becf03e1e",
-"h2": "9b98ea42",
+"h2": "d7169b1f",
 "v": "ariane3",
 "chapters": [
 {
@@ -16414,7 +16414,7 @@
 "146": {
 "name": "Grossesse gémellaire",
 "hash": "3da0cc1c190c",
-"h2": "c30ee35a",
+"h2": "c05fc768",
 "v": "ariane3",
 "chapters": [
 {
@@ -16522,7 +16522,7 @@
 "147": {
 "name": "Infection puerpérale",
 "hash": "8b9a7a42872f",
-"h2": "292a333b",
+"h2": "1f29f5cc",
 "v": "ariane3",
 "chapters": [
 {
@@ -16630,7 +16630,7 @@
 "148": {
 "name": "Contraception et planification familiale",
 "hash": "e950ea241daa",
-"h2": "e49174b1",
+"h2": "61057f67",
 "v": "ariane3",
 "chapters": [
 {
@@ -16738,7 +16738,7 @@
 "149": {
 "name": "Fistule obstétricale",
 "hash": "16c49d77ec00",
-"h2": "7fa7bf3c",
+"h2": "8e72fdac",
 "v": "ariane3",
 "chapters": [
 {
@@ -16846,7 +16846,7 @@
 "150": {
 "name": "Ménopause",
 "hash": "ff634395a930",
-"h2": "38d8a26f",
+"h2": "23fbf49c",
 "v": "ariane3",
 "chapters": [
 {
@@ -16954,7 +16954,7 @@
 "151": {
 "name": "Cardiomyopathies",
 "hash": "8c9018f9de4a",
-"h2": "1daf9b9b",
+"h2": "287d6e95",
 "v": "ariane3",
 "chapters": [
 {
@@ -17062,7 +17062,7 @@
 "152": {
 "name": "Cardiomyopathie du péripartum",
 "hash": "e66e6cd630d6",
-"h2": "d6c296dd",
+"h2": "7601a1cc",
 "v": "ariane3",
 "chapters": [
 {
@@ -17170,7 +17170,7 @@
 "153": {
 "name": "Péricardite et tamponnade",
 "hash": "fe2dbd1c0d2c",
-"h2": "305b1381",
+"h2": "ee43d3c8",
 "v": "ariane3",
 "chapters": [
 {
@@ -17278,7 +17278,7 @@
 "154": {
 "name": "Valvulopathies",
 "hash": "957762bfadfb",
-"h2": "b1081b30",
+"h2": "ef0f8f3e",
 "v": "ariane3",
 "chapters": [
 {
@@ -17386,7 +17386,7 @@
 "155": {
 "name": "Hypertension pulmonaire",
 "hash": "742ba6d339f1",
-"h2": "77708d19",
+"h2": "27ba345f",
 "v": "ariane3",
 "chapters": [
 {
@@ -17494,7 +17494,7 @@
 "156": {
 "name": "Cardiopathies congénitales",
 "hash": "e2f7331e6b07",
-"h2": "666c6c2e",
+"h2": "25b7010a",
 "v": "ariane3",
 "chapters": [
 {
@@ -17602,7 +17602,7 @@
 "157": {
 "name": "Choc cardiogénique et œdème aigu du poumon",
 "hash": "a3976215f4a0",
-"h2": "5b12939f",
+"h2": "1c732ffd",
 "v": "ariane3",
 "chapters": [
 {
@@ -17710,7 +17710,7 @@
 "158": {
 "name": "Brûlures",
 "hash": "d8113b5f2c0d",
-"h2": "3b47674f",
+"h2": "b6d5578e",
 "v": "ariane3",
 "chapters": [
 {
@@ -17818,7 +17818,7 @@
 "159": {
 "name": "Polytraumatisé et choc hémorragique",
 "hash": "d9a0a582febd",
-"h2": "72a1684c",
+"h2": "fcd6d6d0",
 "v": "ariane3",
 "chapters": [
 {
@@ -17926,7 +17926,7 @@
 "160": {
 "name": "Noyade",
 "hash": "882a40e36291",
-"h2": "f27369ef",
+"h2": "9ba832e0",
 "v": "ariane3",
 "chapters": [
 {
@@ -18034,7 +18034,7 @@
 "161": {
 "name": "Coup de chaleur et hypothermie",
 "hash": "d292e6b9d21b",
-"h2": "53bc007e",
+"h2": "44dc56c0",
 "v": "ariane3",
 "chapters": [
 {
@@ -18142,7 +18142,7 @@
 "162": {
 "name": "Abdomen aigu chirurgical",
 "hash": "7e41797ec41c",
-"h2": "ecc1c22c",
+"h2": "02fb29dd",
 "v": "ariane3",
 "chapters": [
 {
@@ -18250,7 +18250,7 @@
 "163": {
 "name": "Choc hypovolémique",
 "hash": "653699c9091b",
-"h2": "e972ca13",
+"h2": "f286dd76",
 "v": "ariane3",
 "chapters": [
 {
@@ -18358,7 +18358,7 @@
 "164": {
 "name": "Cancer bronchique",
 "hash": "2556b4876ef5",
-"h2": "6f1c029b",
+"h2": "0c735f8e",
 "v": "ariane3",
 "chapters": [
 {
@@ -18466,7 +18466,7 @@
 "165": {
 "name": "Pneumopathie d’inhalation",
 "hash": "380830a1f014",
-"h2": "151b45aa",
+"h2": "335205f9",
 "v": "ariane3",
 "chapters": [
 {
@@ -18574,7 +18574,7 @@
 "166": {
 "name": "Bronchectasies",
 "hash": "4adef2d917a4",
-"h2": "ce427595",
+"h2": "67401274",
 "v": "ariane3",
 "chapters": [
 {
@@ -18682,7 +18682,7 @@
 "167": {
 "name": "Thalassémies",
 "hash": "067729832781",
-"h2": "78777401",
+"h2": "6f8e3af1",
 "v": "ariane3",
 "chapters": [
 {
@@ -18790,7 +18790,7 @@
 "168": {
 "name": "Purpura thrombopénique immunologique",
 "hash": "b42362ffb567",
-"h2": "ef9ef873",
+"h2": "ad506ee3",
 "v": "ariane3",
 "chapters": [
 {
@@ -18898,7 +18898,7 @@
 "169": {
 "name": "Coagulation intravasculaire disséminée",
 "hash": "0ac91c2d6a9b",
-"h2": "eb806fdf",
+"h2": "f390df11",
 "v": "ariane3",
 "chapters": [
 {
@@ -19006,7 +19006,7 @@
 "170": {
 "name": "Lymphome de Hodgkin",
 "hash": "e3e7fc1341cc",
-"h2": "b32b91d1",
+"h2": "74caf532",
 "v": "ariane3",
 "chapters": [
 {
@@ -19114,7 +19114,7 @@
 "171": {
 "name": "Lymphomes non hodgkiniens",
 "hash": "eddb27dcaab9",
-"h2": "9fe54a7c",
+"h2": "23f5cb7f",
 "v": "ariane3",
 "chapters": [
 {
@@ -19222,7 +19222,7 @@
 "172": {
 "name": "Déficit en G6PD",
 "hash": "dd6357b544f0",
-"h2": "05191911",
+"h2": "e4f96626",
 "v": "ariane3",
 "chapters": [
 {
@@ -19330,7 +19330,7 @@
 "173": {
 "name": "Reflux gastro-œsophagien",
 "hash": "554cd3c4c618",
-"h2": "0240f397",
+"h2": "0b215400",
 "v": "ariane3",
 "chapters": [
 {
@@ -19438,7 +19438,7 @@
 "174": {
 "name": "Maladie de Crohn et rectocolite hémorragique",
 "hash": "bba9d5fcf436",
-"h2": "750777ba",
+"h2": "8772e5f8",
 "v": "ariane3",
 "chapters": [
 {
@@ -19546,7 +19546,7 @@
 "175": {
 "name": "Constipation",
 "hash": "07eb21407c3f",
-"h2": "bcddf8a7",
+"h2": "087be42d",
 "v": "ariane3",
 "chapters": [
 {
