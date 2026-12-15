@@ -2913,9 +2913,9 @@
 },
 "28": {
 "name": "Bronchopneumopathie chronique obstructive (BPCO)",
-"hash": "73dff83a6b0a",
+"hash": "d207555e6e86",
 "h2": "54db7326",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -2928,15 +2928,15 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 123.2,
-"bytes": 616436
+"sec": 150.8,
+"bytes": 754556
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 24.9,
-"bytes": 124916
+"sec": 24.8,
+"bytes": 124436
 },
 {
 "key": "epi",
@@ -2991,8 +2991,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 98.7,
-"bytes": 494036
+"sec": 113.2,
+"bytes": 566636
 },
 {
 "key": "sui",
@@ -3016,8 +3016,8 @@
 "bytes": 114956
 }
 ],
-"sec": 554.3,
-"bytes": 2778664
+"sec": 596.3,
+"bytes": 2988904
 },
 "29": {
 "name": "Hémorragie du post-partum",
