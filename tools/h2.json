@@ -101,15 +101,15 @@
 },
 "25": {
 "name": "Épilepsie et état de mal épileptique",
-"h2": "5df6f45a"
+"h2": "a0dccd19"
 },
 "26": {
 "name": "Pré-éclampsie et éclampsie",
-"h2": "79e1eb29"
+"h2": "67dc8ad5"
 },
 "27": {
 "name": "Malnutrition aiguë sévère de l’enfant",
-"h2": "6b53f2ac"
+"h2": "b5252015"
 },
 "28": {
 "name": "Bronchopneumopathie chronique obstructive (BPCO)",
@@ -117,15 +117,15 @@
 },
 "29": {
 "name": "Hémorragie du post-partum",
-"h2": "9dc29d4f"
+"h2": "017abe38"
 },
 "30": {
 "name": "Diarrhée aiguë de l’enfant",
-"h2": "eb20f2b3"
+"h2": "83608672"
 },
 "31": {
 "name": "Envenimation par morsure de serpent",
-"h2": "2442faee"
+"h2": "fccf0fc2"
 },
 "32": {
 "name": "Intoxication aux organophosphorés",
@@ -157,7 +157,7 @@
 },
 "39": {
 "name": "Schistosomiase (bilharziose)",
-"h2": "278597d0"
+"h2": "d4d8757f"
 },
 "40": {
 "name": "Hyperthyroïdie",
@@ -165,11 +165,11 @@
 },
 "41": {
 "name": "Lèpre",
-"h2": "b6866997"
+"h2": "c0cd53dd"
 },
 "42": {
 "name": "Rhumatisme articulaire aigu et cardiopathie rhumatismale",
-"h2": "b63686a6"
+"h2": "eaea0554"
 },
 "43": {
 "name": "Tétanos",
@@ -221,7 +221,7 @@
 },
 "55": {
 "name": "Dengue",
-"h2": "d6285114"
+"h2": "f3a37bcc"
 },
 "56": {
 "name": "Fièvre jaune",
@@ -233,11 +233,11 @@
 },
 "58": {
 "name": "Fièvre de Lassa",
-"h2": "db243763"
+"h2": "c7c2d992"
 },
 "59": {
 "name": "Infection néonatale",
-"h2": "0813a4aa"
+"h2": "df49a488"
 },
 "60": {
 "name": "Ictère néonatal",
@@ -285,7 +285,7 @@
 },
 "71": {
 "name": "Infections sexuellement transmissibles",
-"h2": "6a206721"
+"h2": "269b9a7b"
 },
 "72": {
 "name": "Cancer du col de l’utérus",
@@ -333,7 +333,7 @@
 },
 "83": {
 "name": "Trypanosomiase humaine africaine",
-"h2": "d685d24e"
+"h2": "79f7a158"
 },
 "84": {
 "name": "Gale",
@@ -357,11 +357,11 @@
 },
 "89": {
 "name": "Onchocercose",
-"h2": "0d1ce4bb"
+"h2": "308b38ce"
 },
 "90": {
 "name": "Filarioses lymphatiques et loase",
-"h2": "08ef5aea"
+"h2": "c26b1c17"
 },
 "91": {
 "name": "Ostéomyélite",
