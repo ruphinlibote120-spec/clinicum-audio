@@ -1,9 +1,9 @@
 {
- "versionCode": 618,
- "versionName": "1.618",
+ "versionCode": 619,
+ "versionName": "1.619",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17410548,
- "sha256": "e0d3071a0dc9e092316bede91c9554f61312c52280f7687cc9f6ea3a2823fba2",
- "notes": "Lot 32 : 16 fiches courtes approfondies (Parkinson, lupus, goutte, anaphylaxie, dépression, acidocétose…) et 26 corrections.",
+ "size": 17414029,
+ "sha256": "8d1da3da329cb8d4b910d41fa0301a467e31d8d2d0331b5a8af95e9627a88cff",
+ "notes": "Lot 33 : 16 fiches courtes approfondies (BPCO, cancer du col, VIH de l’enfant, schizophrénie, avortement…) et 27 corrections.",
  "date": "2026-12-15"
 }
