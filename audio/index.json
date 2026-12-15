@@ -5289,9 +5289,9 @@
 },
 "51": {
 "name": "Insuffisance hépatique aiguë",
-"hash": "22e436aa14e6",
+"hash": "b23549d627f3",
 "h2": "210829a9",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -5304,8 +5304,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 102.0,
-"bytes": 510596
+"sec": 130.0,
+"bytes": 650756
 },
 {
 "key": "def",
@@ -5332,8 +5332,8 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 22.6,
-"bytes": 113516
+"sec": 22.7,
+"bytes": 113876
 },
 {
 "key": "ana",
@@ -5346,8 +5346,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 48.5,
-"bytes": 242996
+"sec": 48.4,
+"bytes": 242636
 },
 {
 "key": "dia",
@@ -5367,15 +5367,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 109.6,
-"bytes": 548636
+"sec": 121.7,
+"bytes": 609236
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 40.8,
-"bytes": 204356
+"sec": 40.9,
+"bytes": 205196
 },
 {
 "key": "pre",
@@ -5392,8 +5392,8 @@
 "bytes": 105356
 }
 ],
-"sec": 577.3,
-"bytes": 2894464
+"sec": 617.5,
+"bytes": 3096064
 },
 "52": {
 "name": "Hémorragie digestive haute",
