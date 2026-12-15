@@ -1,9 +1,9 @@
 {
- "versionCode": 613,
- "versionName": "1.613",
+ "versionCode": 614,
+ "versionName": "1.614",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17370744,
- "sha256": "d1cfaa75a20c15f8ddb971c2d79f74671a886f007532de2b2ed6cab4e8829761",
- "notes": "Sujets médicaux : 16 pathologies courtes approfondies en français simple (invagination intestinale, hernie inguinale de l’enfant, testicule non descendu, pied bot, chutes du sujet âgé, malformations de l’anus, trachome, prolapsus rectal, sténose du pylore, bronchite aiguë, psoriasis, entorse de la cheville, gingivite et noma, piqûre de scorpion, hémorroïdes et fissure, aphtes et muguet). Chaque fiche a un encadré « En mots simples », des conseils pratiques et des doses vérifiées ; 29 erreurs ou passages dépassés ont été corrigés (dont le trachome en RDC).",
+ "size": 17374929,
+ "sha256": "96b04d6189503729f79fd2cd3d41f5c5582f5dc11a761d763f52ff3cf92e0072",
+ "notes": "Sujets médicaux : 16 pathologies courtes approfondies en français simple (cancer de l’endomètre, spondylarthrite, tumeur de Wilms, apnées du sommeil, abcès et fistule de l’anus, noyade, cataracte, cancer de l’ovaire, intoxication aux calmants (benzodiazépines), lymphomes non hodgkiniens, escarres, spina bifida, phéochromocytome, arthrose, intoxication au méthanol, grosse prostate (HBP)), avec un encadré « En mots simples » et 25 corrections.",
  "date": "2026-12-15"
 }
