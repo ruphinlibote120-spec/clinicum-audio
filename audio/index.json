@@ -537,23 +537,23 @@
 },
 "6": {
 "name": "Insuffisance cardiaque",
-"hash": "972767c3f769",
+"hash": "3b89e50f7482",
 "h2": "e3a3fb53",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 37.6,
-"bytes": 188636
+"sec": 41.4,
+"bytes": 207716
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 142.1,
-"bytes": 710996
+"sec": 170.0,
+"bytes": 850436
 },
 {
 "key": "def",
@@ -566,8 +566,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 57.3,
-"bytes": 287156
+"sec": 57.2,
+"bytes": 286316
 },
 {
 "key": "cau",
@@ -587,8 +587,8 @@
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 14.3,
-"bytes": 71996
+"sec": 14.4,
+"bytes": 72356
 },
 {
 "key": "cli",
@@ -615,8 +615,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 174.6,
-"bytes": 873596
+"sec": 198.0,
+"bytes": 990356
 },
 {
 "key": "sui",
@@ -640,8 +640,8 @@
 "bytes": 150236
 }
 ],
-"sec": 736.4,
-"bytes": 3690184
+"sec": 791.5,
+"bytes": 3964984
 },
 "7": {
 "name": "Diabète de type 2 et ses complications",
