@@ -18465,9 +18465,9 @@
 },
 "165": {
 "name": "Pneumopathie d’inhalation",
-"hash": "380830a1f014",
+"hash": "ac80731f9dfa",
 "h2": "39e57480",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -18480,8 +18480,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 74.5,
-"bytes": 372836
+"sec": 94.1,
+"bytes": 470996
 },
 {
 "key": "def",
@@ -18494,8 +18494,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 14.4,
-"bytes": 72596
+"sec": 14.5,
+"bytes": 72956
 },
 {
 "key": "cau",
@@ -18522,15 +18522,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 22.8,
-"bytes": 114476
+"sec": 58.0,
+"bytes": 290756
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 17.4,
-"bytes": 87716
+"sec": 36.5,
+"bytes": 183236
 },
 {
 "key": "exp",
@@ -18543,8 +18543,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 45.9,
-"bytes": 230276
+"sec": 97.3,
+"bytes": 486836
 },
 {
 "key": "sui",
@@ -18568,8 +18568,8 @@
 "bytes": 82796
 }
 ],
-"sec": 304.2,
-"bytes": 1528984
+"sec": 429.6,
+"bytes": 2155864
 },
 "166": {
 "name": "Bronchectasies",
