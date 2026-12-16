@@ -1,6 +1,6 @@
 {
  "v": 1,
- "maj": "2026-12-10",
+ "maj": "2026-12-16",
  "format": "MP4 720x1280, 20 images/s",
  "items": [
   {
@@ -28,10 +28,10 @@
    "t": "Signe de Lasègue",
    "r": "Neurologie",
    "f": "a004.mp4",
-   "b": 674826,
-   "d": 13.5,
+   "b": 570591,
+   "d": 12,
    "s": "faite",
-   "n": "À valider médicalement"
+   "n": "Dessins Servier Medical Art (CC BY 4.0) ; validée par l’auteur ; à valider médicalement"
   },
   {
    "id": "a005",
@@ -338,10 +338,10 @@
    "t": "Luxation de l’épaule",
    "r": "Membres",
    "f": "a223.mp4",
-   "b": 466972,
-   "d": 13,
+   "b": 415174,
+   "d": 12,
    "s": "faite",
-   "n": "Luxation antéro-interne ; validée par l’auteur ; à valider médicalement"
+   "n": "Luxation antéro-interne, signe de l’épaulette ; Dessins Servier Medical Art (CC BY 4.0) ; validée par l’auteur ; à valider médicalement"
   },
   {
    "id": "a224",
@@ -362,6 +362,16 @@
    "d": 13,
    "s": "faite",
    "n": "Pression croissante dans la loge, ischémie ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a226",
+   "t": "Signe de Murphy",
+   "r": "Digestif",
+   "f": "a226.mp4",
+   "b": 461599,
+   "d": 12,
+   "s": "faite",
+   "n": "Cholécystite aiguë ; Dessins Servier Medical Art (CC BY 4.0) ; validée par l’auteur ; à valider médicalement"
   }
  ]
 }
