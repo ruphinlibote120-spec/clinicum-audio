@@ -12849,9 +12849,9 @@
 },
 "113": {
 "name": "Syndrome de Guillain-Barré",
-"hash": "5eb853184147",
+"hash": "3057b9beec22",
 "h2": "038138c1",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -12864,8 +12864,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 95.3,
-"bytes": 477236
+"sec": 117.1,
+"bytes": 585836
 },
 {
 "key": "def",
@@ -12927,8 +12927,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 110.2,
-"bytes": 551516
+"sec": 124.2,
+"bytes": 621476
 },
 {
 "key": "sui",
@@ -12952,8 +12952,8 @@
 "bytes": 112676
 }
 ],
-"sec": 598.8,
-"bytes": 3000904
+"sec": 634.6,
+"bytes": 3179464
 },
 "114": {
 "name": "Traumatisme crânien",
