@@ -1,9 +1,9 @@
 {
- "versionCode": 646,
- "versionName": "1.646",
+ "versionCode": 647,
+ "versionName": "1.647",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17571657,
- "sha256": "137d805cff02897835f6eadbd15740ffc64c37cbc8663ba7c8e684ed6d218d53",
- "notes": "30 médicaments ajoutés (asthme sévère, BPCO, eczéma, psoriasis, mycoses, poux).",
+ "size": 17580857,
+ "sha256": "f3de1c46321dcb3d5388ebdf457aa22e58917c7d70d826443bf45462ce52ae90",
+ "notes": "30 médicaments ajoutés (hormones, fertilité, rein, sang, mycoses).",
  "date": "2026-12-16"
 }
