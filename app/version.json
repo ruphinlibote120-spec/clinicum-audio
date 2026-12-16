@@ -1,9 +1,9 @@
 {
- "versionCode": 633,
- "versionName": "1.633",
+ "versionCode": 634,
+ "versionName": "1.634",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17483374,
- "sha256": "56c9f32f0950a7723f1842b922123af6513910234e33b29549877ead772f6d8e",
- "notes": "Lot 42 : 16 fiches qui portaient « à vérifier » ont été vérifiées et corrigées.",
+ "size": 17492344,
+ "sha256": "7bbb9f9f111b14eaaad37904deb700cef20476de6115f22a12d24baa4002414c",
+ "notes": "Médicaments : 30 nouveaux médicaments du diabète et du cœur (gliptines, analogues du GLP-1, IEC, bêtabloquants, finérénone, tolvaptan…).",
  "date": "2026-12-16"
 }
