@@ -372,6 +372,76 @@
    "d": 12,
    "s": "faite",
    "n": "Cholécystite aiguë ; Dessins Servier Medical Art (CC BY 4.0) ; validée par l’auteur ; à valider médicalement"
+  },
+  {
+   "id": "a227",
+   "t": "Hernie discale",
+   "r": "Neurologie",
+   "f": "a227.mp4",
+   "b": 714532,
+   "d": 15,
+   "s": "faite",
+   "n": "Dessins adaptés de Servier Medical Art (CC BY 4.0) ; validée par l’auteur ; à valider médicalement",
+   "sj": [
+    "Lombalgie"
+   ]
+  },
+  {
+   "id": "a228",
+   "t": "Entorse de la cheville",
+   "r": "Membres",
+   "f": "a228.mp4",
+   "b": 485110,
+   "d": 13,
+   "s": "faite",
+   "n": "Dessins adaptés de Servier Medical Art (CC BY 4.0) ; validée par l’auteur ; à valider médicalement",
+   "sj": [
+    "Entorse de la cheville et lésions ligamentaires"
+   ]
+  },
+  {
+   "id": "a229",
+   "t": "Arthrose ou polyarthrite",
+   "r": "Membres",
+   "f": "a229.mp4",
+   "b": 703098,
+   "d": 14,
+   "s": "faite",
+   "n": "Dessins adaptés de Servier Medical Art (CC BY 4.0) ; validée par l’auteur ; à valider médicalement",
+   "sj": [
+    "Arthrose",
+    "Polyarthrite rhumatoïde"
+   ],
+   "k": [
+    "Arthrose",
+    "Polyarthrite rhumatoïde"
+   ]
+  },
+  {
+   "id": "a230",
+   "t": "Consolidation osseuse",
+   "r": "Membres",
+   "f": "a230.mp4",
+   "b": 483044,
+   "d": 13,
+   "s": "faite",
+   "n": "Dessins adaptés de Servier Medical Art (CC BY 4.0) ; validée par l’auteur ; à valider médicalement",
+   "sj": [
+    "Fractures courantes"
+   ]
+  },
+  {
+   "id": "a231",
+   "t": "Ostéoporose",
+   "r": "Membres",
+   "f": "a231.mp4",
+   "b": 351285,
+   "d": 13.5,
+   "s": "faite",
+   "n": "Dessins adaptés de Servier Medical Art (CC BY 4.0) ; validée par l’auteur ; à valider médicalement",
+   "sj": [
+    "Ostéoporose"
+   ]
   }
  ]
 }
