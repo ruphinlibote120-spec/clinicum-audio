@@ -429,7 +429,7 @@
 },
 "5": {
 "name": "Hypertension artérielle",
-"hash": "d050e8f91d74",
+"hash": "e73fc13ddb33",
 "h2": "ec41425d",
 "v": "ariane3-c3",
 "chapters": [
@@ -444,8 +444,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 148.7,
-"bytes": 743756
+"sec": 162.5,
+"bytes": 812876
 },
 {
 "key": "def",
@@ -458,8 +458,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 46.4,
-"bytes": 232676
+"sec": 46.3,
+"bytes": 231836
 },
 {
 "key": "cau",
@@ -480,42 +480,42 @@
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
 "sec": 15.5,
-"bytes": 78236
+"bytes": 78116
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 71.3,
-"bytes": 356876
+"sec": 108.3,
+"bytes": 542036
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 52.7,
-"bytes": 263996
+"sec": 75.5,
+"bytes": 377876
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 20.9,
-"bytes": 105116
+"sec": 20.7,
+"bytes": 103796
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 191.6,
-"bytes": 958556
+"sec": 290.7,
+"bytes": 1454276
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 31.7,
-"bytes": 158876
+"sec": 45.8,
+"bytes": 229676
 },
 {
 "key": "pre",
@@ -532,8 +532,8 @@
 "bytes": 147476
 }
 ],
-"sec": 768.7,
-"bytes": 3850624
+"sec": 955.2,
+"bytes": 4783024
 },
 "6": {
 "name": "Insuffisance cardiaque",
