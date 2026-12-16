@@ -1,9 +1,9 @@
 {
- "versionCode": 638,
- "versionName": "1.638",
+ "versionCode": 639,
+ "versionName": "1.639",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17518252,
- "sha256": "65ec7f3941fa3b52782e4099b55214a839d55789929daa792616596eaabf1471",
- "notes": "Lot 44 : les 27 gestes qui portaient « à vérifier » ont été vérifiés et corrigés.",
+ "size": 17519360,
+ "sha256": "529a2c07a8884dcab4ef998c199287d9c4886855b58db82aa425cbd130c31c0b",
+ "notes": "Hypertension artérielle : nouvelle conduite à tenir devant une HTA sévère (4 étapes, organes cibles), d’après VIDAL 2026.",
  "date": "2026-12-16"
 }
