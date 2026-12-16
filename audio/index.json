@@ -9395,7 +9395,7 @@
 "name": "Ulcère de Buruli",
 "hash": "ca6ac745809d",
 "h2": "ec9b13a5",
-"v": "ariane3-c2",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -9408,8 +9408,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 83.6,
-"bytes": 418436
+"sec": 83.5,
+"bytes": 418076
 },
 {
 "key": "def",
@@ -9471,8 +9471,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 90.1,
-"bytes": 451196
+"sec": 90.2,
+"bytes": 451556
 },
 {
 "key": "sui",
