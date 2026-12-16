@@ -9177,9 +9177,9 @@
 },
 "86": {
 "name": "Zona",
-"hash": "af3def618e2d",
+"hash": "6d6cfbd839e2",
 "h2": "5f825704",
-"v": "ariane3-c2",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -9192,15 +9192,15 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 95.6,
-"bytes": 478676
+"sec": 120.9,
+"bytes": 604796
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 16.9,
-"bytes": 84956
+"sec": 17.1,
+"bytes": 85796
 },
 {
 "key": "epi",
@@ -9255,8 +9255,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 75.9,
-"bytes": 379916
+"sec": 86.3,
+"bytes": 431876
 },
 {
 "key": "sui",
@@ -9280,8 +9280,8 @@
 "bytes": 108716
 }
 ],
-"sec": 463.6,
-"bytes": 2325184
+"sec": 499.5,
+"bytes": 2504104
 },
 "87": {
 "name": "Sarcome de Kaposi",
