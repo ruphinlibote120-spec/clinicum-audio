@@ -16305,9 +16305,9 @@
 },
 "145": {
 "name": "Travail prématuré",
-"hash": "079becf03e1e",
+"hash": "ee8ba40ffa40",
 "h2": "02a7f4d6",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -16320,8 +16320,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 78.9,
-"bytes": 395036
+"sec": 110.0,
+"bytes": 550316
 },
 {
 "key": "def",
@@ -16362,15 +16362,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 23.3,
-"bytes": 117236
+"sec": 59.4,
+"bytes": 297476
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 18.3,
-"bytes": 92036
+"sec": 38.3,
+"bytes": 191876
 },
 {
 "key": "exp",
@@ -16383,8 +16383,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 42.1,
-"bytes": 210836
+"sec": 111.9,
+"bytes": 560156
 },
 {
 "key": "sui",
@@ -16408,8 +16408,8 @@
 "bytes": 71156
 }
 ],
-"sec": 315.7,
-"bytes": 1586224
+"sec": 472.7,
+"bytes": 2370904
 },
 "146": {
 "name": "Grossesse gémellaire",
