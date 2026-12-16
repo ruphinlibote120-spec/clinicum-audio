@@ -7449,9 +7449,9 @@
 },
 "70": {
 "name": "Avortement spontané et avortement septique",
-"hash": "fad248a41f2e",
+"hash": "f6872a75db62",
 "h2": "12e0d883",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -7464,8 +7464,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 113.8,
-"bytes": 569516
+"sec": 143.2,
+"bytes": 716396
 },
 {
 "key": "def",
@@ -7513,8 +7513,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 30.2,
-"bytes": 151436
+"sec": 30.4,
+"bytes": 152756
 },
 {
 "key": "exp",
@@ -7527,8 +7527,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 92.6,
-"bytes": 463676
+"sec": 114.4,
+"bytes": 572396
 },
 {
 "key": "sui",
@@ -7552,8 +7552,8 @@
 "bytes": 99476
 }
 ],
-"sec": 527.5,
-"bytes": 2645344
+"sec": 578.9,
+"bytes": 2902264
 },
 "71": {
 "name": "Infections sexuellement transmissibles",
