@@ -12957,9 +12957,9 @@
 },
 "114": {
 "name": "Traumatisme crânien",
-"hash": "5b93f561084e",
+"hash": "fedc97f5757b",
 "h2": "cf4a03ae",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -12972,8 +12972,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 120.8,
-"bytes": 604316
+"sec": 142.2,
+"bytes": 711596
 },
 {
 "key": "def",
@@ -13014,8 +13014,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 74.5,
-"bytes": 372956
+"sec": 103.9,
+"bytes": 520076
 },
 {
 "key": "dia",
@@ -13035,22 +13035,22 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 139.7,
-"bytes": 699116
+"sec": 149.7,
+"bytes": 749156
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 43.3,
-"bytes": 216956
+"sec": 43.2,
+"bytes": 216476
 },
 {
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 29.0,
-"bytes": 145436
+"sec": 30.9,
+"bytes": 154916
 },
 {
 "key": "ref",
@@ -13060,8 +13060,8 @@
 "bytes": 154676
 }
 ],
-"sec": 690.0,
-"bytes": 3456904
+"sec": 752.6,
+"bytes": 3770344
 },
 "115": {
 "name": "Lithiase urinaire et colique néphrétique",
