@@ -6261,23 +6261,23 @@
 },
 "59": {
 "name": "Infection néonatale",
-"hash": "d0c2f35bca5d",
+"hash": "aca1611f49f2",
 "h2": "df49a488",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 34.5,
-"bytes": 173276
+"sec": 34.6,
+"bytes": 173636
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 107.0,
-"bytes": 535676
+"sec": 133.6,
+"bytes": 668276
 },
 {
 "key": "def",
@@ -6290,8 +6290,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 47.8,
-"bytes": 239756
+"sec": 48.4,
+"bytes": 242756
 },
 {
 "key": "cau",
@@ -6311,8 +6311,8 @@
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 16.5,
-"bytes": 82796
+"sec": 16.6,
+"bytes": 83636
 },
 {
 "key": "cli",
@@ -6325,8 +6325,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 44.6,
-"bytes": 223436
+"sec": 44.5,
+"bytes": 222956
 },
 {
 "key": "exp",
@@ -6339,15 +6339,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 130.3,
-"bytes": 652076
+"sec": 139.4,
+"bytes": 697436
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 38.9,
-"bytes": 195236
+"sec": 39.2,
+"bytes": 196556
 },
 {
 "key": "pre",
@@ -6364,8 +6364,8 @@
 "bytes": 94676
 }
 ],
-"sec": 653.2,
-"bytes": 3274504
+"sec": 689.9,
+"bytes": 3457504
 },
 "60": {
 "name": "Ictère néonatal",
