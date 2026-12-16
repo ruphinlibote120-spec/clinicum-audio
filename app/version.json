@@ -1,9 +1,9 @@
 {
- "versionCode": 629,
- "versionName": "1.629",
+ "versionCode": 631,
+ "versionName": "1.631",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17461619,
- "sha256": "3c31eac732cdd491224c8e7acc216b9f0b48dada229ab898669c8978c7d7afd9",
- "notes": "Médicaments : 33 nouveaux médicaments de la liste essentielle de la RDC, dans la rubrique Médicaments et l’ordonnance virtuelle.",
+ "size": 17478105,
+ "sha256": "783c9118ef5f0d87595686d6d314210872834da9633da4dacc688e2254b0df3a",
+ "notes": "Médicaments : 30 nouveaux médicaments d’usage courant (antibiotiques, anti-inflammatoires, fer, antidépresseurs, antihistaminiques, contre la toux).",
  "date": "2026-12-16"
 }
