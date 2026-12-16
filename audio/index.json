@@ -12633,23 +12633,23 @@
 },
 "111": {
 "name": "Lithiase biliaire et cholécystite aiguë",
-"hash": "789170001775",
+"hash": "dc37f96815aa",
 "h2": "4bf68a2e",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 32.5,
-"bytes": 162956
+"sec": 32.7,
+"bytes": 164276
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 93.4,
-"bytes": 467636
+"sec": 115.9,
+"bytes": 580316
 },
 {
 "key": "def",
@@ -12662,15 +12662,15 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 41.9,
-"bytes": 210116
+"sec": 42.2,
+"bytes": 211796
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
 "sec": 35.6,
-"bytes": 178316
+"bytes": 178796
 },
 {
 "key": "phy",
@@ -12711,8 +12711,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 113.5,
-"bytes": 568316
+"sec": 121.9,
+"bytes": 610076
 },
 {
 "key": "sui",
@@ -12736,8 +12736,8 @@
 "bytes": 105116
 }
 ],
-"sec": 602.4,
-"bytes": 3019384
+"sec": 633.8,
+"bytes": 3177304
 },
 "112": {
 "name": "Parasitoses intestinales (amibiase et helminthiases)",
