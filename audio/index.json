@@ -18141,9 +18141,9 @@
 },
 "162": {
 "name": "Abdomen aigu chirurgical",
-"hash": "7e41797ec41c",
+"hash": "b2797965dd8b",
 "h2": "445b325c",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -18156,8 +18156,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 79.8,
-"bytes": 399716
+"sec": 103.5,
+"bytes": 518276
 },
 {
 "key": "def",
@@ -18198,15 +18198,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 28.0,
-"bytes": 140636
+"sec": 72.9,
+"bytes": 365156
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 17.9,
-"bytes": 90236
+"sec": 45.9,
+"bytes": 229796
 },
 {
 "key": "exp",
@@ -18219,8 +18219,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 44.7,
-"bytes": 224156
+"sec": 114.2,
+"bytes": 571436
 },
 {
 "key": "sui",
@@ -18244,8 +18244,8 @@
 "bytes": 70076
 }
 ],
-"sec": 322.6,
-"bytes": 1620904
+"sec": 488.7,
+"bytes": 2450824
 },
 "163": {
 "name": "Choc hypovolémique",
