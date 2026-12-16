@@ -15765,9 +15765,9 @@
 },
 "140": {
 "name": "Asphyxie périnatale",
-"hash": "320d4e7a6a3e",
+"hash": "2b1c938317aa",
 "h2": "56d48d05",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -15780,8 +15780,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 86.6,
-"bytes": 433316
+"sec": 109.6,
+"bytes": 548516
 },
 {
 "key": "def",
@@ -15822,15 +15822,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 35.0,
-"bytes": 175676
+"sec": 85.7,
+"bytes": 429116
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 19.3,
-"bytes": 97076
+"sec": 46.4,
+"bytes": 232556
 },
 {
 "key": "exp",
@@ -15843,8 +15843,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 60.0,
-"bytes": 300716
+"sec": 177.0,
+"bytes": 885356
 },
 {
 "key": "sui",
@@ -15868,8 +15868,8 @@
 "bytes": 84116
 }
 ],
-"sec": 364.7,
-"bytes": 1831024
+"sec": 582.5,
+"bytes": 2919784
 },
 "141": {
 "name": "Kwashiorkor et malnutrition aiguë modérée",
