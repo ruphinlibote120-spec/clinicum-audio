@@ -9717,23 +9717,23 @@
 },
 "91": {
 "name": "Ostéomyélite",
-"hash": "47c8c88f3953",
+"hash": "70d345fba9aa",
 "h2": "b969878f",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 33.4,
-"bytes": 167636
+"sec": 33.5,
+"bytes": 168116
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 100.5,
-"bytes": 503036
+"sec": 126.2,
+"bytes": 631676
 },
 {
 "key": "def",
@@ -9774,8 +9774,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 51.0,
-"bytes": 255356
+"sec": 95.4,
+"bytes": 477476
 },
 {
 "key": "dia",
@@ -9795,8 +9795,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 87.8,
-"bytes": 439316
+"sec": 101.9,
+"bytes": 509876
 },
 {
 "key": "sui",
@@ -9820,8 +9820,8 @@
 "bytes": 105116
 }
 ],
-"sec": 485.4,
-"bytes": 2434144
+"sec": 569.7,
+"bytes": 2855944
 },
 "92": {
 "name": "Arthrite septique",
