@@ -1,9 +1,9 @@
 {
- "versionCode": 655,
- "versionName": "1.655",
+ "versionCode": 656,
+ "versionName": "1.656",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 20598327,
- "sha256": "b3b441ca2d46d51b8c3da2067ea39d79374f0b4636db83cf27ebcf6e29b02eee",
- "notes": "Infectiologie : nouvel accueil et liste des planches",
+ "size": 20598956,
+ "sha256": "03e59481c93d4d547f9bf59d9dc5fa13ecb69403c025e478fe4dd65fed90a286",
+ "notes": "Cinq nouvelles animations : hernie discale, entorse de la cheville, arthrose ou polyarthrite, consolidation d’une fracture, ostéoporose.",
  "date": "2026-12-16"
 }
