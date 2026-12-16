@@ -11337,9 +11337,9 @@
 },
 "106": {
 "name": "Intoxication au monoxyde de carbone",
-"hash": "f81af2deb2c6",
+"hash": "825a6e342cba",
 "h2": "2616a72e",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -11352,8 +11352,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 91.7,
-"bytes": 458876
+"sec": 125.9,
+"bytes": 629876
 },
 {
 "key": "def",
@@ -11415,8 +11415,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 71.9,
-"bytes": 360116
+"sec": 85.6,
+"bytes": 428396
 },
 {
 "key": "sui",
@@ -11429,8 +11429,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 19.2,
-"bytes": 96716
+"sec": 26.3,
+"bytes": 132236
 },
 {
 "key": "ref",
@@ -11440,8 +11440,8 @@
 "bytes": 107996
 }
 ],
-"sec": 457.2,
-"bytes": 2293024
+"sec": 512.2,
+"bytes": 2567824
 },
 "176": {
 "name": "Hémorragie digestive basse",
