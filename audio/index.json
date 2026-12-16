@@ -17601,9 +17601,9 @@
 },
 "157": {
 "name": "Choc cardiogénique et œdème aigu du poumon",
-"hash": "a3976215f4a0",
+"hash": "1c1dc64d5327",
 "h2": "f262b628",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -17616,8 +17616,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 90.0,
-"bytes": 450476
+"sec": 117.1,
+"bytes": 586196
 },
 {
 "key": "def",
@@ -17645,7 +17645,7 @@
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
 "sec": 11.7,
-"bytes": 59036
+"bytes": 59156
 },
 {
 "key": "ana",
@@ -17658,15 +17658,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 33.1,
-"bytes": 165956
+"sec": 85.4,
+"bytes": 427556
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 17.0,
-"bytes": 85676
+"sec": 38.0,
+"bytes": 190436
 },
 {
 "key": "exp",
@@ -17679,15 +17679,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 55.6,
-"bytes": 278756
+"sec": 138.5,
+"bytes": 692876
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 20.4,
-"bytes": 102476
+"sec": 21.0,
+"bytes": 105476
 },
 {
 "key": "pre",
@@ -17704,8 +17704,8 @@
 "bytes": 73796
 }
 ],
-"sec": 361.0,
-"bytes": 1812664
+"sec": 544.9,
+"bytes": 2731984
 },
 "158": {
 "name": "Brûlures",
