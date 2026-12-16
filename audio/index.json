@@ -16413,23 +16413,23 @@
 },
 "146": {
 "name": "Grossesse gémellaire",
-"hash": "3da0cc1c190c",
+"hash": "ebe5c6eef3b9",
 "h2": "57e9d769",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 32.0,
-"bytes": 160436
+"sec": 32.1,
+"bytes": 160916
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 83.3,
-"bytes": 416876
+"sec": 109.1,
+"bytes": 545876
 },
 {
 "key": "def",
@@ -16456,8 +16456,8 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 11.2,
-"bytes": 56516
+"sec": 11.1,
+"bytes": 56156
 },
 {
 "key": "ana",
@@ -16470,15 +16470,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 25.8,
-"bytes": 129356
+"sec": 66.1,
+"bytes": 331196
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 15.6,
-"bytes": 78476
+"sec": 34.1,
+"bytes": 171116
 },
 {
 "key": "exp",
@@ -16491,8 +16491,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 50.8,
-"bytes": 254756
+"sec": 118.4,
+"bytes": 592316
 },
 {
 "key": "sui",
@@ -16516,8 +16516,8 @@
 "bytes": 81476
 }
 ],
-"sec": 322.5,
-"bytes": 1619944
+"sec": 474.7,
+"bytes": 2381104
 },
 "147": {
 "name": "Infection puerpérale",
