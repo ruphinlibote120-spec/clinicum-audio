@@ -11013,9 +11013,9 @@
 },
 "103": {
 "name": "Goitre et pathologies thyroïdiennes nodulaires",
-"hash": "d3292c75211b",
+"hash": "2885b9c1b185",
 "h2": "7d9be0c4",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -11028,8 +11028,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 94.4,
-"bytes": 472676
+"sec": 121.5,
+"bytes": 608036
 },
 {
 "key": "def",
@@ -11091,8 +11091,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 95.5,
-"bytes": 478316
+"sec": 100.2,
+"bytes": 501716
 },
 {
 "key": "sui",
@@ -11116,8 +11116,8 @@
 "bytes": 110396
 }
 ],
-"sec": 522.7,
-"bytes": 2621704
+"sec": 554.5,
+"bytes": 2780464
 },
 "104": {
 "name": "Obésité",
