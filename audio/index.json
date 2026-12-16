@@ -16737,9 +16737,9 @@
 },
 "149": {
 "name": "Fistule obstétricale",
-"hash": "16c49d77ec00",
+"hash": "0bd1efad1847",
 "h2": "3852f040",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -16752,8 +16752,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 71.4,
-"bytes": 357476
+"sec": 95.0,
+"bytes": 475316
 },
 {
 "key": "def",
@@ -16766,8 +16766,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 22.6,
-"bytes": 113636
+"sec": 22.7,
+"bytes": 113996
 },
 {
 "key": "cau",
@@ -16794,15 +16794,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 24.9,
-"bytes": 124916
+"sec": 60.7,
+"bytes": 303956
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 17.0,
-"bytes": 85316
+"sec": 37.3,
+"bytes": 187076
 },
 {
 "key": "exp",
@@ -16815,8 +16815,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 48.5,
-"bytes": 242756
+"sec": 108.2,
+"bytes": 541676
 },
 {
 "key": "sui",
@@ -16840,8 +16840,8 @@
 "bytes": 59636
 }
 ],
-"sec": 318.7,
-"bytes": 1601344
+"sec": 458.2,
+"bytes": 2299264
 },
 "150": {
 "name": "Ménopause",
