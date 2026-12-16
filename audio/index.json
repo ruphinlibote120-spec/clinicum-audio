@@ -9933,9 +9933,9 @@
 },
 "93": {
 "name": "Lombalgie",
-"hash": "1318c97a2bf6",
+"hash": "c1a106fd88ff",
 "h2": "8e46c181",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -9948,8 +9948,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 87.4,
-"bytes": 437396
+"sec": 116.6,
+"bytes": 583316
 },
 {
 "key": "def",
@@ -9997,8 +9997,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 41.5,
-"bytes": 208316
+"sec": 42.3,
+"bytes": 212156
 },
 {
 "key": "exp",
@@ -10011,15 +10011,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 87.2,
-"bytes": 436676
+"sec": 90.7,
+"bytes": 454076
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
 "sec": 24.8,
-"bytes": 124436
+"bytes": 124796
 },
 {
 "key": "pre",
@@ -10036,8 +10036,8 @@
 "bytes": 107156
 }
 ],
-"sec": 503.0,
-"bytes": 2522224
+"sec": 536.5,
+"bytes": 2689744
 },
 "94": {
 "name": "Lymphome de Burkitt",
