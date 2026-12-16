@@ -15981,23 +15981,23 @@
 },
 "142": {
 "name": "Suivi du nourrisson et vaccination (PEV)",
-"hash": "79929b7c7cee",
+"hash": "22f85149341c",
 "h2": "9bb82e93",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 36.3,
-"bytes": 182156
+"sec": 39.2,
+"bytes": 196676
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 89.6,
-"bytes": 448316
+"sec": 154.6,
+"bytes": 773516
 },
 {
 "key": "def",
@@ -16010,15 +16010,15 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 22.6,
-"bytes": 113516
+"sec": 24.7,
+"bytes": 124196
 },
 {
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 18.1,
-"bytes": 90836
+"sec": 20.4,
+"bytes": 102356
 },
 {
 "key": "phy",
@@ -16038,15 +16038,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 39.1,
-"bytes": 195836
+"sec": 94.4,
+"bytes": 472316
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 13.2,
-"bytes": 66356
+"sec": 32.1,
+"bytes": 160796
 },
 {
 "key": "exp",
@@ -16059,8 +16059,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 54.0,
-"bytes": 270476
+"sec": 132.3,
+"bytes": 662036
 },
 {
 "key": "sui",
@@ -16084,8 +16084,8 @@
 "bytes": 93836
 }
 ],
-"sec": 373.4,
-"bytes": 1873624
+"sec": 598.2,
+"bytes": 2998024
 },
 "143": {
 "name": "Dystocie et dystocie des épaules",
