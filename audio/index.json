@@ -15873,9 +15873,9 @@
 },
 "141": {
 "name": "Kwashiorkor et malnutrition aiguë modérée",
-"hash": "ea1adcbf26cd",
+"hash": "b757d56492c9",
 "h2": "184fe1f5",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -15888,8 +15888,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 103.5,
-"bytes": 517916
+"sec": 134.0,
+"bytes": 670436
 },
 {
 "key": "def",
@@ -15930,15 +15930,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 34.9,
-"bytes": 174836
+"sec": 83.2,
+"bytes": 416516
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 19.6,
-"bytes": 98516
+"sec": 51.9,
+"bytes": 259796
 },
 {
 "key": "exp",
@@ -15951,8 +15951,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 64.8,
-"bytes": 324836
+"sec": 184.7,
+"bytes": 923996
 },
 {
 "key": "sui",
@@ -15976,8 +15976,8 @@
 "bytes": 108116
 }
 ],
-"sec": 430.5,
-"bytes": 2160784
+"sec": 661.5,
+"bytes": 3315424
 },
 "142": {
 "name": "Suivi du nourrisson et vaccination (PEV)",
