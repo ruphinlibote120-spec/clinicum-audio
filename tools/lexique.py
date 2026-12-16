@@ -9,6 +9,7 @@ Les sigles à double sens sont réglés par CONTEXTE (voir ctx_rules dans prep.p
 # --- Termes complets (invariables en nombre autant que possible) ---
 EXPAND = {
  # vaccins (16 déc. 2026)
+ 'PTI':'purpura thrombopénique immunologique','CIVD':'coagulation intravasculaire disséminée','MICI':'maladie inflammatoire chronique de l’intestin','ATLS':'protocole de réanimation avancée du traumatisé','AVD':'doxorubicine, vinblastine et dacarbazine',
  'PEV':'programme élargi de vaccination','VPI':'vaccin polio injectable','VPO':'vaccin polio oral','VAR':'vaccin antirougeoleux','VAA':'vaccin antiamaril','DTC':'vaccin diphtérie-tétanos-coqueluche','HPV':'papillomavirus humain','PCV':'vaccin antipneumococcique',
  # voies d'administration
  'IV':'intraveineuse','IM':'intramusculaire','SC':'sous-cutanée','PO':'par voie orale','SL':'sublinguale','ID':'intradermique',
