@@ -13065,23 +13065,23 @@
 },
 "115": {
 "name": "Lithiase urinaire et colique néphrétique",
-"hash": "34a3bb0c198b",
+"hash": "736ca0b2242f",
 "h2": "1ac8c93b",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 32.7,
-"bytes": 164276
+"sec": 32.5,
+"bytes": 162956
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 97.4,
-"bytes": 487556
+"sec": 128.5,
+"bytes": 643076
 },
 {
 "key": "def",
@@ -13101,8 +13101,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 34.5,
-"bytes": 173156
+"sec": 35.0,
+"bytes": 175676
 },
 {
 "key": "phy",
@@ -13143,8 +13143,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 136.0,
-"bytes": 680516
+"sec": 144.7,
+"bytes": 724196
 },
 {
 "key": "sui",
@@ -13164,12 +13164,12 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 22.7,
-"bytes": 114236
+"sec": 22.6,
+"bytes": 113756
 }
 ],
-"sec": 621.7,
-"bytes": 3115864
+"sec": 661.7,
+"bytes": 3315784
 },
 "116": {
 "name": "Troubles hydro-électrolytiques (hyponatrémie, hyperkaliémie)",
