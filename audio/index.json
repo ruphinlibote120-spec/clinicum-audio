@@ -10797,9 +10797,9 @@
 },
 "101": {
 "name": "Insuffisance surrénalienne",
-"hash": "6d3f947cf30e",
+"hash": "a3e469665333",
 "h2": "856cde46",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -10812,8 +10812,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 97.8,
-"bytes": 489596
+"sec": 126.2,
+"bytes": 631676
 },
 {
 "key": "def",
@@ -10875,8 +10875,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 101.0,
-"bytes": 505676
+"sec": 113.2,
+"bytes": 566516
 },
 {
 "key": "sui",
@@ -10900,8 +10900,8 @@
 "bytes": 104636
 }
 ],
-"sec": 550.5,
-"bytes": 2760424
+"sec": 591.1,
+"bytes": 2963344
 },
 "102": {
 "name": "Syndrome de Cushing",
