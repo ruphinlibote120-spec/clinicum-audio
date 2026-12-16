@@ -12741,9 +12741,9 @@
 },
 "112": {
 "name": "Parasitoses intestinales (amibiase et helminthiases)",
-"hash": "21bc71e8e111",
+"hash": "8b50606f3406",
 "h2": "edbe00fa",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -12756,8 +12756,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 97.5,
-"bytes": 487916
+"sec": 120.7,
+"bytes": 603836
 },
 {
 "key": "def",
@@ -12798,8 +12798,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 116.2,
-"bytes": 581516
+"sec": 116.1,
+"bytes": 581156
 },
 {
 "key": "dia",
@@ -12819,8 +12819,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 209.3,
-"bytes": 1046756
+"sec": 215.2,
+"bytes": 1076276
 },
 {
 "key": "sui",
@@ -12844,8 +12844,8 @@
 "bytes": 157436
 }
 ],
-"sec": 901.5,
-"bytes": 4514224
+"sec": 930.5,
+"bytes": 4659304
 },
 "113": {
 "name": "Syndrome de Guillain-Barré",
