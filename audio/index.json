@@ -13713,9 +13713,9 @@
 },
 "121": {
 "name": "Angine et otite moyenne aiguë",
-"hash": "b8f808c2ddfd",
+"hash": "91b4981f8a00",
 "h2": "a7f51b5c",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -13728,8 +13728,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 91.9,
-"bytes": 459956
+"sec": 117.1,
+"bytes": 585836
 },
 {
 "key": "def",
@@ -13791,8 +13791,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 138.6,
-"bytes": 693476
+"sec": 147.1,
+"bytes": 736196
 },
 {
 "key": "sui",
@@ -13816,8 +13816,8 @@
 "bytes": 142436
 }
 ],
-"sec": 636.5,
-"bytes": 3189784
+"sec": 670.2,
+"bytes": 3358384
 },
 "122": {
 "name": "Maladie à virus Marburg",
