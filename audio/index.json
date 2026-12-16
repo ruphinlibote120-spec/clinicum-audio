@@ -8961,9 +8961,9 @@
 },
 "84": {
 "name": "Gale",
-"hash": "974edc91896b",
+"hash": "198fb5c592b9",
 "h2": "a97bb12c",
-"v": "ariane3-c2",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -8976,8 +8976,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 99.7,
-"bytes": 499196
+"sec": 126.5,
+"bytes": 633116
 },
 {
 "key": "def",
@@ -8997,8 +8997,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 15.4,
-"bytes": 77516
+"sec": 15.5,
+"bytes": 77876
 },
 {
 "key": "phy",
@@ -9039,8 +9039,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 83.2,
-"bytes": 416516
+"sec": 93.1,
+"bytes": 466076
 },
 {
 "key": "sui",
@@ -9064,8 +9064,8 @@
 "bytes": 95996
 }
 ],
-"sec": 468.1,
-"bytes": 2348344
+"sec": 504.9,
+"bytes": 2532184
 },
 "85": {
 "name": "Mycoses cutanées",
