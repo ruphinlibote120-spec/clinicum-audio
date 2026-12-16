@@ -19005,9 +19005,9 @@
 },
 "170": {
 "name": "Lymphome de Hodgkin",
-"hash": "e3e7fc1341cc",
+"hash": "b3beafdaf73d",
 "h2": "1da23aec",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -19020,8 +19020,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 79.8,
-"bytes": 399716
+"sec": 113.6,
+"bytes": 568676
 },
 {
 "key": "def",
@@ -19055,22 +19055,22 @@
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 11.5,
-"bytes": 58196
+"sec": 11.6,
+"bytes": 58556
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 25.7,
-"bytes": 129236
+"sec": 54.2,
+"bytes": 271316
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 22.7,
-"bytes": 114236
+"sec": 46.6,
+"bytes": 233396
 },
 {
 "key": "exp",
@@ -19083,8 +19083,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 52.7,
-"bytes": 263996
+"sec": 102.3,
+"bytes": 512276
 },
 {
 "key": "sui",
@@ -19108,8 +19108,8 @@
 "bytes": 70196
 }
 ],
-"sec": 331.5,
-"bytes": 1665664
+"sec": 467.4,
+"bytes": 2344504
 },
 "171": {
 "name": "Lymphomes non hodgkiniens",
