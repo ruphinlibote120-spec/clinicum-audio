@@ -10905,9 +10905,9 @@
 },
 "102": {
 "name": "Syndrome de Cushing",
-"hash": "5ff053ab8cf3",
+"hash": "c125fbc42cab",
 "h2": "b84a57a7",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -10920,8 +10920,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 91.4,
-"bytes": 457676
+"sec": 125.5,
+"bytes": 627956
 },
 {
 "key": "def",
@@ -10983,8 +10983,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 70.9,
-"bytes": 354836
+"sec": 75.1,
+"bytes": 375956
 },
 {
 "key": "sui",
@@ -11008,8 +11008,8 @@
 "bytes": 110276
 }
 ],
-"sec": 501.0,
-"bytes": 2512144
+"sec": 539.3,
+"bytes": 2703544
 },
 "103": {
 "name": "Goitre et pathologies thyroïdiennes nodulaires",
