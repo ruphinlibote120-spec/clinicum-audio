@@ -17061,9 +17061,9 @@
 },
 "152": {
 "name": "Cardiomyopathie du péripartum",
-"hash": "e66e6cd630d6",
+"hash": "3213dc39ae68",
 "h2": "db7bffbc",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -17076,8 +17076,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 90.4,
-"bytes": 452756
+"sec": 117.4,
+"bytes": 587636
 },
 {
 "key": "def",
@@ -17118,15 +17118,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 35.0,
-"bytes": 175556
+"sec": 85.6,
+"bytes": 428396
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 20.9,
-"bytes": 105236
+"sec": 49.3,
+"bytes": 246836
 },
 {
 "key": "exp",
@@ -17139,8 +17139,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 49.1,
-"bytes": 246236
+"sec": 138.5,
+"bytes": 693116
 },
 {
 "key": "sui",
@@ -17164,8 +17164,8 @@
 "bytes": 68756
 }
 ],
-"sec": 372.3,
-"bytes": 1869424
+"sec": 567.7,
+"bytes": 2845624
 },
 "153": {
 "name": "Péricardite et tamponnade",
