@@ -6,6 +6,7 @@ on:
   workflow_dispatch:
 permissions:
   contents: write
+  actions: write
 concurrency: audio-edge
 jobs:
   corriger:
@@ -26,7 +27,13 @@ jobs:
           git config user.name "audio-bot"; git config user.email "audio-bot@users.noreply.github.com"
           git add audio/index.json
           if ! git diff --cached --quiet; then git commit -q -m "Index des audios réparé (entrées perdues, empreintes h2)"; git pull --rebase -q origin main; git push -q origin HEAD:main; fi
+      - name: Compter le lot (début)
+        id: avant
+        run: echo "n=$(python3 tools/lot_restant.py)" >> "$GITHUB_OUTPUT"
       - name: Régénérer les fiches modifiées
+        # arrêt propre avant la limite du job, pour garder l'index et se relancer
+        timeout-minutes: 315
+        continue-on-error: true
         run: python3 tools/gen_edge.py tools/lot_correction.json
       - name: Réparer l'index (fin)
         if: always()
@@ -36,3 +43,12 @@ jobs:
           git config user.name "audio-bot"; git config user.email "audio-bot@users.noreply.github.com"
           git add -A audio
           if ! git diff --cached --quiet; then git commit -q -m "Audios correction : index final"; git pull --rebase -q origin main; git push -q origin HEAD:main; fi
+      - name: Se relancer si le lot n'est pas fini
+        if: always()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git pull --rebase -q origin main || true
+          N=$(python3 tools/lot_restant.py); A=${{ steps.avant.outputs.n }}
+          echo "Restant : $N (au début : $A)"
+          if [ "$N" -gt 0 ] && [ "$N" -lt "${A:-0}" ]; then gh workflow run audio-correction.yml --ref main; echo "Relancé"; fi
