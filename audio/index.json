@@ -19113,9 +19113,9 @@
 },
 "171": {
 "name": "Lymphomes non hodgkiniens",
-"hash": "eddb27dcaab9",
+"hash": "b6bc03b2e103",
 "h2": "23f5cb7f",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -19128,8 +19128,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 75.6,
-"bytes": 378716
+"sec": 113.2,
+"bytes": 566516
 },
 {
 "key": "def",
@@ -19170,15 +19170,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 24.5,
-"bytes": 123236
+"sec": 52.3,
+"bytes": 262196
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 21.5,
-"bytes": 107996
+"sec": 45.0,
+"bytes": 225356
 },
 {
 "key": "exp",
@@ -19191,15 +19191,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 46.4,
-"bytes": 232436
+"sec": 108.1,
+"bytes": 541196
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 19.1,
-"bytes": 95996
+"sec": 19.6,
+"bytes": 98516
 },
 {
 "key": "pre",
@@ -19216,8 +19216,8 @@
 "bytes": 71396
 }
 ],
-"sec": 320.8,
-"bytes": 1611184
+"sec": 471.9,
+"bytes": 2366584
 },
 "172": {
 "name": "Déficit en G6PD",
