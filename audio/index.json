@@ -14145,9 +14145,9 @@
 },
 "125": {
 "name": "Leptospirose",
-"hash": "e5317a4b0954",
+"hash": "451910a64341",
 "h2": "3f9352b5",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -14160,8 +14160,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 86.7,
-"bytes": 433916
+"sec": 108.1,
+"bytes": 540956
 },
 {
 "key": "def",
@@ -14196,21 +14196,21 @@
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
 "sec": 12.2,
-"bytes": 61796
+"bytes": 61676
 },
 {
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 42.5,
-"bytes": 213236
+"sec": 98.4,
+"bytes": 492476
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 28.9,
-"bytes": 145196
+"sec": 58.4,
+"bytes": 292556
 },
 {
 "key": "exp",
@@ -14223,8 +14223,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 44.5,
-"bytes": 222956
+"sec": 115.5,
+"bytes": 578276
 },
 {
 "key": "sui",
@@ -14248,8 +14248,8 @@
 "bytes": 83396
 }
 ],
-"sec": 390.6,
-"bytes": 1961104
+"sec": 568.4,
+"bytes": 2849944
 },
 "126": {
 "name": "Rickettsioses",
