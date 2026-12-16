@@ -16197,23 +16197,23 @@
 },
 "144": {
 "name": "Rupture utérine",
-"hash": "3bb879bddaa3",
+"hash": "ba6dc6f31295",
 "h2": "67904923",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 34.3,
-"bytes": 171956
+"sec": 34.5,
+"bytes": 173276
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 67.5,
-"bytes": 337796
+"sec": 91.9,
+"bytes": 459836
 },
 {
 "key": "def",
@@ -16254,15 +16254,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 27.3,
-"bytes": 137276
+"sec": 64.2,
+"bytes": 321596
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 15.4,
-"bytes": 77636
+"sec": 29.5,
+"bytes": 148196
 },
 {
 "key": "exp",
@@ -16275,8 +16275,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 43.6,
-"bytes": 218516
+"sec": 104.1,
+"bytes": 521036
 },
 {
 "key": "sui",
@@ -16300,8 +16300,8 @@
 "bytes": 69356
 }
 ],
-"sec": 315.5,
-"bytes": 1585144
+"sec": 451.6,
+"bytes": 2265904
 },
 "145": {
 "name": "Travail prématuré",
