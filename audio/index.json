@@ -15657,9 +15657,9 @@
 },
 "139": {
 "name": "Prématurité et faible poids de naissance",
-"hash": "e180270bca73",
+"hash": "e96d734e3237",
 "h2": "1fb4ed1f",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -15672,8 +15672,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 83.9,
-"bytes": 420236
+"sec": 109.0,
+"bytes": 545636
 },
 {
 "key": "def",
@@ -15714,15 +15714,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 38.5,
-"bytes": 192956
+"sec": 96.8,
+"bytes": 484556
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 19.5,
-"bytes": 98036
+"sec": 47.6,
+"bytes": 238556
 },
 {
 "key": "exp",
@@ -15735,8 +15735,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 64.0,
-"bytes": 320396
+"sec": 159.8,
+"bytes": 799316
 },
 {
 "key": "sui",
@@ -15760,8 +15760,8 @@
 "bytes": 97796
 }
 ],
-"sec": 394.8,
-"bytes": 1981264
+"sec": 602.1,
+"bytes": 3017704
 },
 "140": {
 "name": "Asphyxie périnatale",
