@@ -18573,9 +18573,9 @@
 },
 "166": {
 "name": "Bronchectasies",
-"hash": "4adef2d917a4",
+"hash": "cfe464e3e8d3",
 "h2": "0179b361",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -18588,8 +18588,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 74.6,
-"bytes": 373676
+"sec": 102.3,
+"bytes": 511916
 },
 {
 "key": "def",
@@ -18630,15 +18630,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 33.1,
-"bytes": 166196
+"sec": 71.5,
+"bytes": 357836
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 18.5,
-"bytes": 93116
+"sec": 43.0,
+"bytes": 215516
 },
 {
 "key": "exp",
@@ -18651,8 +18651,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 44.9,
-"bytes": 224996
+"sec": 107.6,
+"bytes": 538316
 },
 {
 "key": "sui",
@@ -18676,8 +18676,8 @@
 "bytes": 63836
 }
 ],
-"sec": 319.7,
-"bytes": 1607464
+"sec": 473.0,
+"bytes": 2373064
 },
 "167": {
 "name": "Thalassémies",
