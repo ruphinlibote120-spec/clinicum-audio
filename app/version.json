@@ -1,9 +1,9 @@
 {
- "versionCode": 645,
- "versionName": "1.645",
+ "versionCode": 646,
+ "versionName": "1.646",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17562069,
- "sha256": "0d8f112af13f4e21429b9ceb8c9a6105b09e23fb0b1a26f170ea811a062cacea",
- "notes": "Rufus parle avec la voix d’Ariane, comme les audios des fiches : même articulation, même rythme, une pause après chaque phrase.",
+ "size": 17571657,
+ "sha256": "137d805cff02897835f6eadbd15740ffc64c37cbc8663ba7c8e684ed6d218d53",
+ "notes": "30 médicaments ajoutés (asthme sévère, BPCO, eczéma, psoriasis, mycoses, poux).",
  "date": "2026-12-16"
 }
