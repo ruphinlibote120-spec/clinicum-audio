@@ -1,9 +1,9 @@
 {
- "versionCode": 631,
- "versionName": "1.631",
+ "versionCode": 632,
+ "versionName": "1.632",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17478105,
- "sha256": "783c9118ef5f0d87595686d6d314210872834da9633da4dacc688e2254b0df3a",
- "notes": "Médicaments : 30 nouveaux médicaments d’usage courant (antibiotiques, anti-inflammatoires, fer, antidépresseurs, antihistaminiques, contre la toux).",
+ "size": 17480987,
+ "sha256": "76b03bd10de30021bc13794111a1b3ce85838308cbffc0f9729bcc2bd392a4d2",
+ "notes": "Lot 41 : 16 fiches qui portaient « à vérifier » ont été vérifiées et corrigées.",
  "date": "2026-12-16"
 }
