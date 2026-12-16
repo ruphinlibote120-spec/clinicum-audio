@@ -19329,9 +19329,9 @@
 },
 "173": {
 "name": "Reflux gastro-œsophagien",
-"hash": "554cd3c4c618",
+"hash": "99777de0f6b1",
 "h2": "15daa295",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -19344,8 +19344,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 85.0,
-"bytes": 425756
+"sec": 103.9,
+"bytes": 520076
 },
 {
 "key": "def",
@@ -19386,15 +19386,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 31.3,
-"bytes": 156956
+"sec": 73.1,
+"bytes": 366116
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 14.4,
-"bytes": 72716
+"sec": 35.9,
+"bytes": 179756
 },
 {
 "key": "exp",
@@ -19407,8 +19407,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 38.7,
-"bytes": 193916
+"sec": 99.7,
+"bytes": 499196
 },
 {
 "key": "sui",
@@ -19432,8 +19432,8 @@
 "bytes": 79916
 }
 ],
-"sec": 329.5,
-"bytes": 1654864
+"sec": 472.7,
+"bytes": 2370664
 },
 "174": {
 "name": "Maladie de Crohn et rectocolite hémorragique",
