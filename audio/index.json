@@ -6369,9 +6369,9 @@
 },
 "60": {
 "name": "Ictère néonatal",
-"hash": "d2720e0a67aa",
+"hash": "904c4c26f12d",
 "h2": "0fc40c45",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -6384,8 +6384,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 115.8,
-"bytes": 579356
+"sec": 146.6,
+"bytes": 733436
 },
 {
 "key": "def",
@@ -6447,8 +6447,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 96.2,
-"bytes": 481556
+"sec": 101.8,
+"bytes": 509636
 },
 {
 "key": "sui",
@@ -6468,12 +6468,12 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 25.4,
-"bytes": 127436
+"sec": 25.6,
+"bytes": 128636
 }
 ],
-"sec": 552.0,
-"bytes": 2766664
+"sec": 588.6,
+"bytes": 2950024
 },
 "61": {
 "name": "Détresse respiratoire du nouveau-né",
