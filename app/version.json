@@ -1,9 +1,9 @@
 {
- "versionCode": 637,
- "versionName": "1.637",
+ "versionCode": 638,
+ "versionName": "1.638",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17517858,
- "sha256": "be7a0dfeb8589018a242e048d28b63e427bf932a6400d182012013cfd89a034d",
- "notes": "Médicaments : 30 nouveaux médicaments du cœur et du sang (azilsartan, aliskiren, évolocumab, inclisiran, vériciguat, tirofiban, argatroban, diosmine…).",
+ "size": 17518252,
+ "sha256": "65ec7f3941fa3b52782e4099b55214a839d55789929daa792616596eaabf1471",
+ "notes": "Lot 44 : les 27 gestes qui portaient « à vérifier » ont été vérifiés et corrigés.",
  "date": "2026-12-16"
 }
