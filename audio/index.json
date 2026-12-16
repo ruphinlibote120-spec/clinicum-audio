@@ -11229,9 +11229,9 @@
 },
 "105": {
 "name": "Intoxication au paracétamol",
-"hash": "6d6be2f42774",
+"hash": "ebd46c129d45",
 "h2": "e6642b38",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -11244,8 +11244,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 95.8,
-"bytes": 479396
+"sec": 136.9,
+"bytes": 685316
 },
 {
 "key": "def",
@@ -11307,8 +11307,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 81.6,
-"bytes": 408476
+"sec": 80.6,
+"bytes": 403316
 },
 {
 "key": "sui",
@@ -11332,8 +11332,8 @@
 "bytes": 103196
 }
 ],
-"sec": 478.1,
-"bytes": 2398144
+"sec": 518.2,
+"bytes": 2598904
 },
 "106": {
 "name": "Intoxication au monoxyde de carbone",
