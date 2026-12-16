@@ -19545,23 +19545,23 @@
 },
 "175": {
 "name": "Constipation",
-"hash": "07eb21407c3f",
+"hash": "b27d68730d21",
 "h2": "bade45f7",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 34.3,
-"bytes": 171956
+"sec": 34.4,
+"bytes": 172316
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 93.6,
-"bytes": 468356
+"sec": 115.3,
+"bytes": 577076
 },
 {
 "key": "def",
@@ -19581,8 +19581,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 13.8,
-"bytes": 69716
+"sec": 13.6,
+"bytes": 68396
 },
 {
 "key": "phy",
@@ -19602,15 +19602,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 25.4,
-"bytes": 127436
+"sec": 62.5,
+"bytes": 312956
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 15.4,
-"bytes": 77636
+"sec": 33.3,
+"bytes": 167276
 },
 {
 "key": "exp",
@@ -19623,8 +19623,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 36.8,
-"bytes": 184556
+"sec": 86.0,
+"bytes": 430316
 },
 {
 "key": "sui",
@@ -19648,7 +19648,7 @@
 "bytes": 67556
 }
 ],
-"sec": 312.4,
-"bytes": 1569784
+"sec": 438.2,
+"bytes": 2198464
 }
 }
