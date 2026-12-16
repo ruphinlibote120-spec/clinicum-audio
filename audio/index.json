@@ -11121,9 +11121,9 @@
 },
 "104": {
 "name": "Obésité",
-"hash": "1581fe4a71c3",
+"hash": "90b25644b9d3",
 "h2": "07f21fd9",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -11136,8 +11136,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 97.8,
-"bytes": 489716
+"sec": 136.0,
+"bytes": 680396
 },
 {
 "key": "def",
@@ -11199,8 +11199,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 91.5,
-"bytes": 457796
+"sec": 102.6,
+"bytes": 513476
 },
 {
 "key": "sui",
@@ -11220,12 +11220,12 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 23.9,
-"bytes": 120116
+"sec": 23.8,
+"bytes": 119756
 }
 ],
-"sec": 512.4,
-"bytes": 2568664
+"sec": 561.6,
+"bytes": 2814664
 },
 "105": {
 "name": "Intoxication au paracétamol",
