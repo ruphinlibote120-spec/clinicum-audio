@@ -1,9 +1,9 @@
 {
- "versionCode": 649,
- "versionName": "1.649",
+ "versionCode": 648,
+ "versionName": "1.648",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17588042,
- "sha256": "9514139ae8560a64f1d22dec1291cdcf0074e9c29a43de9a6ae8aa728c96df96",
+ "size": 17588049,
+ "sha256": "ec3a648d6a4a67ef3c1c126472ee9c2354669ed295e9e765393c1dab7990b61e",
  "notes": "19 anti-infectieux ajoutés (antibiotiques récents, antifongiques, vermifuges).",
  "date": "2026-12-16"
 }
