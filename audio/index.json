@@ -9501,9 +9501,9 @@
 },
 "89": {
 "name": "Onchocercose",
-"hash": "5f2305e8416c",
+"hash": "6acfcde98da5",
 "h2": "308b38ce",
-"v": "ariane3-c2",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -9516,8 +9516,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 92.5,
-"bytes": 463316
+"sec": 119.3,
+"bytes": 596876
 },
 {
 "key": "def",
@@ -9530,8 +9530,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 54.8,
-"bytes": 274676
+"sec": 54.6,
+"bytes": 273356
 },
 {
 "key": "cau",
@@ -9551,8 +9551,8 @@
 "key": "ana",
 "title": "Anatomopathologie",
 "file": "06-ana.mp3",
-"sec": 29.5,
-"bytes": 147836
+"sec": 29.4,
+"bytes": 147476
 },
 {
 "key": "cli",
@@ -9572,15 +9572,15 @@
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 30.0,
-"bytes": 150476
+"sec": 29.9,
+"bytes": 149996
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 141.0,
-"bytes": 705716
+"sec": 149.1,
+"bytes": 746276
 },
 {
 "key": "sui",
@@ -9594,7 +9594,7 @@
 "title": "Prévention",
 "file": "12-pre.mp3",
 "sec": 37.7,
-"bytes": 188876
+"bytes": 188756
 },
 {
 "key": "ref",
@@ -9604,8 +9604,8 @@
 "bytes": 117356
 }
 ],
-"sec": 724.1,
-"bytes": 3628264
+"sec": 758.6,
+"bytes": 3800104
 },
 "90": {
 "name": "Filarioses lymphatiques et loase",
