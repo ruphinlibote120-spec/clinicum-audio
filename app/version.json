@@ -1,9 +1,9 @@
 {
- "versionCode": 641,
- "versionName": "1.641",
+ "versionCode": 642,
+ "versionName": "1.642",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17540478,
- "sha256": "e2e005f0260104e544875ac3ec98a32224952d8203b810e3d99dca304a8041eb",
- "notes": "30 médicaments de neurologie ajoutés (épilepsie, sommeil, éveil, TDAH, Parkinson).",
+ "size": 17540800,
+ "sha256": "b38ec497546ac80aa87ceea6e5fa93a682b6ecd3c2113725719262c111011ab5",
+ "notes": "Animations refaites avec des dessins anatomiques réalistes : signe de Murphy (nouvelle), signe de Lasègue et luxation de l’épaule.",
  "date": "2026-12-16"
 }
