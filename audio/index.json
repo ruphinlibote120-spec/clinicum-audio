@@ -14577,9 +14577,9 @@
 },
 "129": {
 "name": "COVID-19",
-"hash": "03ccf18b807e",
+"hash": "2db13a12283b",
 "h2": "36cc0abf",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -14592,8 +14592,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 101.2,
-"bytes": 506276
+"sec": 129.2,
+"bytes": 646436
 },
 {
 "key": "def",
@@ -14614,7 +14614,7 @@
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
 "sec": 12.3,
-"bytes": 61796
+"bytes": 61916
 },
 {
 "key": "phy",
@@ -14634,15 +14634,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 41.7,
-"bytes": 208916
+"sec": 106.1,
+"bytes": 530996
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 22.8,
-"bytes": 114596
+"sec": 51.1,
+"bytes": 255956
 },
 {
 "key": "exp",
@@ -14655,8 +14655,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 59.0,
-"bytes": 295436
+"sec": 144.5,
+"bytes": 722876
 },
 {
 "key": "sui",
@@ -14680,8 +14680,8 @@
 "bytes": 110756
 }
 ],
-"sec": 414.8,
-"bytes": 2081104
+"sec": 621.0,
+"bytes": 3112264
 },
 "130": {
 "name": "Cryptococcose",
