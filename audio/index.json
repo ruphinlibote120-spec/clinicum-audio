@@ -12419,7 +12419,7 @@
 "name": "Endocardite infectieuse",
 "hash": "b28db2c94590",
 "h2": "54cb1b35",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -12447,7 +12447,7 @@
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
 "sec": 108.9,
-"bytes": 545276
+"bytes": 544796
 },
 {
 "key": "cau",
@@ -12481,8 +12481,8 @@
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 205.3,
-"bytes": 1027196
+"sec": 207.2,
+"bytes": 1036556
 },
 {
 "key": "exp",
@@ -12509,8 +12509,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 113.3,
-"bytes": 567236
+"sec": 113.6,
+"bytes": 568556
 },
 {
 "key": "ref",
@@ -12520,8 +12520,8 @@
 "bytes": 149996
 }
 ],
-"sec": 1893.1,
-"bytes": 9473584
+"sec": 1895.3,
+"bytes": 9483784
 },
 "110": {
 "name": "Pleurésie et pneumothorax",
