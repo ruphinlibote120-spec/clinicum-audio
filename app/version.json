@@ -1,9 +1,9 @@
 {
- "versionCode": 636,
- "versionName": "1.636",
+ "versionCode": 637,
+ "versionName": "1.637",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17508854,
- "sha256": "218ac14ce2cf8fef86cadb064a7c3ed43b06a5f3cda794725b3aad9a79b13c88",
- "notes": "Médicaments : 30 nouveaux médicaments (vonoprazan, linaclotide, pilules au désogestrel et à la drospirénone, vardénafil, silodosine, trospium, carboprost…).",
+ "size": 17517858,
+ "sha256": "be7a0dfeb8589018a242e048d28b63e427bf932a6400d182012013cfd89a034d",
+ "notes": "Médicaments : 30 nouveaux médicaments du cœur et du sang (azilsartan, aliskiren, évolocumab, inclisiran, vériciguat, tirofiban, argatroban, diosmine…).",
  "date": "2026-12-16"
 }
