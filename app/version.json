@@ -1,9 +1,9 @@
 {
- "versionCode": 639,
- "versionName": "1.639",
+ "versionCode": 640,
+ "versionName": "1.640",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17519360,
- "sha256": "529a2c07a8884dcab4ef998c199287d9c4886855b58db82aa425cbd130c31c0b",
- "notes": "Hypertension artérielle : nouvelle conduite à tenir devant une HTA sévère (4 étapes, organes cibles), d’après VIDAL 2026.",
+ "size": 17529970,
+ "sha256": "af08844154cd9b65fc1af5bed33e20aa9e9d89169a10cf7e44fffeea45c0fbb7",
+ "notes": "Médicaments : 30 nouveaux médicaments de psychiatrie et du sommeil (vortioxétine, agomélatine, eskétamine, lurasidone, amisulpride, cyamémazine, mélatonine…).",
  "date": "2026-12-16"
 }
