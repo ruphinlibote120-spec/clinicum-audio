@@ -18681,9 +18681,9 @@
 },
 "167": {
 "name": "Thalassémies",
-"hash": "067729832781",
+"hash": "665ce3074c09",
 "h2": "dd374034",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -18696,8 +18696,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 86.2,
-"bytes": 431636
+"sec": 112.8,
+"bytes": 564716
 },
 {
 "key": "def",
@@ -18738,15 +18738,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 34.9,
-"bytes": 175196
+"sec": 74.2,
+"bytes": 371276
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 22.5,
-"bytes": 113276
+"sec": 48.5,
+"bytes": 243116
 },
 {
 "key": "exp",
@@ -18759,8 +18759,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 40.0,
-"bytes": 200396
+"sec": 119.5,
+"bytes": 598196
 },
 {
 "key": "sui",
@@ -18784,8 +18784,8 @@
 "bytes": 62276
 }
 ],
-"sec": 347.3,
-"bytes": 1744504
+"sec": 518.7,
+"bytes": 2601304
 },
 "168": {
 "name": "Purpura thrombopénique immunologique",
