@@ -16845,9 +16845,9 @@
 },
 "150": {
 "name": "Ménopause",
-"hash": "ff634395a930",
+"hash": "e24fb4384f48",
 "h2": "c233cd96",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -16860,8 +16860,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 76.1,
-"bytes": 380996
+"sec": 101.7,
+"bytes": 509036
 },
 {
 "key": "def",
@@ -16902,15 +16902,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 29.2,
-"bytes": 146756
+"sec": 73.0,
+"bytes": 365276
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 25.1,
-"bytes": 126236
+"sec": 52.4,
+"bytes": 262556
 },
 {
 "key": "exp",
@@ -16923,8 +16923,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 56.4,
-"bytes": 282476
+"sec": 145.0,
+"bytes": 725516
 },
 {
 "key": "sui",
@@ -16948,8 +16948,8 @@
 "bytes": 80756
 }
 ],
-"sec": 343.7,
-"bytes": 1726504
+"sec": 529.0,
+"bytes": 2652424
 },
 "151": {
 "name": "Cardiomyopathies",
