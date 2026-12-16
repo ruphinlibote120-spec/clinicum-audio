@@ -14037,9 +14037,9 @@
 },
 "124": {
 "name": "Charbon (anthrax)",
-"hash": "3926338433fc",
+"hash": "ee98dc1608cb",
 "h2": "683c590d",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -14052,8 +14052,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 88.8,
-"bytes": 444716
+"sec": 109.9,
+"bytes": 549956
 },
 {
 "key": "def",
@@ -14094,15 +14094,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 43.9,
-"bytes": 220196
+"sec": 100.4,
+"bytes": 502796
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 21.0,
-"bytes": 105596
+"sec": 47.0,
+"bytes": 235676
 },
 {
 "key": "exp",
@@ -14115,8 +14115,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 60.2,
-"bytes": 301676
+"sec": 133.6,
+"bytes": 668516
 },
 {
 "key": "sui",
@@ -14136,12 +14136,12 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 17.2,
-"bytes": 86756
+"sec": 17.3,
+"bytes": 87116
 }
 ],
-"sec": 386.2,
-"bytes": 1938664
+"sec": 563.3,
+"bytes": 2823784
 },
 "125": {
 "name": "Leptospirose",
