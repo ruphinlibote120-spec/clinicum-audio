@@ -16521,9 +16521,9 @@
 },
 "147": {
 "name": "Infection puerpérale",
-"hash": "8b9a7a42872f",
+"hash": "bb837497abc4",
 "h2": "6cc408a1",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -16536,8 +16536,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 76.8,
-"bytes": 384356
+"sec": 100.1,
+"bytes": 501236
 },
 {
 "key": "def",
@@ -16578,15 +16578,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 21.5,
-"bytes": 108236
+"sec": 57.2,
+"bytes": 286316
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 14.2,
-"bytes": 71636
+"sec": 33.1,
+"bytes": 165956
 },
 {
 "key": "exp",
@@ -16599,8 +16599,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 46.5,
-"bytes": 233156
+"sec": 104.1,
+"bytes": 521156
 },
 {
 "key": "sui",
@@ -16624,8 +16624,8 @@
 "bytes": 75476
 }
 ],
-"sec": 318.7,
-"bytes": 1601224
+"sec": 454.2,
+"bytes": 2278504
 },
 "148": {
 "name": "Contraception et planification familiale",
