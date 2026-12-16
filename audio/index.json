@@ -6587,7 +6587,7 @@
 "name": "Bronchiolite du nourrisson",
 "hash": "630a0af7edc7",
 "h2": "56730123",
-"v": "ariane3-c2",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -6600,8 +6600,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 148.5,
-"bytes": 743276
+"sec": 148.6,
+"bytes": 743636
 },
 {
 "key": "def",
@@ -6688,8 +6688,8 @@
 "bytes": 136316
 }
 ],
-"sec": 917.2,
-"bytes": 4594264
+"sec": 917.3,
+"bytes": 4594624
 },
 "63": {
 "name": "Drépanocytose de l’enfant",
