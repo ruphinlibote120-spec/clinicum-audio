@@ -10365,9 +10365,9 @@
 },
 "97": {
 "name": "Cancer primitif du foie (carcinome hépatocellulaire)",
-"hash": "420745982337",
+"hash": "36c2f0de67d6",
 "h2": "ab4f8761",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -10380,8 +10380,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 98.2,
-"bytes": 491396
+"sec": 125.9,
+"bytes": 630236
 },
 {
 "key": "def",
@@ -10443,8 +10443,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 88.6,
-"bytes": 443516
+"sec": 93.0,
+"bytes": 465716
 },
 {
 "key": "sui",
@@ -10468,8 +10468,8 @@
 "bytes": 107876
 }
 ],
-"sec": 510.6,
-"bytes": 2559664
+"sec": 542.7,
+"bytes": 2720704
 },
 "98": {
 "name": "Cancer du sein",
