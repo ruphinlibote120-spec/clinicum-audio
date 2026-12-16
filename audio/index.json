@@ -8745,9 +8745,9 @@
 },
 "82": {
 "name": "Neuropathies périphériques",
-"hash": "e0e4dcf244ee",
+"hash": "23b8c32b74be",
 "h2": "44544028",
-"v": "ariane3-c2",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -8760,8 +8760,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 112.3,
-"bytes": 561836
+"sec": 142.8,
+"bytes": 714716
 },
 {
 "key": "def",
@@ -8823,15 +8823,15 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 86.6,
-"bytes": 433796
+"sec": 102.6,
+"bytes": 513476
 },
 {
 "key": "sui",
 "title": "Suivi et pronostic",
 "file": "11-sui.mp3",
-"sec": 25.4,
-"bytes": 127316
+"sec": 25.5,
+"bytes": 128156
 },
 {
 "key": "pre",
@@ -8848,8 +8848,8 @@
 "bytes": 101756
 }
 ],
-"sec": 531.0,
-"bytes": 2662984
+"sec": 577.6,
+"bytes": 2896384
 },
 "83": {
 "name": "Trypanosomiase humaine africaine",
