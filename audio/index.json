@@ -16953,9 +16953,9 @@
 },
 "151": {
 "name": "Cardiomyopathies",
-"hash": "8c9018f9de4a",
+"hash": "8e1a9c0c5736",
 "h2": "0dfe1e52",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -16968,8 +16968,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 98.3,
-"bytes": 492236
+"sec": 120.5,
+"bytes": 603236
 },
 {
 "key": "def",
@@ -16982,8 +16982,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 21.9,
-"bytes": 110276
+"sec": 22.2,
+"bytes": 111596
 },
 {
 "key": "cau",
@@ -17010,15 +17010,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 33.6,
-"bytes": 168716
+"sec": 84.2,
+"bytes": 421796
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 24.0,
-"bytes": 120596
+"sec": 58.5,
+"bytes": 292916
 },
 {
 "key": "exp",
@@ -17031,8 +17031,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 56.9,
-"bytes": 284756
+"sec": 148.8,
+"bytes": 744716
 },
 {
 "key": "sui",
@@ -17056,8 +17056,8 @@
 "bytes": 76556
 }
 ],
-"sec": 394.9,
-"bytes": 1981744
+"sec": 594.4,
+"bytes": 2979424
 },
 "152": {
 "name": "Cardiomyopathie du péripartum",
