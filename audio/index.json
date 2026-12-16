@@ -8529,9 +8529,9 @@
 },
 "80": {
 "name": "Migraine",
-"hash": "0d5682d6ed01",
+"hash": "d59bbf25c063",
 "h2": "da00aeae",
-"v": "ariane3-c2",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -8544,8 +8544,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 109.4,
-"bytes": 547316
+"sec": 138.6,
+"bytes": 693356
 },
 {
 "key": "def",
@@ -8559,7 +8559,7 @@
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
 "sec": 37.9,
-"bytes": 190196
+"bytes": 190076
 },
 {
 "key": "cau",
@@ -8586,8 +8586,8 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 56.1,
-"bytes": 281156
+"sec": 56.2,
+"bytes": 281516
 },
 {
 "key": "dia",
@@ -8607,8 +8607,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 71.3,
-"bytes": 357236
+"sec": 70.0,
+"bytes": 350276
 },
 {
 "key": "sui",
@@ -8632,8 +8632,8 @@
 "bytes": 107756
 }
 ],
-"sec": 474.0,
-"bytes": 2376904
+"sec": 502.0,
+"bytes": 2516224
 },
 "81": {
 "name": "Maladie de Parkinson",
