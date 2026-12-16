@@ -19437,23 +19437,23 @@
 },
 "174": {
 "name": "Maladie de Crohn et rectocolite hémorragique",
-"hash": "bba9d5fcf436",
+"hash": "4f48cd1c6f38",
 "h2": "c662ed27",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 38.9,
-"bytes": 194996
+"sec": 38.4,
+"bytes": 192476
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 92.0,
-"bytes": 460676
+"sec": 112.8,
+"bytes": 564476
 },
 {
 "key": "def",
@@ -19494,15 +19494,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 34.1,
-"bytes": 170996
+"sec": 70.6,
+"bytes": 353396
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 22.4,
-"bytes": 112436
+"sec": 52.1,
+"bytes": 260996
 },
 {
 "key": "exp",
@@ -19515,8 +19515,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 47.2,
-"bytes": 236516
+"sec": 115.6,
+"bytes": 578516
 },
 {
 "key": "sui",
@@ -19540,8 +19540,8 @@
 "bytes": 74156
 }
 ],
-"sec": 365.2,
-"bytes": 1833304
+"sec": 520.1,
+"bytes": 2607544
 },
 "175": {
 "name": "Constipation",
