@@ -8421,9 +8421,9 @@
 },
 "79": {
 "name": "Démence",
-"hash": "0cecabc9948e",
+"hash": "d7ba9dcd18fe",
 "h2": "78744b91",
-"v": "ariane3-c2",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -8436,8 +8436,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 94.9,
-"bytes": 475196
+"sec": 122.3,
+"bytes": 611876
 },
 {
 "key": "def",
@@ -8499,8 +8499,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 87.2,
-"bytes": 436796
+"sec": 98.0,
+"bytes": 490436
 },
 {
 "key": "sui",
@@ -8524,8 +8524,8 @@
 "bytes": 118196
 }
 ],
-"sec": 522.6,
-"bytes": 2620744
+"sec": 560.8,
+"bytes": 2811064
 },
 "80": {
 "name": "Migraine",
