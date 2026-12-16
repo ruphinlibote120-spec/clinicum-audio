@@ -7125,23 +7125,23 @@
 },
 "67": {
 "name": "Anémie de la grossesse",
-"hash": "61f284bd0ce1",
+"hash": "ecffa3042edc",
 "h2": "bee5bb24",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 42.6,
-"bytes": 213356
+"sec": 43.4,
+"bytes": 217556
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 108.2,
-"bytes": 541436
+"sec": 135.7,
+"bytes": 679076
 },
 {
 "key": "def",
@@ -7154,8 +7154,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 34.3,
-"bytes": 172076
+"sec": 31.0,
+"bytes": 155516
 },
 {
 "key": "cau",
@@ -7203,8 +7203,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 99.9,
-"bytes": 500036
+"sec": 114.2,
+"bytes": 571676
 },
 {
 "key": "sui",
@@ -7228,8 +7228,8 @@
 "bytes": 131036
 }
 ],
-"sec": 523.3,
-"bytes": 2624464
+"sec": 562.6,
+"bytes": 2821384
 },
 "68": {
 "name": "Diabète gestationnel",
