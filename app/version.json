@@ -1,9 +1,9 @@
 {
- "versionCode": 654,
- "versionName": "1.654",
+ "versionCode": 655,
+ "versionName": "1.655",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 20598336,
- "sha256": "48cb15a64edc28d8e8c150ac49afd71a0f4c587a9887b46d0ad430884c67b69c",
+ "size": 20598327,
+ "sha256": "b3b441ca2d46d51b8c3da2067ea39d79374f0b4636db83cf27ebcf6e29b02eee",
  "notes": "Infectiologie : nouvel accueil et liste des planches",
  "date": "2026-12-16"
 }
