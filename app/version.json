@@ -1,9 +1,9 @@
 {
- "versionCode": 653,
- "versionName": "1.653",
+ "versionCode": 654,
+ "versionName": "1.654",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 20596540,
- "sha256": "6939a9a23f4f33b3dd05f461958899ac80e6b825b72bd5ade07d0042aad687fc",
- "notes": "Planches : laboratoire de microbiologie et foie",
+ "size": 20598336,
+ "sha256": "48cb15a64edc28d8e8c150ac49afd71a0f4c587a9887b46d0ad430884c67b69c",
+ "notes": "Infectiologie : nouvel accueil et liste des planches",
  "date": "2026-12-16"
 }
