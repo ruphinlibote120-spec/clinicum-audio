@@ -18789,9 +18789,9 @@
 },
 "168": {
 "name": "Purpura thrombopénique immunologique",
-"hash": "b42362ffb567",
+"hash": "303f1671e92b",
 "h2": "572c7ce5",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -18804,8 +18804,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 85.5,
-"bytes": 428276
+"sec": 105.5,
+"bytes": 528116
 },
 {
 "key": "def",
@@ -18818,8 +18818,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 14.8,
-"bytes": 74756
+"sec": 16.6,
+"bytes": 83636
 },
 {
 "key": "cau",
@@ -18832,8 +18832,8 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 14.2,
-"bytes": 71636
+"sec": 15.0,
+"bytes": 75476
 },
 {
 "key": "ana",
@@ -18846,15 +18846,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 27.4,
-"bytes": 137756
+"sec": 66.5,
+"bytes": 333236
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 29.5,
-"bytes": 147836
+"sec": 60.1,
+"bytes": 301196
 },
 {
 "key": "exp",
@@ -18867,8 +18867,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 53.7,
-"bytes": 269276
+"sec": 127.8,
+"bytes": 639596
 },
 {
 "key": "sui",
@@ -18892,8 +18892,8 @@
 "bytes": 61676
 }
 ],
-"sec": 349.9,
-"bytes": 1758184
+"sec": 516.3,
+"bytes": 2589904
 },
 "169": {
 "name": "Coagulation intravasculaire disséminée",
