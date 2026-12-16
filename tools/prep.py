@@ -224,10 +224,19 @@ _PER_RX = re.compile(r'(?<=[A-Za-zÀ-ÿ²³)])\s?/\s?(jours|jour|j|heure|h|semai
 def per_duree(t):
     return _PER_RX.sub(lambda m: ' par ' + _PERW[m.group(1)], t)
 
+# Vaccins du PEV suivis du numéro de dose : « VPI2 » → « vaccin polio injectable, deuxième doze » (16 déc. 2026)
+_VAC = {'VPO':'vaccin polio oral','VPI':'vaccin polio injectable','VAR':'vaccin antirougeoleux','PCV':'vaccin antipneumococcique',
+        'DTC':'vaccin diphtérie-tétanos-coqueluche','Penta':'pentavalent','Rota':'vaccin antirotavirus'}
+_DOSE = {'0':'dose zéro','1':'première dose','2':'deuxième dose','3':'troisième dose','4':'quatrième dose'}
+_VAC_RX = re.compile(r'(?<![A-Za-z0-9])(VPO|VPI|VAR|PCV|DTC|Penta|Rota) ?([0-4])(?![0-9A-Za-z])')
+def vaccins_doses(t):
+    return _VAC_RX.sub(lambda m: _VAC[m.group(1)] + ', ' + _DOSE[m.group(2)], t)
+
 def clean_text(t):
     t = ZW_RX.sub('', t)
     t = CX.pre(t)
     t = per_duree(t)
+    t = vaccins_doses(t)
     t = t.replace('’', "'").replace('Kisangani','Kissangani')
     t = lieux_rdc(t)
     t = re.sub(r'^\s*•\s*', '', t)
