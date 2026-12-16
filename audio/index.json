@@ -15441,23 +15441,23 @@
 },
 "137": {
 "name": "Diphtérie",
-"hash": "44d6b02297c8",
+"hash": "f240e7e098f7",
 "h2": "2251ac9f",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 30.2,
-"bytes": 151436
+"sec": 30.3,
+"bytes": 151916
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 73.1,
-"bytes": 365996
+"sec": 91.8,
+"bytes": 459356
 },
 {
 "key": "def",
@@ -15498,15 +15498,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 32.3,
-"bytes": 161876
+"sec": 67.1,
+"bytes": 336236
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 14.1,
-"bytes": 70916
+"sec": 28.1,
+"bytes": 140876
 },
 {
 "key": "exp",
@@ -15519,8 +15519,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 47.8,
-"bytes": 239276
+"sec": 115.6,
+"bytes": 578276
 },
 {
 "key": "sui",
@@ -15533,8 +15533,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 12.4,
-"bytes": 62516
+"sec": 14.0,
+"bytes": 70556
 },
 {
 "key": "ref",
@@ -15544,8 +15544,8 @@
 "bytes": 71756
 }
 ],
-"sec": 316.7,
-"bytes": 1589344
+"sec": 453.7,
+"bytes": 2274544
 },
 "138": {
 "name": "Poliomyélite et paralysie flasque aiguë",
