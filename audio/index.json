@@ -14793,9 +14793,9 @@
 },
 "131": {
 "name": "Toxoplasmose cérébrale",
-"hash": "3bd39a66eec1",
+"hash": "fe435441711b",
 "h2": "6ef677ba",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -14808,8 +14808,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 78.2,
-"bytes": 391676
+"sec": 104.6,
+"bytes": 523436
 },
 {
 "key": "def",
@@ -14850,29 +14850,29 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 31.0,
-"bytes": 155396
+"sec": 69.9,
+"bytes": 350036
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 13.2,
-"bytes": 66716
+"sec": 39.5,
+"bytes": 197756
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
-"sec": 10.9,
-"bytes": 54836
+"sec": 11.0,
+"bytes": 55676
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 55.5,
-"bytes": 278036
+"sec": 139.1,
+"bytes": 695996
 },
 {
 "key": "sui",
@@ -14885,8 +14885,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 14.5,
-"bytes": 73196
+"sec": 15.5,
+"bytes": 77876
 },
 {
 "key": "ref",
@@ -14896,8 +14896,8 @@
 "bytes": 68636
 }
 ],
-"sec": 337.7,
-"bytes": 1696504
+"sec": 514.0,
+"bytes": 2577424
 },
 "132": {
 "name": "Érysipèle et cellulite",
