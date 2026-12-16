@@ -30,7 +30,7 @@ CODES = {
  # 15 déc. 2026 (audios des fiches enrichies)
  'anti-H2': 'antihistaminique H deux', '5-FU': 'cinq-fluorouracile', 'G-CSF': 'facteur de croissance des granulocytes',
  'GPIIb/IIIa': 'glycoprotéine deux b trois a', 'MIS-C': 'syndrome inflammatoire multisystémique de l’enfant',
- 'STRONG-HF': 'strongue h f', 'STEP-HFpEF': 'stèpe h f p e f', 'EMPACT-MI': 'empacte m i', 'DAPA-MI': 'dapa m i', 'CLEAR SYNERGY': 'clire synergie', 'SUMMIT': 'sommite', 'KALUMA': 'kalouma', 'BE-PEOPLE': 'bi pipeul', 'PROGNOSIS': 'prognosisse', 'INTEGRATE': 'intégrate', 'PRONANUT': 'programme national de nutrition', 'VPOn2': 'nouveau vaccin polio oral de type deux', 'RTS,S/paludisme': 'vaccin antipaludique erre té esse esse', 'RTS,S': 'erre té esse esse', 'EDS-RDC': 'enquête démographique et de santé', 'R21': 'erre vingt-et-un', 'STELLAR': 'stélar',
+ 'STRONG-HF': 'strongue h f', 'STEP-HFpEF': 'stèpe h f p e f', 'EMPACT-MI': 'empacte m i', 'DAPA-MI': 'dapa m i', 'CLEAR SYNERGY': 'clire synergie', 'SUMMIT': 'sommite', 'KALUMA': 'kalouma', 'BE-PEOPLE': 'bi pipeul', 'PROGNOSIS': 'prognosisse', 'INTEGRATE': 'intégrate', 'PRONANUT': 'programme national de nutrition', 'vaccin VPOn2': 'nouveau vaccin polio oral de type deux', 'VPOn2': 'nouveau vaccin polio oral de type deux', 'RTS,S/paludisme': 'vaccin antipaludique erre té esse esse', 'RTS,S': 'erre té esse esse', 'EDS-RDC': 'enquête démographique et de santé', 'R21': 'erre vingt-et-un', 'STELLAR': 'stélar',
 }
 _CODES_RX = re.compile(r'(?<![A-Za-z0-9])(' + '|'.join(sorted(map(re.escape, CODES), key=len, reverse=True)) + r')(?![A-Za-z0-9])')
 
