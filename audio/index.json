@@ -13605,9 +13605,9 @@
 },
 "120": {
 "name": "Trouble bipolaire",
-"hash": "490668416ed4",
+"hash": "0a1a2fe82970",
 "h2": "c2d34dc6",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -13620,8 +13620,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 96.0,
-"bytes": 480596
+"sec": 119.7,
+"bytes": 598796
 },
 {
 "key": "def",
@@ -13642,7 +13642,7 @@
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
 "sec": 25.4,
-"bytes": 127676
+"bytes": 127556
 },
 {
 "key": "phy",
@@ -13683,8 +13683,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 130.2,
-"bytes": 651356
+"sec": 143.0,
+"bytes": 715436
 },
 {
 "key": "sui",
@@ -13708,8 +13708,8 @@
 "bytes": 134276
 }
 ],
-"sec": 614.4,
-"bytes": 3079984
+"sec": 650.9,
+"bytes": 3262144
 },
 "121": {
 "name": "Angine et otite moyenne aiguë",
