@@ -1,9 +1,9 @@
 {
- "versionCode": 640,
- "versionName": "1.640",
+ "versionCode": 641,
+ "versionName": "1.641",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17529970,
- "sha256": "af08844154cd9b65fc1af5bed33e20aa9e9d89169a10cf7e44fffeea45c0fbb7",
- "notes": "Médicaments : 30 nouveaux médicaments de psychiatrie et du sommeil (vortioxétine, agomélatine, eskétamine, lurasidone, amisulpride, cyamémazine, mélatonine…).",
+ "size": 17540478,
+ "sha256": "e2e005f0260104e544875ac3ec98a32224952d8203b810e3d99dca304a8041eb",
+ "notes": "30 médicaments de neurologie ajoutés (épilepsie, sommeil, éveil, TDAH, Parkinson).",
  "date": "2026-12-16"
 }
