@@ -8313,9 +8313,9 @@
 },
 "78": {
 "name": "Délirium (état confusionnel aigu)",
-"hash": "f29bafc5f99e",
+"hash": "08b9650f818e",
 "h2": "ae44ef17",
-"v": "ariane3-c2",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -8328,8 +8328,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 108.2,
-"bytes": 541676
+"sec": 139.2,
+"bytes": 696596
 },
 {
 "key": "def",
@@ -8349,8 +8349,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 33.2,
-"bytes": 166676
+"sec": 33.3,
+"bytes": 167036
 },
 {
 "key": "phy",
@@ -8391,8 +8391,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 82.2,
-"bytes": 411716
+"sec": 91.8,
+"bytes": 459716
 },
 {
 "key": "sui",
@@ -8405,8 +8405,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 20.5,
-"bytes": 103076
+"sec": 20.3,
+"bytes": 101756
 },
 {
 "key": "ref",
@@ -8416,8 +8416,8 @@
 "bytes": 110636
 }
 ],
-"sec": 508.9,
-"bytes": 2552464
+"sec": 549.4,
+"bytes": 2754424
 },
 "79": {
 "name": "Démence",
