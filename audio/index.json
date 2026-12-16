@@ -10149,9 +10149,9 @@
 },
 "95": {
 "name": "Leucémies aiguës et chroniques",
-"hash": "aa55327852f5",
+"hash": "ca10d2c5c1bb",
 "h2": "796c8865",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -10164,8 +10164,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 102.1,
-"bytes": 510956
+"sec": 129.8,
+"bytes": 649556
 },
 {
 "key": "def",
@@ -10227,8 +10227,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 129.0,
-"bytes": 645356
+"sec": 139.3,
+"bytes": 696836
 },
 {
 "key": "sui",
@@ -10248,12 +10248,12 @@
 "key": "ref",
 "title": "Quand référer ou hospitaliser",
 "file": "13-ref.mp3",
-"sec": 23.8,
-"bytes": 119396
+"sec": 25.7,
+"bytes": 128876
 }
 ],
-"sec": 606.8,
-"bytes": 3041824
+"sec": 646.7,
+"bytes": 3241384
 },
 "96": {
 "name": "Myélome multiple",
