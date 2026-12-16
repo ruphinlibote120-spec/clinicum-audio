@@ -7881,9 +7881,9 @@
 },
 "74": {
 "name": "Placenta prævia et hématome rétroplacentaire",
-"hash": "581262f22776",
+"hash": "41ff25ef3914",
 "h2": "fd026c61",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -7896,8 +7896,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 101.8,
-"bytes": 509636
+"sec": 135.9,
+"bytes": 679916
 },
 {
 "key": "def",
@@ -7959,8 +7959,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 94.5,
-"bytes": 473156
+"sec": 103.7,
+"bytes": 519116
 },
 {
 "key": "sui",
@@ -7984,8 +7984,8 @@
 "bytes": 106196
 }
 ],
-"sec": 512.0,
-"bytes": 2567704
+"sec": 555.3,
+"bytes": 2783944
 },
 "75": {
 "name": "Dépression",
