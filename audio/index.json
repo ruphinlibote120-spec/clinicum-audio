@@ -17277,9 +17277,9 @@
 },
 "154": {
 "name": "Valvulopathies",
-"hash": "957762bfadfb",
+"hash": "9cf49df671ed",
 "h2": "288747a6",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -17292,8 +17292,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 91.0,
-"bytes": 455636
+"sec": 115.9,
+"bytes": 579836
 },
 {
 "key": "def",
@@ -17306,8 +17306,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 24.3,
-"bytes": 122036
+"sec": 24.2,
+"bytes": 121556
 },
 {
 "key": "cau",
@@ -17334,15 +17334,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 37.8,
-"bytes": 189476
+"sec": 80.4,
+"bytes": 402236
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 17.2,
-"bytes": 86756
+"sec": 47.7,
+"bytes": 238796
 },
 {
 "key": "exp",
@@ -17355,8 +17355,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 42.9,
-"bytes": 214796
+"sec": 128.3,
+"bytes": 642236
 },
 {
 "key": "sui",
@@ -17380,8 +17380,8 @@
 "bytes": 70196
 }
 ],
-"sec": 353.3,
-"bytes": 1774384
+"sec": 536.6,
+"bytes": 2690344
 },
 "155": {
 "name": "Hypertension pulmonaire",
