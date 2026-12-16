@@ -17385,23 +17385,23 @@
 },
 "155": {
 "name": "Hypertension pulmonaire",
-"hash": "742ba6d339f1",
+"hash": "8ae67d1667d6",
 "h2": "0e98966b",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 38.2,
-"bytes": 191516
+"sec": 39.4,
+"bytes": 197516
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 79.7,
-"bytes": 398876
+"sec": 107.7,
+"bytes": 538916
 },
 {
 "key": "def",
@@ -17442,15 +17442,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 22.9,
-"bytes": 115196
+"sec": 59.8,
+"bytes": 299636
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 23.6,
-"bytes": 118436
+"sec": 46.6,
+"bytes": 233396
 },
 {
 "key": "exp",
@@ -17463,8 +17463,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 47.1,
-"bytes": 236276
+"sec": 103.2,
+"bytes": 516596
 },
 {
 "key": "sui",
@@ -17488,8 +17488,8 @@
 "bytes": 73796
 }
 ],
-"sec": 341.2,
-"bytes": 1714024
+"sec": 486.4,
+"bytes": 2439784
 },
 "156": {
 "name": "Cardiopathies congénitales",
