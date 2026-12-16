@@ -17493,9 +17493,9 @@
 },
 "156": {
 "name": "Cardiopathies congénitales",
-"hash": "e2f7331e6b07",
+"hash": "d905b94d0ee8",
 "h2": "09530f6b",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -17508,8 +17508,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 76.3,
-"bytes": 382196
+"sec": 99.2,
+"bytes": 496316
 },
 {
 "key": "def",
@@ -17550,29 +17550,29 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 32.7,
-"bytes": 163796
+"sec": 76.9,
+"bytes": 385316
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 14.2,
-"bytes": 71756
+"sec": 40.0,
+"bytes": 200396
 },
 {
 "key": "exp",
 "title": "Explorations",
 "file": "09-exp.mp3",
 "sec": 7.3,
-"bytes": 36836
+"bytes": 36956
 },
 {
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 42.7,
-"bytes": 214196
+"sec": 115.9,
+"bytes": 579836
 },
 {
 "key": "sui",
@@ -17596,8 +17596,8 @@
 "bytes": 71876
 }
 ],
-"sec": 321.8,
-"bytes": 1616464
+"sec": 487.9,
+"bytes": 2446504
 },
 "157": {
 "name": "Choc cardiogénique et œdème aigu du poumon",
