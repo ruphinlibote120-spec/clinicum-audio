@@ -13821,9 +13821,9 @@
 },
 "122": {
 "name": "Maladie à virus Marburg",
-"hash": "ac01f19a666a",
+"hash": "c32ef7d3cc2f",
 "h2": "ac3f3813",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -13836,8 +13836,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 85.5,
-"bytes": 428276
+"sec": 115.7,
+"bytes": 578876
 },
 {
 "key": "def",
@@ -13850,8 +13850,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 34.5,
-"bytes": 172916
+"sec": 34.7,
+"bytes": 174236
 },
 {
 "key": "cau",
@@ -13864,8 +13864,8 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 17.3,
-"bytes": 86996
+"sec": 15.8,
+"bytes": 79316
 },
 {
 "key": "ana",
@@ -13878,15 +13878,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 45.4,
-"bytes": 227276
+"sec": 105.9,
+"bytes": 530276
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 28.7,
-"bytes": 143876
+"sec": 62.8,
+"bytes": 314636
 },
 {
 "key": "exp",
@@ -13899,8 +13899,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 58.5,
-"bytes": 293156
+"sec": 142.1,
+"bytes": 711236
 },
 {
 "key": "sui",
@@ -13924,8 +13924,8 @@
 "bytes": 86996
 }
 ],
-"sec": 410.0,
-"bytes": 2057824
+"sec": 617.1,
+"bytes": 3093904
 },
 "123": {
 "name": "Peste",
