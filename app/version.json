@@ -1,9 +1,9 @@
 {
- "versionCode": 643,
- "versionName": "1.643",
+ "versionCode": 644,
+ "versionName": "1.644",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 17550533,
- "sha256": "946c3b9e5a3ce16ee462b388c80fb5a89ad7a788bd68b629a65515e555970bae",
- "notes": "30 médicaments de neurologie ajoutés (migraine, sclérose en plaques, maladies neuromusculaires).",
+ "size": 17561895,
+ "sha256": "c9471ef0c952cf9dbabf56e4525fd341ba7233b5fd9b45b77d95c1d629b374d9",
+ "notes": "30 médicaments ajoutés (douleur, goutte, ostéoporose, rhumatologie, biothérapies).",
  "date": "2026-12-16"
 }
