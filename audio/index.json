@@ -19221,30 +19221,30 @@
 },
 "172": {
 "name": "Déficit en G6PD",
-"hash": "dd6357b544f0",
+"hash": "16d9abf54d71",
 "h2": "d488a95f",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
 "title": "Introduction",
 "file": "00-intro.mp3",
-"sec": 31.7,
-"bytes": 159116
+"sec": 34.0,
+"bytes": 170636
 },
 {
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 84.3,
-"bytes": 421916
+"sec": 117.4,
+"bytes": 587516
 },
 {
 "key": "def",
 "title": "Définition",
 "file": "02-def.mp3",
-"sec": 15.7,
-"bytes": 78956
+"sec": 17.1,
+"bytes": 85796
 },
 {
 "key": "epi",
@@ -19257,15 +19257,15 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 12.2,
-"bytes": 61436
+"sec": 13.6,
+"bytes": 68756
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 16.8,
-"bytes": 84596
+"sec": 18.4,
+"bytes": 92756
 },
 {
 "key": "ana",
@@ -19278,15 +19278,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 35.1,
-"bytes": 175916
+"sec": 82.0,
+"bytes": 410636
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 19.4,
-"bytes": 97796
+"sec": 46.3,
+"bytes": 232076
 },
 {
 "key": "exp",
@@ -19299,8 +19299,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 36.7,
-"bytes": 184076
+"sec": 95.0,
+"bytes": 475676
 },
 {
 "key": "sui",
@@ -19324,8 +19324,8 @@
 "bytes": 74636
 }
 ],
-"sec": 329.5,
-"bytes": 1655344
+"sec": 501.4,
+"bytes": 2515384
 },
 "173": {
 "name": "Reflux gastro-œsophagien",
