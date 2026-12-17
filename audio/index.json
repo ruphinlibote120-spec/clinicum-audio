@@ -11877,9 +11877,9 @@
 },
 "180": {
 "name": "Cancer gastrique",
-"hash": "16e4098f3cd3",
+"hash": "31a1564b13ab",
 "h2": "37f049d9",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -11892,8 +11892,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 85.9,
-"bytes": 430076
+"sec": 109.0,
+"bytes": 545636
 },
 {
 "key": "def",
@@ -11934,15 +11934,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 35.8,
-"bytes": 179396
+"sec": 69.8,
+"bytes": 349436
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 20.0,
-"bytes": 100676
+"sec": 37.8,
+"bytes": 189716
 },
 {
 "key": "exp",
@@ -11955,8 +11955,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 44.2,
-"bytes": 221516
+"sec": 113.6,
+"bytes": 568316
 },
 {
 "key": "sui",
@@ -11980,8 +11980,8 @@
 "bytes": 70076
 }
 ],
-"sec": 338.1,
-"bytes": 1698664
+"sec": 482.4,
+"bytes": 2420104
 },
 "181": {
 "name": "Diabète de type 1",
