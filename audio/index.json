@@ -11661,9 +11661,9 @@
 },
 "178": {
 "name": "Hémorroïdes et fissure anale",
-"hash": "8a12273bd15c",
+"hash": "e21d2217e061",
 "h2": "d2e5eee4",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -11676,8 +11676,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 71.6,
-"bytes": 358316
+"sec": 110.2,
+"bytes": 551516
 },
 {
 "key": "def",
@@ -11718,15 +11718,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 30.4,
-"bytes": 152756
+"sec": 57.1,
+"bytes": 286076
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 13.4,
-"bytes": 67436
+"sec": 26.0,
+"bytes": 130436
 },
 {
 "key": "exp",
@@ -11739,8 +11739,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 37.0,
-"bytes": 185396
+"sec": 96.4,
+"bytes": 482396
 },
 {
 "key": "sui",
@@ -11764,8 +11764,8 @@
 "bytes": 77876
 }
 ],
-"sec": 296.6,
-"bytes": 1489984
+"sec": 433.9,
+"bytes": 2176504
 },
 "179": {
 "name": "Cancer colorectal",
