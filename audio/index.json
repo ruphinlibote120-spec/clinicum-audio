@@ -11445,9 +11445,9 @@
 },
 "176": {
 "name": "Hémorragie digestive basse",
-"hash": "51cfc59859cc",
+"hash": "32b57a7683f6",
 "h2": "898736b9",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -11460,8 +11460,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 70.6,
-"bytes": 353636
+"sec": 101.7,
+"bytes": 508916
 },
 {
 "key": "def",
@@ -11481,15 +11481,15 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 14.0,
-"bytes": 70676
+"sec": 15.6,
+"bytes": 78716
 },
 {
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 10.0,
-"bytes": 50396
+"sec": 10.1,
+"bytes": 50756
 },
 {
 "key": "ana",
@@ -11502,15 +11502,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 25.1,
-"bytes": 126236
+"sec": 65.4,
+"bytes": 327716
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 18.0,
-"bytes": 90476
+"sec": 39.9,
+"bytes": 200156
 },
 {
 "key": "exp",
@@ -11523,8 +11523,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 36.5,
-"bytes": 183116
+"sec": 93.2,
+"bytes": 466316
 },
 {
 "key": "sui",
@@ -11548,8 +11548,8 @@
 "bytes": 68876
 }
 ],
-"sec": 295.2,
-"bytes": 1484104
+"sec": 446.9,
+"bytes": 2242144
 },
 "177": {
 "name": "Occlusion intestinale",
