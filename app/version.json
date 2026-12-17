@@ -1,9 +1,9 @@
 {
- "versionCode": 660,
- "versionName": "1.660",
+ "versionCode": 661,
+ "versionName": "1.661",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 24077245,
- "sha256": "aa199f32ea0c83155738ac38cf076046f54ef878548f86f6b438deeedfc557e9",
- "notes": "Infectiologie : 15 nouvelles figures pour Pseudomonas aeruginosa, Klebsiella pneumoniae et Escherichia coli (Gram, structure, culture, virulence, toxines et résistance).",
+ "size": 24098709,
+ "sha256": "ada4df902466effeaca2a3b246529eb01c9b1aa8616132894c081e8bfb4f57ea",
+ "notes": "Infectiologie : trois nouvelles fiches complètes, Salmonella Typhi, Vibrio cholerae et Campylobacter jejuni (données de la RDC, programme national du choléra).",
  "date": "2026-12-17"
 }
