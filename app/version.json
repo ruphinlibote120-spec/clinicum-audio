@@ -1,9 +1,9 @@
 {
- "versionCode": 662,
- "versionName": "1.662",
+ "versionCode": 663,
+ "versionName": "1.663",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 27872609,
- "sha256": "aeab455ccd74e22b4a8d90c7d00f29b89a423b1386c5513f17c36cc6204e98bb",
- "notes": "Infectiologie : 15 nouvelles figures en français pour la typhoïde, le choléra et Campylobacter jejuni (Gram, structure, culture, mécanismes, prise en charge).",
+ "size": 27873289,
+ "sha256": "72ef14f41516f387f045157fb1f2a8cb21db7b4d02264195c08526210c7af682",
+ "notes": "Images : chaque image tient maintenant dans un écran. Administrateur : le code s’affiche à sa création, avec Copier et Envoyer.",
  "date": "2026-12-17"
 }
