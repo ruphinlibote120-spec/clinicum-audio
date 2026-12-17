@@ -1,9 +1,9 @@
 {
- "versionCode": 656,
- "versionName": "1.656",
+ "versionCode": 657,
+ "versionName": "1.657",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 20598956,
- "sha256": "03e59481c93d4d547f9bf59d9dc5fa13ecb69403c025e478fe4dd65fed90a286",
- "notes": "Cinq nouvelles animations : hernie discale, entorse de la cheville, arthrose ou polyarthrite, consolidation d’une fracture, ostéoporose.",
- "date": "2026-12-16"
+ "size": 20616421,
+ "sha256": "b6ff92526b5e7673f2ece14be2bc2406d58b550355e4e8ed449e1b7552c1283c",
+ "notes": "Nouvelle rubrique « Visualisation 3D » : le squelette humain en 3D, 247 os et dents nommés en français, avec un mode dissection.",
+ "date": "2026-12-17"
 }
