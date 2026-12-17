@@ -1,9 +1,9 @@
 {
- "versionCode": 657,
- "versionName": "1.657",
+ "versionCode": 658,
+ "versionName": "1.658",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 20616421,
- "sha256": "b6ff92526b5e7673f2ece14be2bc2406d58b550355e4e8ed449e1b7552c1283c",
- "notes": "Nouvelle rubrique « Visualisation 3D » : le squelette humain en 3D, 247 os et dents nommés en français, avec un mode dissection.",
+ "size": 20835383,
+ "sha256": "b60f12c36f2a09433a25aeb2314645be34901a1537ad862e2eb64758d4c71a18",
+ "notes": "Nouvelle rubrique « Radio du thorax » : une radiographie normale de face et de profil, avec ses repères numérotés, ses contours, ses scissures, les légendes et un quiz.",
  "date": "2026-12-17"
 }
