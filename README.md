@@ -11,6 +11,11 @@ Vidéos MP4 pédagogiques (720×1280, 20 images/s) des signes, manœuvres et ré
 `animations/index.json` liste les vidéos publiées (identifiant, terme, taille, durée, statut). L'application les télécharge à la demande et les conserve sur le téléphone.
 Aucun dossier patient, aucun secret, aucun code de l'application. Schémas pédagogiques : à valider médicalement avant tout usage clinique.
 
+## Visualisation 3D (dossier `visualisation3d/`)
+
+Modèles 3D du corps humain (squelette, 247 pièces nommées en français) pour la rubrique « Visualisation 3D » de Clinicum : téléchargés en bloc, conservés sur le téléphone, affichés sans connexion.
+Source : BodyParts3D, © DBCLS (Japon), licence CC BY 4.0 ; simplifiés, compressés et traduits. Détails et format : `visualisation3d/LISEZMOI.md`.
+
 ## Illustrations médicales (dossier `illustrations/`)
 
 Figures pédagogiques (JPEG qualité 95, résolution d’origine BioRender : 1024 px de large ; le partogramme est dessiné par code en 2048 px) affichées dans les fiches des sujets médicaux.

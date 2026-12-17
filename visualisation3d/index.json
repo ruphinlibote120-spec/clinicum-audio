@@ -1,0 +1,16 @@
+{
+ "v": 1,
+ "maj": "2026-12-17",
+ "format": "Paquet Clinicum 3D (.c3d) : en-tête JSON + maillages compressés meshoptimizer",
+ "items": [
+  {
+   "id": "squelette",
+   "t": "Squelette humain",
+   "f": "squelette.c3d",
+   "b": 1033628,
+   "n": 247,
+   "sha1": "e8921f9cbb56cd2c3fa77c232f4b18793b475381",
+   "src": "BodyParts3D, DBCLS (Japon), CC BY 4.0"
+  }
+ ]
+}
