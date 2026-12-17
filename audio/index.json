@@ -11769,9 +11769,9 @@
 },
 "179": {
 "name": "Cancer colorectal",
-"hash": "8f79e26840f7",
+"hash": "b4ccaa53f4ee",
 "h2": "de77a5f9",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -11784,8 +11784,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 84.5,
-"bytes": 423116
+"sec": 106.9,
+"bytes": 535316
 },
 {
 "key": "def",
@@ -11805,8 +11805,8 @@
 "key": "cau",
 "title": "Causes et facteurs de risque",
 "file": "04-cau.mp3",
-"sec": 15.8,
-"bytes": 79796
+"sec": 17.4,
+"bytes": 87476
 },
 {
 "key": "phy",
@@ -11826,15 +11826,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 32.6,
-"bytes": 163316
+"sec": 74.6,
+"bytes": 373556
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 16.1,
-"bytes": 80756
+"sec": 39.8,
+"bytes": 199796
 },
 {
 "key": "exp",
@@ -11847,8 +11847,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 49.0,
-"bytes": 245636
+"sec": 133.2,
+"bytes": 666716
 },
 {
 "key": "sui",
@@ -11861,8 +11861,8 @@
 "key": "pre",
 "title": "Prévention",
 "file": "12-pre.mp3",
-"sec": 13.9,
-"bytes": 69956
+"sec": 13.6,
+"bytes": 68636
 },
 {
 "key": "ref",
@@ -11872,8 +11872,8 @@
 "bytes": 64436
 }
 ],
-"sec": 352.2,
-"bytes": 1767784
+"sec": 525.8,
+"bytes": 2636704
 },
 "180": {
 "name": "Cancer gastrique",
