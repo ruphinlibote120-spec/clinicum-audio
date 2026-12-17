@@ -1,9 +1,9 @@
 {
- "versionCode": 659,
- "versionName": "1.659",
+ "versionCode": 660,
+ "versionName": "1.660",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 20853115,
- "sha256": "86e5886261ecbf8aa13728f440f29a791ece14e906cf1a5fbc2bdc34f59a41d9",
- "notes": "Infectiologie : trois nouvelles fiches complètes de bactéries, Pseudomonas aeruginosa, Klebsiella pneumoniae et Escherichia coli, avec les données de résistance de la RDC.",
+ "size": 24077245,
+ "sha256": "aa199f32ea0c83155738ac38cf076046f54ef878548f86f6b438deeedfc557e9",
+ "notes": "Infectiologie : 15 nouvelles figures pour Pseudomonas aeruginosa, Klebsiella pneumoniae et Escherichia coli (Gram, structure, culture, virulence, toxines et résistance).",
  "date": "2026-12-17"
 }
