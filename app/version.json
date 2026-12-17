@@ -1,9 +1,9 @@
 {
- "versionCode": 658,
- "versionName": "1.658",
+ "versionCode": 659,
+ "versionName": "1.659",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 20835383,
- "sha256": "b60f12c36f2a09433a25aeb2314645be34901a1537ad862e2eb64758d4c71a18",
- "notes": "Nouvelle rubrique « Radio du thorax » : une radiographie normale de face et de profil, avec ses repères numérotés, ses contours, ses scissures, les légendes et un quiz.",
+ "size": 20853115,
+ "sha256": "86e5886261ecbf8aa13728f440f29a791ece14e906cf1a5fbc2bdc34f59a41d9",
+ "notes": "Infectiologie : trois nouvelles fiches complètes de bactéries, Pseudomonas aeruginosa, Klebsiella pneumoniae et Escherichia coli, avec les données de résistance de la RDC.",
  "date": "2026-12-17"
 }
