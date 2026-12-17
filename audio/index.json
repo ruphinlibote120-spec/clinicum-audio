@@ -11553,9 +11553,9 @@
 },
 "177": {
 "name": "Occlusion intestinale",
-"hash": "6d8f05021726",
+"hash": "6aa7d13b483c",
 "h2": "f1419c8b",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -11568,8 +11568,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 81.2,
-"bytes": 406436
+"sec": 103.6,
+"bytes": 518756
 },
 {
 "key": "def",
@@ -11596,8 +11596,8 @@
 "key": "phy",
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
-"sec": 15.2,
-"bytes": 76436
+"sec": 60.3,
+"bytes": 302156
 },
 {
 "key": "ana",
@@ -11610,15 +11610,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 25.1,
-"bytes": 126116
+"sec": 77.3,
+"bytes": 386996
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 13.8,
-"bytes": 69596
+"sec": 37.8,
+"bytes": 189356
 },
 {
 "key": "exp",
@@ -11631,8 +11631,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 43.0,
-"bytes": 215396
+"sec": 127.0,
+"bytes": 635396
 },
 {
 "key": "sui",
@@ -11656,8 +11656,8 @@
 "bytes": 70676
 }
 ],
-"sec": 316.0,
-"bytes": 1587304
+"sec": 543.7,
+"bytes": 2725984
 },
 "178": {
 "name": "Hémorroïdes et fissure anale",
