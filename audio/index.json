@@ -12093,9 +12093,9 @@
 },
 "182": {
 "name": "Phéochromocytome",
-"hash": "eb5546a968ea",
+"hash": "2d4fe0973f87",
 "h2": "fc5cafe1",
-"v": "ariane3",
+"v": "ariane3-c3",
 "chapters": [
 {
 "key": "intro",
@@ -12108,8 +12108,8 @@
 "key": "pts",
 "title": "Points clés",
 "file": "01-pts.mp3",
-"sec": 71.7,
-"bytes": 358796
+"sec": 103.0,
+"bytes": 515516
 },
 {
 "key": "def",
@@ -12122,8 +12122,8 @@
 "key": "epi",
 "title": "Épidémiologie",
 "file": "03-epi.mp3",
-"sec": 14.0,
-"bytes": 70676
+"sec": 13.9,
+"bytes": 70316
 },
 {
 "key": "cau",
@@ -12137,7 +12137,7 @@
 "title": "Physiopathologie",
 "file": "05-phy.mp3",
 "sec": 11.7,
-"bytes": 59156
+"bytes": 59036
 },
 {
 "key": "ana",
@@ -12150,15 +12150,15 @@
 "key": "cli",
 "title": "Symptomatologie",
 "file": "07-cli.mp3",
-"sec": 38.8,
-"bytes": 194756
+"sec": 68.2,
+"bytes": 341516
 },
 {
 "key": "dia",
 "title": "Diagnostic",
 "file": "08-dia.mp3",
-"sec": 19.3,
-"bytes": 97076
+"sec": 51.5,
+"bytes": 257996
 },
 {
 "key": "exp",
@@ -12171,8 +12171,8 @@
 "key": "tt",
 "title": "Traitement",
 "file": "10-tt.mp3",
-"sec": 43.5,
-"bytes": 218276
+"sec": 79.1,
+"bytes": 396116
 },
 {
 "key": "sui",
@@ -12196,8 +12196,8 @@
 "bytes": 65876
 }
 ],
-"sec": 312.4,
-"bytes": 1570504
+"sec": 440.8,
+"bytes": 2212264
 },
 "107": {
 "name": "Intoxication alcoolique aiguë et sevrage",
