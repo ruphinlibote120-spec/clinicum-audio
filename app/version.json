@@ -1,9 +1,9 @@
 {
- "versionCode": 661,
- "versionName": "1.661",
+ "versionCode": 662,
+ "versionName": "1.662",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 24098709,
- "sha256": "ada4df902466effeaca2a3b246529eb01c9b1aa8616132894c081e8bfb4f57ea",
- "notes": "Infectiologie : trois nouvelles fiches complètes, Salmonella Typhi, Vibrio cholerae et Campylobacter jejuni (données de la RDC, programme national du choléra).",
+ "size": 27872609,
+ "sha256": "aeab455ccd74e22b4a8d90c7d00f29b89a423b1386c5513f17c36cc6204e98bb",
+ "notes": "Infectiologie : 15 nouvelles figures en français pour la typhoïde, le choléra et Campylobacter jejuni (Gram, structure, culture, mécanismes, prise en charge).",
  "date": "2026-12-17"
 }
