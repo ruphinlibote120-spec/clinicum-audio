@@ -1,9 +1,9 @@
 {
- "versionCode": 669,
- "versionName": "1.669",
+ "versionCode": 670,
+ "versionName": "1.670",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 28064060,
- "sha256": "0d80212e6805a7fc96b212e06e8aae15f4634ca51b6b3997a6b1596314434247",
- "notes": "Téléchargements : après une coupure, ils reprennent où ils s’étaient arrêtés (dès la mise à jour suivante pour l’application elle-même). Fiche Vaccination : doses, voies, sites, contre-indications et rattrapage.",
+ "size": 28064127,
+ "sha256": "b23a1d0451f3eb76f84a35f74261c9357ad8bd13e719d842e9850650a4800cbd",
+ "notes": "BCG : le site d’injection est corrigé partout (avant-bras gauche).",
  "date": "2026-12-23"
 }
