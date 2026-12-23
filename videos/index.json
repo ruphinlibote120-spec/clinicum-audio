@@ -1,0 +1,61 @@
+{
+ "items": [
+  {
+   "id": "vid001",
+   "t": "Pneumothorax compressif",
+   "f": "vid001.mp4",
+   "b": 13777846,
+   "d": 74,
+   "cat": "fiche",
+   "sj": [
+    "Pleurésie et pneumothorax"
+   ],
+   "q": ""
+  },
+  {
+   "id": "vid002",
+   "t": "Athérosclérose : comment les artères se bouchent",
+   "f": "vid002.mp4",
+   "b": 5042692,
+   "d": 101,
+   "cat": "fiche",
+   "sj": [
+    "Dyslipidémies",
+    "Syndrome coronarien aigu"
+   ],
+   "q": ""
+  },
+  {
+   "id": "vid003",
+   "t": "La CRP : pourquoi la demander ?",
+   "f": "vid003.mp4",
+   "b": 3624972,
+   "d": 67,
+   "cat": "fiche",
+   "sj": [
+    "Sepsis et choc septique"
+   ],
+   "q": ""
+  },
+  {
+   "id": "vid004",
+   "t": "Pourquoi une rate qui saigne fait mal à l’épaule gauche ?",
+   "f": "vid004.mp4",
+   "b": 980080,
+   "d": 25,
+   "cat": "why",
+   "sj": [],
+   "q": "Signe de Kehr : le sang irrite le diaphragme, innervé par le nerf phrénique (C3 à C5)."
+  },
+  {
+   "id": "vid005",
+   "t": "Pourquoi l’infarctus fait mal au bras gauche ?",
+   "f": "vid005.mp4",
+   "b": 803056,
+   "d": 21,
+   "cat": "why",
+   "sj": [],
+   "q": "Douleur référée : le cœur et le bras partagent les mêmes étages de la moelle."
+  }
+ ]
+}
