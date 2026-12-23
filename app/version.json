@@ -1,9 +1,9 @@
 {
- "versionCode": 694,
- "versionName": "1.694",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/b12b36474b28af5d80c28d398ca72f817c669dbd/app/Clinicum.apk",
- "size": 29498171,
- "sha256": "d7e31282710525e1d84f0ed1097421b1472970be3c0d0c6c855c3d633044ecd8",
- "notes": "Calculateurs repensés : favoris, domaines, valeurs saisies une fois, boutons dans les fiches.",
+ "versionCode": 699,
+ "versionName": "1.699",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/4f005ee8df6f53485e27c003e3ba99381e68e761/app/Clinicum.apk",
+ "size": 32512404,
+ "sha256": "f399a24aadf61c3dfc54eaf10327d0720330a7f977163391d75baa10229f7b37",
+ "notes": "Sémiologie : cinq planches (ganglions, thyroïde, vibrations vocales, auscultation cardiaque, lésions de la peau).",
  "date": "2026-12-23"
 }
