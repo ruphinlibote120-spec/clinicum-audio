@@ -1,6 +1,6 @@
 {
  "v": 1,
- "maj": "2026-12-17",
+ "maj": "2026-12-23",
  "format": "Paquet Clinicum 3D (.c3d) : en-tête JSON + maillages compressés meshoptimizer",
  "items": [
   {
@@ -11,6 +11,42 @@
    "n": 247,
    "sha1": "e8921f9cbb56cd2c3fa77c232f4b18793b475381",
    "src": "BodyParts3D, DBCLS (Japon), CC BY 4.0"
+  },
+  {
+   "id": "organes",
+   "t": "Organes",
+   "f": "organes.c3d",
+   "b": 649824,
+   "n": 70,
+   "sha1": "6957a3341fc2263804b980abd1200f684cc84337",
+   "src": "Z-Anatomy d'après BodyParts3D, CC BY-SA 4.0"
+  },
+  {
+   "id": "vaisseaux",
+   "t": "Vaisseaux et cœur",
+   "f": "vaisseaux.c3d",
+   "b": 927196,
+   "n": 554,
+   "sha1": "17948c6f03d60d4a52647c3828087b50ce12fa41",
+   "src": "Z-Anatomy d'après BodyParts3D, CC BY-SA 4.0"
+  },
+  {
+   "id": "muscles",
+   "t": "Muscles et tendons",
+   "f": "muscles.c3d",
+   "b": 1503324,
+   "n": 451,
+   "sha1": "c068a83b9252e35d6023d831595c0b06a43e6a78",
+   "src": "Z-Anatomy d'après BodyParts3D, CC BY-SA 4.0"
+  },
+  {
+   "id": "nerfs",
+   "t": "Système nerveux et organes des sens",
+   "f": "nerfs.c3d",
+   "b": 1032000,
+   "n": 325,
+   "sha1": "efc4dda1e910221d30a5acd0b8e26fa9e8be943c",
+   "src": "Z-Anatomy d'après BodyParts3D, CC BY-SA 4.0"
   }
  ]
 }
