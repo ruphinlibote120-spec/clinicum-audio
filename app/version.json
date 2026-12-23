@@ -1,9 +1,9 @@
 {
- "versionCode": 687,
- "versionName": "1.687",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/874c1643e58cba2b8402d92847f65bd851aa73b9/app/Clinicum.apk",
- "size": 29490416,
- "sha256": "79fe4b6e2d9fe7ae3989f6408b7ea77ac3cdfb1257bee977afd67dab39eec769",
- "notes": "Signature : un bleu de stylo uniforme.",
+ "versionCode": 688,
+ "versionName": "1.688",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/b86b7b8feee1396432cc3607ed2f56f2b8bae7a2/app/Clinicum.apk",
+ "size": 29491076,
+ "sha256": "4d80a233a4c9f7a17da2ee1cd3e5e04065f0d221ae688863adc2153d86cbf2cc",
+ "notes": "Signature électronique aussi sur les rapports, lettres et certificats.",
  "date": "2026-12-23"
 }
