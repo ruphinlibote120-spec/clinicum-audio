@@ -1,9 +1,9 @@
 {
- "versionCode": 665,
- "versionName": "1.665",
+ "versionCode": 666,
+ "versionName": "1.666",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 28057563,
- "sha256": "256869fe69d631827e94052dc390e5daa7d49c21d43a6629218c388048774bb2",
- "notes": "Vaccination : l’affiche officielle du calendrier vaccinal de l’enfant (0 à 15 mois, PEV RDC) est dans les fiches de vaccination.",
+ "size": 28057604,
+ "sha256": "dc52373beede3e11d1ad2ed67faf91594920b219a463b22a4421769457bad676",
+ "notes": "Protocoles RDC : le titre du calendrier vaccinal est corrigé (0 à 15 mois).",
  "date": "2026-12-23"
 }
