@@ -1,9 +1,9 @@
 {
- "versionCode": 692,
- "versionName": "1.692",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/934b49ba259d1014e525f4f131d8a17bf35a368c/app/Clinicum.apk",
- "size": 29492696,
- "sha256": "1bbeb3b87ba5d7bb4aa8feb2e02a98164b9ec463c12f72526965d91b2f084f7b",
- "notes": "Signature par photo : meilleur nettoyage, rotation et aperçu à valider.",
+ "versionCode": 693,
+ "versionName": "1.693",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/a687b2a8ee650cc11ceda19f0077cb4d0788245f/app/Clinicum.apk",
+ "size": 29492753,
+ "sha256": "3139e9a4eb982774298d58cabe3ab6b2789cb2655f43eebb957d28a532967e46",
+ "notes": "Nouvelle vidéo « Le diabète : comprendre en images ».",
  "date": "2026-12-23"
 }
