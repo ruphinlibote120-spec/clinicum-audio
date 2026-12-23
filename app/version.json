@@ -1,9 +1,9 @@
 {
- "versionCode": 670,
- "versionName": "1.670",
+ "versionCode": 672,
+ "versionName": "1.672",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 28064127,
- "sha256": "b23a1d0451f3eb76f84a35f74261c9357ad8bd13e719d842e9850650a4800cbd",
- "notes": "BCG : le site d’injection est corrigé partout (avant-bras gauche).",
+ "size": 28064303,
+ "sha256": "e81b82d909378405329b350d9108f0578ec8393bac3e58b4b0d46e1216bc3a7b",
+ "notes": "Sujets médicaux : des fiches médicaments sont maintenant reliées à 5 sujets.",
  "date": "2026-12-23"
 }
