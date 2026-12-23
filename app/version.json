@@ -1,9 +1,9 @@
 {
- "versionCode": 667,
- "versionName": "1.667",
+ "versionCode": 668,
+ "versionName": "1.668",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 28061070,
- "sha256": "58d310133bfe730e10fa2d5e7723d2d3d2ee522c1c8449536ee41dc6393f602e",
- "notes": "Visualisation 3D : plein écran et paysage, vues d’un geste, double appui pour zoomer, cacher avec Annuler, transparence par couche et liste par régions.",
+ "size": 28061351,
+ "sha256": "b59b1c7fc743d63a813a56aa3830c90bb6c6dfe4d59f89be9feac0afd1d888fa",
+ "notes": "Radio du thorax : l’image reste fixe en haut de l’écran, et seuls les noms défilent dessous.",
  "date": "2026-12-23"
 }
