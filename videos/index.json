@@ -56,6 +56,18 @@
    "cat": "why",
    "sj": [],
    "q": "Douleur référée : le cœur et le bras partagent les mêmes étages de la moelle."
+  },
+  {
+   "id": "vid006",
+   "t": "Pourquoi la vésicule fait mal à l’épaule droite ?",
+   "f": "vid006.mp4",
+   "b": 4182523,
+   "d": 32,
+   "cat": "why",
+   "sj": [
+    "Lithiase biliaire et cholécystite aiguë"
+   ],
+   "q": "Douleur projetée : le nerf phrénique (C3 à C5) et la peau de l’épaule partagent les mêmes racines."
   }
  ]
 }
