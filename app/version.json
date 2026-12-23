@@ -1,9 +1,9 @@
 {
- "versionCode": 673,
- "versionName": "1.673",
- "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 28065173,
- "sha256": "97f373a0716641a6e998d88706728e4794e4cbfd42b32eb9b0c01c2a57904f25",
- "notes": "Nouvelle fiche médicament : acide acétique pour le dépistage du col (IVA), reliée au sujet correspondant.",
+ "versionCode": 684,
+ "versionName": "1.684",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/1bcaf0c11e63ee3e75c292b7606bcb7f8d4a0dd9/app/Clinicum.apk",
+ "size": 29487117,
+ "sha256": "bffe725aed15d9921b96c4233848fec484704d27a8241e2b0f96941225eb38de",
+ "notes": "Interface : le bouton Rufus gêne moins ; l’alerte allergies n’apparaît plus sur un dossier vide.",
  "date": "2026-12-23"
 }
