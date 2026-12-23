@@ -1,9 +1,9 @@
 {
- "versionCode": 671,
- "versionName": "1.671",
+ "versionCode": 673,
+ "versionName": "1.673",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 28064130,
- "sha256": "1f4c731b8bc798b33ff077a96b65d40912ca4ca5a106bb88d6cebedda1c1f81c",
- "notes": "BCG : le site d’injection est corrigé partout (avant-bras gauche).",
+ "size": 28065173,
+ "sha256": "97f373a0716641a6e998d88706728e4794e4cbfd42b32eb9b0c01c2a57904f25",
+ "notes": "Nouvelle fiche médicament : acide acétique pour le dépistage du col (IVA), reliée au sujet correspondant.",
  "date": "2026-12-23"
 }
