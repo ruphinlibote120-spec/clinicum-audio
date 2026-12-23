@@ -1,9 +1,9 @@
 {
- "versionCode": 699,
- "versionName": "1.699",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/4f005ee8df6f53485e27c003e3ba99381e68e761/app/Clinicum.apk",
- "size": 32512404,
- "sha256": "f399a24aadf61c3dfc54eaf10327d0720330a7f977163391d75baa10229f7b37",
+ "versionCode": 700,
+ "versionName": "1.700",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/81e963a5985cc1f83a41fb1378b6ffa9d577c97f/app/Clinicum.apk",
+ "size": 32512402,
+ "sha256": "523d77f7024c009681c7019eaa5c06197aa2269e4024055e06725f8ccb18306e",
  "notes": "Sémiologie : cinq planches (ganglions, thyroïde, vibrations vocales, auscultation cardiaque, lésions de la peau).",
  "date": "2026-12-23"
 }
