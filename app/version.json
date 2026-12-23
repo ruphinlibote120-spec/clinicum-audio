@@ -1,9 +1,9 @@
 {
- "versionCode": 668,
- "versionName": "1.668",
+ "versionCode": 669,
+ "versionName": "1.669",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 28061351,
- "sha256": "b59b1c7fc743d63a813a56aa3830c90bb6c6dfe4d59f89be9feac0afd1d888fa",
- "notes": "Radio du thorax : l’image reste fixe en haut de l’écran, et seuls les noms défilent dessous.",
+ "size": 28064060,
+ "sha256": "0d80212e6805a7fc96b212e06e8aae15f4634ca51b6b3997a6b1596314434247",
+ "notes": "Téléchargements : après une coupure, ils reprennent où ils s’étaient arrêtés (dès la mise à jour suivante pour l’application elle-même). Fiche Vaccination : doses, voies, sites, contre-indications et rattrapage.",
  "date": "2026-12-23"
 }
