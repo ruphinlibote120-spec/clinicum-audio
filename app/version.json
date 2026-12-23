@@ -1,9 +1,9 @@
 {
- "versionCode": 691,
- "versionName": "1.691",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/429808a4fc34e13f74430614aa690cc12f729782/app/Clinicum.apk",
- "size": 29492217,
- "sha256": "01b5ecfd1602a898b8efcb1cd585231a05b46f02a7d1070c66a0e4b17c8f92ce",
- "notes": "Compte rendu du dossier : zone de signature et cachet.",
+ "versionCode": 692,
+ "versionName": "1.692",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/934b49ba259d1014e525f4f131d8a17bf35a368c/app/Clinicum.apk",
+ "size": 29492696,
+ "sha256": "1bbeb3b87ba5d7bb4aa8feb2e02a98164b9ec463c12f72526965d91b2f084f7b",
+ "notes": "Signature par photo : meilleur nettoyage, rotation et aperçu à valider.",
  "date": "2026-12-23"
 }
