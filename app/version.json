@@ -1,9 +1,9 @@
 {
- "versionCode": 663,
- "versionName": "1.663",
+ "versionCode": 664,
+ "versionName": "1.664",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 27873289,
- "sha256": "72ef14f41516f387f045157fb1f2a8cb21db7b4d02264195c08526210c7af682",
- "notes": "Images : chaque image tient maintenant dans un écran. Administrateur : le code s’affiche à sa création, avec Copier et Envoyer.",
- "date": "2026-12-17"
+ "size": 27874664,
+ "sha256": "95ffc848d59895f4dedb75bfe4ad19771e2d327bd5769edc8660b11f20941f52",
+ "notes": "Visualisation 3D : le corps humain complet en couches, avec les organes, les vaisseaux et le cœur, les muscles, les nerfs et l’encéphale, en plus du squelette.",
+ "date": "2026-12-23"
 }
