@@ -1,9 +1,9 @@
 {
- "versionCode": 700,
- "versionName": "1.700",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/81e963a5985cc1f83a41fb1378b6ffa9d577c97f/app/Clinicum.apk",
- "size": 32512402,
- "sha256": "523d77f7024c009681c7019eaa5c06197aa2269e4024055e06725f8ccb18306e",
- "notes": "Sémiologie : cinq planches (ganglions, thyroïde, vibrations vocales, auscultation cardiaque, lésions de la peau).",
+ "versionCode": 721,
+ "versionName": "1.721",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/bdaa19aa53a3f064298861fc62aad5f6cffc6e0a/app/Clinicum.apk",
+ "size": 35093461,
+ "sha256": "df5c12b09cd696f63df4116aeaf2109dceca3d34fbdac2e83593d9a088f43ba6",
+ "notes": "Sémiologie et propédeutique : les 21 chapitres revus et complétés (guide de Bates ; intoxications avec antidotes et charbon activé).",
  "date": "2026-12-23"
 }
