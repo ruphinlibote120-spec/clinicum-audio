@@ -1,9 +1,9 @@
 {
- "versionCode": 693,
- "versionName": "1.693",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/a687b2a8ee650cc11ceda19f0077cb4d0788245f/app/Clinicum.apk",
- "size": 29492753,
- "sha256": "3139e9a4eb982774298d58cabe3ab6b2789cb2655f43eebb957d28a532967e46",
- "notes": "Nouvelle vidéo « Le diabète : comprendre en images ».",
+ "versionCode": 694,
+ "versionName": "1.694",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/b12b36474b28af5d80c28d398ca72f817c669dbd/app/Clinicum.apk",
+ "size": 29498171,
+ "sha256": "d7e31282710525e1d84f0ed1097421b1472970be3c0d0c6c855c3d633044ecd8",
+ "notes": "Calculateurs repensés : favoris, domaines, valeurs saisies une fois, boutons dans les fiches.",
  "date": "2026-12-23"
 }
