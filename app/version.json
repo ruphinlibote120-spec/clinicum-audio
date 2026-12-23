@@ -1,9 +1,9 @@
 {
- "versionCode": 664,
- "versionName": "1.664",
+ "versionCode": 665,
+ "versionName": "1.665",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 27874664,
- "sha256": "95ffc848d59895f4dedb75bfe4ad19771e2d327bd5769edc8660b11f20941f52",
- "notes": "Visualisation 3D : le corps humain complet en couches, avec les organes, les vaisseaux et le cœur, les muscles, les nerfs et l’encéphale, en plus du squelette.",
+ "size": 28057563,
+ "sha256": "256869fe69d631827e94052dc390e5daa7d49c21d43a6629218c388048774bb2",
+ "notes": "Vaccination : l’affiche officielle du calendrier vaccinal de l’enfant (0 à 15 mois, PEV RDC) est dans les fiches de vaccination.",
  "date": "2026-12-23"
 }
