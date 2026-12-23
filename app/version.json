@@ -1,9 +1,9 @@
 {
- "versionCode": 686,
- "versionName": "1.686",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/98e5fcfc93fe2cf97e3afce463f6da45cf6c1d1d/app/Clinicum.apk",
- "size": 29490336,
- "sha256": "f61baf7a37f36f74904d62cd37698d5dbd4815caacba96319832220da95dcbd0",
- "notes": "Ordonnance virtuelle repensée, avec votre signature électronique.",
+ "versionCode": 687,
+ "versionName": "1.687",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/874c1643e58cba2b8402d92847f65bd851aa73b9/app/Clinicum.apk",
+ "size": 29490416,
+ "sha256": "79fe4b6e2d9fe7ae3989f6408b7ea77ac3cdfb1257bee977afd67dab39eec769",
+ "notes": "Signature : un bleu de stylo uniforme.",
  "date": "2026-12-23"
 }
