@@ -1,9 +1,9 @@
 {
- "versionCode": 685,
- "versionName": "1.685",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/e448c71a7cd76a6d12f79f4fac9d720c6ff755fb/app/Clinicum.apk",
- "size": 29487197,
- "sha256": "685649b0b808a917c3237d2313f8ad83704f5abf3bcdac8e91331d0f93d240c4",
- "notes": "Rufus ne parle plus qu’avec la voix d’Ariane, et redit hors ligne les phrases déjà entendues.",
+ "versionCode": 686,
+ "versionName": "1.686",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/98e5fcfc93fe2cf97e3afce463f6da45cf6c1d1d/app/Clinicum.apk",
+ "size": 29490336,
+ "sha256": "f61baf7a37f36f74904d62cd37698d5dbd4815caacba96319832220da95dcbd0",
+ "notes": "Ordonnance virtuelle repensée, avec votre signature électronique.",
  "date": "2026-12-23"
 }
