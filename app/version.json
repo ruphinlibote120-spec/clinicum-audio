@@ -1,9 +1,9 @@
 {
- "versionCode": 690,
- "versionName": "1.690",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/57bd63006714d6ceaee5962cea3537366c7ed64b/app/Clinicum.apk",
- "size": 29491411,
- "sha256": "47b2590f28b4bd2bf0e2889490a835a3083c06cef8fadb5d8d1b0328f586a514",
- "notes": "Numéro d’ordre du médecin, facultatif, sur l’ordonnance et les documents.",
+ "versionCode": 691,
+ "versionName": "1.691",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/429808a4fc34e13f74430614aa690cc12f729782/app/Clinicum.apk",
+ "size": 29492217,
+ "sha256": "01b5ecfd1602a898b8efcb1cd585231a05b46f02a7d1070c66a0e4b17c8f92ce",
+ "notes": "Compte rendu du dossier : zone de signature et cachet.",
  "date": "2026-12-23"
 }
