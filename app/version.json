@@ -1,9 +1,9 @@
 {
- "versionCode": 721,
- "versionName": "1.721",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/bdaa19aa53a3f064298861fc62aad5f6cffc6e0a/app/Clinicum.apk",
- "size": 35093461,
- "sha256": "df5c12b09cd696f63df4116aeaf2109dceca3d34fbdac2e83593d9a088f43ba6",
- "notes": "Sémiologie et propédeutique : les 21 chapitres revus et complétés (guide de Bates ; intoxications avec antidotes et charbon activé).",
- "date": "2026-12-23"
+ "versionCode": 744,
+ "versionName": "1.744",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/de65ea95f0c4d5c6401e442d9ca6eaab6847bdb6/app/Clinicum.apk",
+ "size": 55061840,
+ "sha256": "4604f4019d9ed7d4998931d1a75d800a2df8656fa428ba7a1152cafce8051bd7",
+ "notes": "Images du CDC ajoutées : entérocoque et streptocoque du groupe B.",
+ "date": "2026-12-24"
 }
