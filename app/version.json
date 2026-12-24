@@ -1,9 +1,9 @@
 {
- "versionCode": 805,
- "versionName": "1.805",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/c68a22b83d4330330fdd17fa20632799e7d67676/app/Clinicum.apk",
- "size": 59685093,
- "sha256": "e6bd0cc5a3903465f6d051d14ed5e02d9a7359ee493b4f374350ee75e9e02400",
- "notes": "Infectiologie : 90 figures refaites, schémas autour de vraies photos et mécanismes en coupes réalistes numérotées.",
+ "versionCode": 806,
+ "versionName": "1.806",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/72b56d789ec3f2c732c4d1ef278b6b377c968558/app/Clinicum.apk",
+ "size": 59709344,
+ "sha256": "e887d3d0ae628d33af2037cc4da15fd8da364fc12105308eb5c9983eb8b2d436",
+ "notes": "Infectiologie : carte « Que faire » en haut de chaque fiche, et filtres de la liste des fiches (famille, maladie, priorité RDC).",
  "date": "2026-12-24"
 }
