@@ -1,9 +1,9 @@
 {
- "versionCode": 749,
- "versionName": "1.749",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/17cef6d7dcb4857b3305ae75f3bf3432540c0b43/app/Clinicum.apk",
- "size": 59685086,
- "sha256": "308727f3f498fc13c357a9c83c28b96ec47b6e4482d6d6e274636f978db30f2f",
+ "versionCode": 805,
+ "versionName": "1.805",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/c68a22b83d4330330fdd17fa20632799e7d67676/app/Clinicum.apk",
+ "size": 59685093,
+ "sha256": "e6bd0cc5a3903465f6d051d14ed5e02d9a7359ee493b4f374350ee75e9e02400",
  "notes": "Infectiologie : 90 figures refaites, schémas autour de vraies photos et mécanismes en coupes réalistes numérotées.",
  "date": "2026-12-24"
 }
