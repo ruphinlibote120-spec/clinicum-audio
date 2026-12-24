@@ -1,9 +1,9 @@
 {
- "versionCode": 748,
- "versionName": "1.748",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/529a07c533e84b07002f706d5358670995e2054c/app/Clinicum.apk",
- "size": 56567142,
- "sha256": "ef899b09b1dc05ad6f7b76c659adc4e18b50655872abebfcb472ff3c5b1cc5a1",
- "notes": "Infectiologie : doses et incubations harmonisées avec les recommandations actuelles (OMS, MSF, CDC) là où le manuel E.Pilly 2022 différait.",
+ "versionCode": 749,
+ "versionName": "1.749",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/17cef6d7dcb4857b3305ae75f3bf3432540c0b43/app/Clinicum.apk",
+ "size": 59685086,
+ "sha256": "308727f3f498fc13c357a9c83c28b96ec47b6e4482d6d6e274636f978db30f2f",
+ "notes": "Infectiologie : 90 figures refaites, schémas autour de vraies photos et mécanismes en coupes réalistes numérotées.",
  "date": "2026-12-24"
 }
