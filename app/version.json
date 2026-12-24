@@ -1,9 +1,9 @@
 {
- "versionCode": 806,
- "versionName": "1.806",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/72b56d789ec3f2c732c4d1ef278b6b377c968558/app/Clinicum.apk",
- "size": 59709344,
- "sha256": "e887d3d0ae628d33af2037cc4da15fd8da364fc12105308eb5c9983eb8b2d436",
- "notes": "Infectiologie : carte « Que faire » en haut de chaque fiche, et filtres de la liste des fiches (famille, maladie, priorité RDC).",
+ "versionCode": 807,
+ "versionName": "1.807",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/0c8c1dbb0c08bdb4e227bedb82745457161ab397/app/Clinicum.apk",
+ "size": 59717382,
+ "sha256": "7146d19cc755860cdab88b239e4b6066db7aac1700bd319cee7b65c0ef7119dd",
+ "notes": "Rufus connaît les derniers ajouts : Sémiologie, ECG, Radio du thorax, instruments, vidéos « Pourquoi », cartes « Que faire », interactions entre médicaments et nouveautés de l’application.",
  "date": "2026-12-24"
 }
