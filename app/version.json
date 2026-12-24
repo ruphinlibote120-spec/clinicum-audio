@@ -1,9 +1,9 @@
 {
- "versionCode": 744,
- "versionName": "1.744",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/de65ea95f0c4d5c6401e442d9ca6eaab6847bdb6/app/Clinicum.apk",
- "size": 55061840,
- "sha256": "4604f4019d9ed7d4998931d1a75d800a2df8656fa428ba7a1152cafce8051bd7",
- "notes": "Images du CDC ajoutées : entérocoque et streptocoque du groupe B.",
- "date": "2026-12-24"
+  "versionCode": 746,
+  "versionName": "1.746",
+  "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/616e6f6c188775de4ec5dd3d995b4b0d9e818e5a/app/Clinicum.apk",
+  "size": 56544869,
+  "sha256": "fdda8173b1d44f7870003ee6faa57db6adefe2cda454552afffb96642cb9d1ec",
+  "notes": "Infectiologie : vraies photos de bactéries (Gram et cultures) ajoutées aux fiches.",
+  "date": "2026-12-24"
 }
