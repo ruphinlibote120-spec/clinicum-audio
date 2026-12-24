@@ -1,9 +1,9 @@
 {
-  "versionCode": 746,
-  "versionName": "1.746",
-  "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/616e6f6c188775de4ec5dd3d995b4b0d9e818e5a/app/Clinicum.apk",
-  "size": 56544869,
-  "sha256": "fdda8173b1d44f7870003ee6faa57db6adefe2cda454552afffb96642cb9d1ec",
-  "notes": "Infectiologie : vraies photos de bactéries (Gram et cultures) ajoutées aux fiches.",
+  "versionCode": 747,
+  "versionName": "1.747",
+  "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/d772fb0514cd4c1a84b5e988ade62938b8c382f1/app/Clinicum.apk",
+  "size": 56611650,
+  "sha256": "214babbf417cfdc912abb24edffa5dff638320a9ff0bc8aaf0704866b369fe8c",
+  "notes": "Infectiologie : compléments tirés du manuel E.Pilly Trop 2022 dans les 58 fiches.",
   "date": "2026-12-24"
 }
