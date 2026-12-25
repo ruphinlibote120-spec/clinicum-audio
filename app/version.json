@@ -1,9 +1,9 @@
 {
- "versionCode": 819,
- "versionName": "1.819",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/bf0a306475d767f090ee7f740a126c6cd8ff8f52/app/Clinicum.apk",
- "size": 9031484,
- "sha256": "2f97e2be12c22f7e174c997253e4190647e211715c7e2de0053773d7ad5f67e3",
- "notes": "Infectiologie : doses et conduites corrigées après vérification (rage, nouveau-né, VIH, paludisme, tétanos et 10 autres fiches), sources ajoutées.",
+ "versionCode": 820,
+ "versionName": "1.820",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/d979bdd5ba78da6db07d45311d6a43d62269761f/app/Clinicum.apk",
+ "size": 9033595,
+ "sha256": "808af40ce0d393d4e1c7583275dc4bbb6d54bc54363bbb7f6bd12de57adb9f23",
+ "notes": "Infectiologie : touchez le nom d’un anti-infectieux pour ouvrir sa fiche. Médicaments : grossesse précisée pour 18 anti-infectieux.",
  "date": "2026-12-25"
 }
