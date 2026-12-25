@@ -1,9 +1,9 @@
 {
- "versionCode": 812,
- "versionName": "1.812",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/a7798d75b7fdc5ab428ba6b448e7f3c88c99691f/app/Clinicum.apk",
- "size": 92766347,
- "sha256": "42bbebb3bc4a152b46013f30f1cc0be1e7734245a77690b6f420bac5054a1692",
- "notes": "Rufus parle avec une nouvelle voix, Siwis, lue sur le téléphone sans Internet (à télécharger une fois, 56 Mo, dans les réglages de la voix) ; la voix d’Ariane est retirée de Rufus.",
+ "versionCode": 813,
+ "versionName": "1.813",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/508e6ea4d011eccdf61106b9908344e7229539ac/app/Clinicum.apk",
+ "size": 99161128,
+ "sha256": "ee6aafcd28496db0c681296cf9983da0918fd6a8372f27de8df3710e69a7ffb1",
+ "notes": "Infectiologie : 61 vraies photos libres ajoutées aux fiches (signes cliniques comme le trismus, la mpox ou la rougeole, vecteurs, et vrais prélèvements au microscope pour 22 germes), avec leurs crédits.",
  "date": "2026-12-25"
 }
