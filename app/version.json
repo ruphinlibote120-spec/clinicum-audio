@@ -1,9 +1,9 @@
 {
- "versionCode": 822,
- "versionName": "1.822",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/82235a6efa07af57a39020d8c0dc6bee43c72bf5/app/Clinicum.apk",
- "size": 9044605,
- "sha256": "2a49b7b42b9902c29b1c9a8b11a257dc87a873f7c4a04e46250ccdbb0de38ecc",
- "notes": "Conduites par syndrome : 68 points ajoutés.",
+ "versionCode": 823,
+ "versionName": "1.823",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/d9121b9a48e1f5973c0685f9a61547c262d79b94/app/Clinicum.apk",
+ "size": 9055895,
+ "sha256": "e3b8c56052f5c0c1a583007d22c7dd946c6d1841f007485916050f12c56198c2",
+ "notes": "Infectiologie : nouvelle page « Résistances » et accueil par groupes.",
  "date": "2026-12-25"
 }
