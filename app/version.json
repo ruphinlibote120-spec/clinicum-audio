@@ -1,9 +1,9 @@
 {
- "versionCode": 816,
- "versionName": "1.816",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/7fb41f5e9fb3620922511ba1e22ef3ce9fb7becf/app/Clinicum.apk",
- "size": 8932251,
- "sha256": "8b8f578449157add2993bf234921a7d306be5134805ce994456227606a300f6a",
- "notes": "Rufus parle de nouveau avec la voix du téléphone (Android), sans Internet et sans rien télécharger ; la voix Siwis est retirée.",
+ "versionCode": 817,
+ "versionName": "1.817",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/25babe26d4268e92b697cd5ea88a3e941c235ceb/app/Clinicum.apk",
+ "size": 9027031,
+ "sha256": "9cbdf444628839ff7e4c3727f634d708359781ca74b9b01800d5be87ed17412e",
+ "notes": "Fiches de germes : une seule visionneuse d’images avec titre, planches sans gros bandeau, barre des raccourcis bien fixée.",
  "date": "2026-12-25"
 }
