@@ -1,9 +1,9 @@
 {
- "versionCode": 821,
- "versionName": "1.821",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/3bda0c15d4b9adb47d2d6c196edbe75f8e045aac/app/Clinicum.apk",
- "size": 9042471,
- "sha256": "d76d700569fc0179344873e94ceba2211dbeaf9535abd920ff336ad4eb4c365e",
- "notes": "Infectiologie : 20 conduites par syndrome, avec références.",
+ "versionCode": 822,
+ "versionName": "1.822",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/82235a6efa07af57a39020d8c0dc6bee43c72bf5/app/Clinicum.apk",
+ "size": 9044605,
+ "sha256": "2a49b7b42b9902c29b1c9a8b11a257dc87a873f7c4a04e46250ccdbb0de38ecc",
+ "notes": "Conduites par syndrome : 68 points ajoutés.",
  "date": "2026-12-25"
 }
