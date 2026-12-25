@@ -1,9 +1,9 @@
 {
- "versionCode": 817,
- "versionName": "1.817",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/25babe26d4268e92b697cd5ea88a3e941c235ceb/app/Clinicum.apk",
- "size": 9027031,
- "sha256": "9cbdf444628839ff7e4c3727f634d708359781ca74b9b01800d5be87ed17412e",
- "notes": "Fiches de germes : une seule visionneuse d’images avec titre, planches sans gros bandeau, barre des raccourcis bien fixée.",
+ "versionCode": 818,
+ "versionName": "1.818",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/4e9269f559ff7a23a2c9ec1aa66c99dbd94e87d1/app/Clinicum.apk",
+ "size": 9028507,
+ "sha256": "5d688c7f5fe1e156a9039d577379037ae9f92a969c3b0ed0fc2943013f0be2d2",
+ "notes": "Fiches de germes : barre ‹ rubrique › avec sommaire, rubriques numérotées, et liste des références de nouveau affichée.",
  "date": "2026-12-25"
 }
