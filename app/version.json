@@ -1,9 +1,9 @@
 {
- "versionCode": 814,
- "versionName": "1.814",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/bca41f6f2b18e56f693dc9106445380881e66ce4/app/Clinicum.apk",
- "size": 28053705,
- "sha256": "4a2de2dafb4ce9e2e79f1160ce6c9deaa9b39545c2628be65e97464d19fc0961",
- "notes": "Application allégée : l’APK passe d’environ 93 Mo à 32 Mo. Les images (figures, photos, instruments, gestes, radios) se téléchargent une seule fois dans l’application, puis restent sur le téléphone.",
+ "versionCode": 815,
+ "versionName": "1.815",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/17bc12d88719e9bfd2148a5f3e377cbfc4033441/app/Clinicum.apk",
+ "size": 28054347,
+ "sha256": "6315122eec63d3cd461386f7d646f0c9277464bc995f4b7f5e545b14ee8db85c",
+ "notes": "Rufus parle enfin avec la voix Siwis : la 1.812 ne trouvait pas le moteur de la voix, c’est corrigé. Touchez la boule, « Réglages de la voix », puis « Télécharger la voix » (56 Mo, une fois).",
  "date": "2026-12-25"
 }
