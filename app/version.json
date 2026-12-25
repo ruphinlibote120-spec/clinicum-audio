@@ -1,9 +1,9 @@
 {
- "versionCode": 818,
- "versionName": "1.818",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/4e9269f559ff7a23a2c9ec1aa66c99dbd94e87d1/app/Clinicum.apk",
- "size": 9028507,
- "sha256": "5d688c7f5fe1e156a9039d577379037ae9f92a969c3b0ed0fc2943013f0be2d2",
- "notes": "Fiches de germes : barre ‹ rubrique › avec sommaire, rubriques numérotées, et liste des références de nouveau affichée.",
+ "versionCode": 819,
+ "versionName": "1.819",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/bf0a306475d767f090ee7f740a126c6cd8ff8f52/app/Clinicum.apk",
+ "size": 9031484,
+ "sha256": "2f97e2be12c22f7e174c997253e4190647e211715c7e2de0053773d7ad5f67e3",
+ "notes": "Infectiologie : doses et conduites corrigées après vérification (rage, nouveau-né, VIH, paludisme, tétanos et 10 autres fiches), sources ajoutées.",
  "date": "2026-12-25"
 }
