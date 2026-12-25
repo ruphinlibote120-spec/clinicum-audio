@@ -1,9 +1,9 @@
 {
- "versionCode": 811,
- "versionName": "1.811",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/6bae7fe2145a26da7139f7992e3736b098d21157/app/Clinicum.apk",
- "size": 73644762,
- "sha256": "8f4318f1b0cd4c29c4aa692b4f47bffad6dfd64fe660c5337e46fed7711e97bc",
- "notes": "L’application démarre de nouveau en entier ; copie de sauvegarde de chaque semaine dans un dossier du téléphone ; Rufus en mode administrateur ; obstétrique masquée chez un homme ; nouveaux dessins du placenta prævia et du bras postérieur.",
+ "versionCode": 812,
+ "versionName": "1.812",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/a7798d75b7fdc5ab428ba6b448e7f3c88c99691f/app/Clinicum.apk",
+ "size": 92766347,
+ "sha256": "42bbebb3bc4a152b46013f30f1cc0be1e7734245a77690b6f420bac5054a1692",
+ "notes": "Rufus parle avec une nouvelle voix, Siwis, lue sur le téléphone sans Internet (à télécharger une fois, 56 Mo, dans les réglages de la voix) ; la voix d’Ariane est retirée de Rufus.",
  "date": "2026-12-25"
 }
