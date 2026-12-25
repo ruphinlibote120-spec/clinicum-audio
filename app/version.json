@@ -1,9 +1,9 @@
 {
- "versionCode": 813,
- "versionName": "1.813",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/508e6ea4d011eccdf61106b9908344e7229539ac/app/Clinicum.apk",
- "size": 99161128,
- "sha256": "ee6aafcd28496db0c681296cf9983da0918fd6a8372f27de8df3710e69a7ffb1",
- "notes": "Infectiologie : 61 vraies photos libres ajoutées aux fiches (signes cliniques comme le trismus, la mpox ou la rougeole, vecteurs, et vrais prélèvements au microscope pour 22 germes), avec leurs crédits.",
+ "versionCode": 814,
+ "versionName": "1.814",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/bca41f6f2b18e56f693dc9106445380881e66ce4/app/Clinicum.apk",
+ "size": 28053705,
+ "sha256": "4a2de2dafb4ce9e2e79f1160ce6c9deaa9b39545c2628be65e97464d19fc0961",
+ "notes": "Application allégée : l’APK passe d’environ 93 Mo à 32 Mo. Les images (figures, photos, instruments, gestes, radios) se téléchargent une seule fois dans l’application, puis restent sur le téléphone.",
  "date": "2026-12-25"
 }
