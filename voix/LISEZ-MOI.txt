@@ -1,0 +1,7 @@
+Voix de Rufus hors ligne (Clinicum)
+siwis-fr-medium.zip : voix française Siwis (Piper, fr_FR-siwis-medium), téléchargée une seule fois par l'application,
+puis lue sur le téléphone par sherpa-onnx, sans Internet.
+- Modèle : fr_FR-siwis-medium.onnx + tokens.txt (paquet sherpa-onnx vits-piper-fr_FR-siwis-medium)
+- espeak-ng-data réduit au français (sortie identique au paquet complet, vérifiée)
+- Corpus SIWIS (University of Edinburgh) : licence CC BY 4.0 ; Piper : MIT ; espeak-ng : GPL v3 (données)
+SHA-256 : e28d1c827eef8ba0bb2e3f8ef4d44651db5cd10b339371f8a806dcf8c97286fa
