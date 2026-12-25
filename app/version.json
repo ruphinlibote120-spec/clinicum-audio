@@ -1,9 +1,9 @@
 {
- "versionCode": 820,
- "versionName": "1.820",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/d979bdd5ba78da6db07d45311d6a43d62269761f/app/Clinicum.apk",
- "size": 9033595,
- "sha256": "808af40ce0d393d4e1c7583275dc4bbb6d54bc54363bbb7f6bd12de57adb9f23",
- "notes": "Infectiologie : touchez le nom d’un anti-infectieux pour ouvrir sa fiche. Médicaments : grossesse précisée pour 18 anti-infectieux.",
+ "versionCode": 821,
+ "versionName": "1.821",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/3bda0c15d4b9adb47d2d6c196edbe75f8e045aac/app/Clinicum.apk",
+ "size": 9042471,
+ "sha256": "d76d700569fc0179344873e94ceba2211dbeaf9535abd920ff336ad4eb4c365e",
+ "notes": "Infectiologie : 20 conduites par syndrome, avec références.",
  "date": "2026-12-25"
 }
