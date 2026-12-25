@@ -1,9 +1,9 @@
 {
- "versionCode": 824,
- "versionName": "1.824",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/c9652ce1220ac105065c552aaaadbba97ddc16f7/app/Clinicum.apk",
- "size": 9056860,
- "sha256": "e16a62ae1f8a747743b1f0a605083cc57c3da45f9a09e4bb38185da2a4a5163d",
- "notes": "Résistances : posologies de la tuberculose résistante et données RDC complétées.",
+ "versionCode": 825,
+ "versionName": "1.825",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/e97ac4d9d97615b54964271ff04588203fc0ad10/app/Clinicum.apk",
+ "size": 9059830,
+ "sha256": "62b737c36e1bcb97c4462ac0b6bc8a8c1ea9025b1060b2c97ae5ca97d6257706",
+ "notes": "Ordonnance : votre style, toutes les formes, quantité calculée en chiffres romains.",
  "date": "2026-12-25"
 }
