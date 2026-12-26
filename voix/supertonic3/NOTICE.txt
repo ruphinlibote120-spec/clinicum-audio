@@ -1,0 +1,10 @@
+Voix Supertonic 3 (voix n° 1), utilisée par l'application Clinicum pour la voix de Rufus.
+
+Modèle : Supertonic 3, Copyright (c) 2026 Supertone Inc. — https://huggingface.co/Supertone/supertonic-3
+Licence du modèle : BigScience Open RAIL-M (fichier LICENSE).
+Conversion ONNX int8 : Fangjun Kuang (projet k2-fsa/sherpa-onnx, release « tts-models »,
+sherpa-onnx-supertonic-3-tts-int8-2026-05-11). Fichiers non modifiés depuis cette release.
+
+En téléchargeant ou en utilisant ces fichiers, vous acceptez les restrictions d'usage de l'annexe A de la
+licence. Elles interdisent notamment de fournir des avis médicaux ou d'interpréter des résultats médicaux,
+et d'utiliser le modèle pour créer du contenu sans dire clairement qu'il est généré par une machine.
