@@ -1,9 +1,9 @@
 {
- "versionCode": 827,
- "versionName": "1.827",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/1f68a96461378cbc52920ca9227df8656f7977d8/app/Clinicum.apk",
- "size": 28097730,
- "sha256": "68492dbfb8272800a7b1c9f5fae8ae4769950ec356c0acd4a2c3ca93f9788d90",
- "notes": "Rufus : nouvelle voix française sans Internet (à télécharger une fois), vitesse réglable.",
+ "versionCode": 828,
+ "versionName": "1.828",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/48c1fe2d80e5939e05bb74674958b2b7b7a01c5f/app/Clinicum.apk",
+ "size": 28058957,
+ "sha256": "e69a5f852ec66a8f52ddd0d77dcbab8d70e5ce220483dc2c1c4a45601545f0c7",
+ "notes": "3D : anatomie des organes au toucher, fiches liées, quiz et muscles à fibres.",
  "date": "2026-12-26"
 }
