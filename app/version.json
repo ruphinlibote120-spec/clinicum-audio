@@ -1,9 +1,9 @@
 {
- "versionCode": 826,
- "versionName": "1.826",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/970164e78985e89cf86718ea83ec922a16cc9f32/app/Clinicum.apk",
- "size": 8942605,
- "sha256": "cb9b5594d9af51e3406631adce691a57fbd02cad5db3e18c7d0b5ed906a80534",
- "notes": "Rufus : lecture corrigée (« dose », nombres, sigles, associations de médicaments).",
+ "versionCode": 827,
+ "versionName": "1.827",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/1f68a96461378cbc52920ca9227df8656f7977d8/app/Clinicum.apk",
+ "size": 28097730,
+ "sha256": "68492dbfb8272800a7b1c9f5fae8ae4769950ec356c0acd4a2c3ca93f9788d90",
+ "notes": "Rufus : nouvelle voix française sans Internet (à télécharger une fois), vitesse réglable.",
  "date": "2026-12-26"
 }
