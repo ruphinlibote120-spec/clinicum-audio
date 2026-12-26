@@ -1,9 +1,9 @@
 {
- "versionCode": 825,
- "versionName": "1.825",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/e97ac4d9d97615b54964271ff04588203fc0ad10/app/Clinicum.apk",
- "size": 9059830,
- "sha256": "62b737c36e1bcb97c4462ac0b6bc8a8c1ea9025b1060b2c97ae5ca97d6257706",
- "notes": "Ordonnance : votre style, toutes les formes, quantité calculée en chiffres romains.",
- "date": "2026-12-25"
+ "versionCode": 826,
+ "versionName": "1.826",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/970164e78985e89cf86718ea83ec922a16cc9f32/app/Clinicum.apk",
+ "size": 8942605,
+ "sha256": "cb9b5594d9af51e3406631adce691a57fbd02cad5db3e18c7d0b5ed906a80534",
+ "notes": "Rufus : lecture corrigée (« dose », nombres, sigles, associations de médicaments).",
+ "date": "2026-12-26"
 }
