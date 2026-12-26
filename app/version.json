@@ -1,9 +1,9 @@
 {
- "versionCode": 829,
- "versionName": "1.829",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/4feee590976ec6498abd99bc82c0e1d478611949/app/Clinicum.apk",
- "size": 28087629,
- "sha256": "32d4158460d2bec8c7b9b54aa91e2884e17de0b3897d15c9a7e30f3416bd2e65",
- "notes": "Infectiologie : 10 nouvelles fiches de bactéries, avec 4 figures chacune, photos libres et cartes « Que faire ».",
+ "versionCode": 830,
+ "versionName": "1.830",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/8a992028315e2b0302b98756982d3d9c3cbc6e29/app/Clinicum.apk",
+ "size": 28104013,
+ "sha256": "f111cfd5ce1ce23e0648bcb75d06c8c6a2ab08490ac1f8265dc9c51b4e7282c8",
+ "notes": "3D : anatomie de tous les os au toucher (50 fiches).",
  "date": "2026-12-26"
 }
