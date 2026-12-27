@@ -1,9 +1,9 @@
 {
- "versionCode": 831,
- "versionName": "1.831",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/f650a5d68a43bc5f00f7bdc4655bce0014132735/app/Clinicum.apk",
- "size": 28124493,
- "sha256": "0b618e902a07ff3c32aaa08683c499aed5ba1a9a328cdb0aea1d1ef18e547d19",
- "notes": "3D : anatomie de tous les muscles au toucher (165 fiches).",
- "date": "2026-12-26"
+ "versionCode": 832,
+ "versionName": "1.832",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/d12a7c5dc55f5c143a8ee299878283e587a831fd/app/Clinicum.apk",
+ "size": 28157261,
+ "sha256": "8e637a26476d1f254b5bdc7e12fe61f3ee3ea54e98d3f47b99504982e4ebf5b4",
+ "notes": "3D : anatomie de tous les nerfs et vaisseaux au toucher (206 fiches).",
+ "date": "2026-12-27"
 }
