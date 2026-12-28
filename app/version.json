@@ -1,9 +1,9 @@
 {
- "versionCode": 832,
- "versionName": "1.832",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/d12a7c5dc55f5c143a8ee299878283e587a831fd/app/Clinicum.apk",
- "size": 28157261,
- "sha256": "8e637a26476d1f254b5bdc7e12fe61f3ee3ea54e98d3f47b99504982e4ebf5b4",
- "notes": "3D : anatomie de tous les nerfs et vaisseaux au toucher (206 fiches).",
- "date": "2026-12-27"
+ "versionCode": 833,
+ "versionName": "1.833",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/ff997073f69ca543ba53128f190d5320d4529a9a/app/Clinicum.apk",
+ "size": 28225417,
+ "sha256": "64a9f431104deac97b5b2ff010f40b8a9926112992ddfa29b0866cca784669ad",
+ "notes": "Rufus : volume de la voix, chiffres lus correctement, réponses mieux ciblées.",
+ "date": "2026-12-28"
 }
