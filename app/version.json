@@ -1,9 +1,9 @@
 {
- "versionCode": 836,
- "versionName": "1.836",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/16ba9dd2133285fe08d2c75b3ce05b82808d3913/app/Clinicum.apk",
- "size": 28361621,
- "sha256": "ceb0885c181b03986f696295c91021b92b6f54b4b520eec11f8e0a37aeaea66d",
- "notes": "Rufus reparle avec la voix Android du téléphone.",
+ "versionCode": 837,
+ "versionName": "1.837",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/fac3bb2c09ae3e99e530e08fb4611e3d39b37bd7/app/Clinicum.apk",
+ "size": 28367561,
+ "sha256": "ff1070a30c5c90f4cd29d6eac969dcf86da09df3a70361899a899ecdba5a4537",
+ "notes": "Rufus : sigles et unités en entier, ton plus vivant, réglages de la voix.",
  "date": "2026-12-28"
 }
