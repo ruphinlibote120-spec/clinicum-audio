@@ -1,9 +1,9 @@
 {
- "versionCode": 834,
- "versionName": "1.834",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/37a0a5a5df422d1048214790412be241ef46b960/app/Clinicum.apk",
- "size": 28227281,
- "sha256": "ce47cd26248c03f4d8390bea77f203eac80b1bed82d5f972a8e18ebf4d833f01",
- "notes": "Rufus : réponses immédiates et pauses raccourcies.",
+ "versionCode": 835,
+ "versionName": "1.835",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/079c65fb6d5ebd3652072edbea3a017f80e57684/app/Clinicum.apk",
+ "size": 28300621,
+ "sha256": "e2b83e8ebb0079463497b38ef1f962fa5eaaf464bbea9fbea01f16b29be16152",
+ "notes": "Infectiologie : 84 nouvelles fiches de germes et de nouvelles images dans les figures.",
  "date": "2026-12-28"
 }
