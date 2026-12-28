@@ -1,9 +1,9 @@
 {
- "versionCode": 833,
- "versionName": "1.833",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/ff997073f69ca543ba53128f190d5320d4529a9a/app/Clinicum.apk",
- "size": 28225417,
- "sha256": "64a9f431104deac97b5b2ff010f40b8a9926112992ddfa29b0866cca784669ad",
- "notes": "Rufus : volume de la voix, chiffres lus correctement, réponses mieux ciblées.",
+ "versionCode": 834,
+ "versionName": "1.834",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/37a0a5a5df422d1048214790412be241ef46b960/app/Clinicum.apk",
+ "size": 28227281,
+ "sha256": "ce47cd26248c03f4d8390bea77f203eac80b1bed82d5f972a8e18ebf4d833f01",
+ "notes": "Rufus : réponses immédiates et pauses raccourcies.",
  "date": "2026-12-28"
 }
