@@ -1,9 +1,9 @@
 {
- "versionCode": 838,
- "versionName": "1.838",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/1209e3652c7913be28df5060525a55d43c45f1a9/app/Clinicum.apk",
- "size": 9241178,
- "sha256": "440df3330a977ffaed816d027f48d4c63a2cc6c8cc28e74436c9e53513f298af",
- "notes": "Rufus : une seule voix, celle d’Android. L’application est plus légère.",
+ "versionCode": 839,
+ "versionName": "1.839",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/1c7a0c43b4ca243ef22dd8477a90acb466668815/app/Clinicum.apk",
+ "size": 9241496,
+ "sha256": "e5bd77fbb002af4bb5abf4778ebe8c78686f7a8a2817e71747fa67bf5fb77c00",
+ "notes": "Rufus parle avec la voix d’Android seulement. Streptocoque B : dose d’ampicilline en cas de méningite.",
  "date": "2026-12-28"
 }
