@@ -1,9 +1,9 @@
 {
- "versionCode": 835,
- "versionName": "1.835",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/079c65fb6d5ebd3652072edbea3a017f80e57684/app/Clinicum.apk",
- "size": 28300621,
- "sha256": "e2b83e8ebb0079463497b38ef1f962fa5eaaf464bbea9fbea01f16b29be16152",
- "notes": "Infectiologie : 84 nouvelles fiches de germes et de nouvelles images dans les figures.",
+ "versionCode": 836,
+ "versionName": "1.836",
+ "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/16ba9dd2133285fe08d2c75b3ce05b82808d3913/app/Clinicum.apk",
+ "size": 28361621,
+ "sha256": "ceb0885c181b03986f696295c91021b92b6f54b4b520eec11f8e0a37aeaea66d",
+ "notes": "Rufus reparle avec la voix Android du téléphone.",
  "date": "2026-12-28"
 }
