@@ -1,9 +1,9 @@
 {
  "versionCode": 839,
  "versionName": "1.839",
- "url": "https://raw.githubusercontent.com/ruphinlibote120-spec/clinicum-audio/1c7a0c43b4ca243ef22dd8477a90acb466668815/app/Clinicum.apk",
+ "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
  "size": 9241496,
- "sha256": "e5bd77fbb002af4bb5abf4778ebe8c78686f7a8a2817e71747fa67bf5fb77c00",
- "notes": "Rufus parle avec la voix d’Android seulement. Streptocoque B : dose d’ampicilline en cas de méningite.",
- "date": "2026-12-28"
+ "sha256": "d686ce994ef349b1d7b699d05d70bdbbd4a7a50e029a1ad1fc2f730a5e28ec23",
+ "notes": "Streptocoque B : dose d’ampicilline en cas de méningite.",
+ "date": "2027-01-01"
 }
