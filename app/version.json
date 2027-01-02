@@ -1,9 +1,9 @@
 {
- "versionCode": 839,
- "versionName": "1.839",
+ "versionCode": 841,
+ "versionName": "1.841",
  "url": "https://github.com/ruphinlibote120-spec/clinicum-audio/releases/download/apk/Clinicum.apk",
- "size": 9241496,
- "sha256": "d686ce994ef349b1d7b699d05d70bdbbd4a7a50e029a1ad1fc2f730a5e28ec23",
- "notes": "Streptocoque B : dose d’ampicilline en cas de méningite.",
- "date": "2027-01-01"
+ "size": 9245062,
+ "sha256": "acd61c289e99bb0c7b18fe93301b003e0a0a43bdb5d70d340322175eaf89d812",
+ "notes": "Rufus : demande lequel quand il doute, et comprend mieux les sigles et les mots courants.",
+ "date": "2027-01-02"
 }
