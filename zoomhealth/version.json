@@ -1,1 +1,1 @@
-{"versionCode": 10, "versionName": "1.9", "apk": "Zoomhealth.apk", "sha256": "b14efdb81af18a1eb2c873b52054d9ca7ef35ccb470166c89a38151f1b9c73c9", "notes": "L’application s’appelle ZoomController. Passerelle radio Baofeng par câble, et tracé GPS de chaque jour pendant la marche (position « Toujours autoriser »)."}
+{"versionCode": 11, "versionName": "1.10", "apk": "Zoomhealth.apk", "sha256": "b35f216a71c317be236811b141f10f40dd3fa00faf8be6c8ed6db4f9927667de", "notes": "Quatre styles de carte, kilométrage mieux calculé, temps d’accélération et de décélération sur vos trajets."}
